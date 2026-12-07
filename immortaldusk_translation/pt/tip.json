@@ -1,0 +1,482 @@
+[
+ {
+  "en": "[TIP 1]\nAdd your potions to hotkeys \nfor convenient use. \n\nOnce you do, you can use \npotions simply by touching \ntheir icons on screen.",
+  "tr": "[DICA 1]\nColoque suas poções nos atalhos\npara usa-las com facilidade.\n\nAssim você usa as\npoções so tocando\nnos icones na tela.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 2]\nAdd your Active and Buff \nskills to hotkeys for \nconvenient use.\n\nOnce you do, you can use \nskills simply by touching \nicons in game.",
+  "tr": "[DICA 2]\nColoque suas\nhabilidades ativas e\nde bonus nos atalhos.\n\nAssim você as usa\nso tocando nos\nicones no jogo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 3]\n4 Stat Points are given\neach time you increase your \nLevel.\nYou can use the points to \ndevelop Strength, Dexterity, \nHealth, and Spirit in the \nSTATUS window.",
+  "tr": "[DICA 3]\nVocê ganha 4 pontos\nde atributo a cada\nnível. Use-os para\ndesenvolver Força,\nDestreza, Vida e\nEspírito na janela\nSTATUS.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 4]\n1 Skill Point is given each \ntime you increase your Level.\n\nYou can use the point to learn \nor improve Active, Passive, \nor Buff skills in the SKILL \nwindow.",
+  "tr": "[DICA 4]\nVocê ganha 1 ponto de\nhabilidade a cada nível.\n\nUse-o para aprender ou\nmelhorar habilidades\nativas, passivas ou de\nbonus na janela HABILIDADE.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 5]\nThe following Internal Stats \nincrease automatically and \nregardless of your class.\nCritical Damage (STR)\nCritical Rate (DEX)\nDefense, Max HP (CON)\nSkill Damage, Max SP (SPI)",
+  "tr": "[DICA 5]\nEstes atributos internos \nsobem sozinhos em qualquer \nclasse.\nDano critico (STR)\nTaxa critica (DEX)\nDefesa, HP max. (CON)\nDano habil., SP max. (SPI)",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 6]\nGo to Menu > System > Options\nto turn on/off the BGM and \nSFX or the vibration. You can \nalso adjust the game speed.",
+  "tr": "[DICA 6]\nVá em Menu > Sistema > Opções\npara ligar/desligar BGM, SFX\nou vibração. Você também pode\najustar a velocidade do jogo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 7]\nSkills have a total of 15 \nlevels. Use Skill Points to\nincrease the level of your \nskills. Additional Skill Points \nare available to purchase at \nthe K Shop.",
+  "tr": "[DICA 7]\nAs habilidades tem 15\nniveis. Use pontos de\nhabilidade para\nsubi-las. Pontos\nextras podem ser\ncomprados na loja K.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 8]\nUse UI-EDIT in the main or\nOptions menu to customize\nthe game UI.\nAll the hotkeys as well as\nthe character move button can \nbe moved to anywhere you want.",
+  "tr": "[DICA 8]\nUse UI-EDIT no menu\nprincipal ou em Opções para\npersonalizar a interface.\nTodos os atalhos e o botão\nde movimento podem ser\nmovidos para onde quiser.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 9]\nTouch the mini map\nto open the World map.\n\nAn exclamation point appears \non maps when they have \navailable Main quests for you.",
+  "tr": "[DICA 9]\nToque no minimapa para\nabrir o mapa-mundi.\n\nUm ponto de exclamação\naparece nos mapas com missões\nprincipais disponiveis.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 10]\nDifferent stats affect the \nAttack Strength of the \ncharacter classes.\nSTR - Landskne.\nDEX - Placidus, Pischeller.\nSPI - Thesarus.",
+  "tr": "[DICA 10]\nCada atributo afeta a \nForça de ataque de cada \nclasse.\nSTR - Landskne.\nDEX - Placidus, Pischeller.\nSPI - Thesarus.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 11]\nWhen changing your job, 1 \nActive and 2 Passive skills \nare rewarded along with 2 \ndifferent patterns of normal \nattack.",
+  "tr": "[DICA 11]\nAo trocar de classe\nvocê ganha 1 habilidade\nativa e 2 passivas,\nalém de 2 novos padroes\nde ataque normal.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 12]\nUse the Hammer icon on screen \nto refine at your convenience. \nWith this option you can refine \nitems from anywhere, anytime, \nwithout having to go through \nthe Blacksmith NPC, and free \nof charge.",
+  "tr": "[DICA 12]\nUse o icone do\nmartelo para refinar\nquando quiser. Assim\nvocê refina itens em\nqualquer lugar e\nhora, sem ir ao\nferreiro e de graça.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 13]\nUse the Resurrection item when \nyour game is over. You will \nresurrect in a temporary \nInvincible status without \nlosing EXP or gold. Also the \ncooldown time of all skills \nresets for immediate use.",
+  "tr": "[DICA 13]\nUse o item de Ressurreição\nquando perder. Você revive\ninvencivel por um tempo\nsem perder EXP nem ouro.\nAlém disso, a recarga de\ntodas as habilidades e\nzerada.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 14]\nEmpty sockets are for equipping \nOrbs, and 3 types of equipment \nare available.\nOrbs add special abilities to\nEquipment, when equipped \nsuccessfully. And they are \ndestroyed when failed.",
+  "tr": "[DICA 14]\nEncaixes vazios servem para\nequipar orbes; há 3 tipos\nde equipamento disponiveis.\nOs orbes dão habilidades\nespeciais ao equipamento se\nequipados com sucesso, e\nsão destruidos se falharem.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 15]\nUsing compounding Orbs requires \nthe composition scrolls, but \nyou can use the K Shop to \ndirectly purchase Compounded \nOrbs.",
+  "tr": "[DICA 15]\nCombinar orbes exige\npergaminhos de\ncomposição, mas você pode\ncomprar orbes combinados\ndireto na loja K.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 16]\nUse Technique Points to obtain \nan Orb Composition Scroll.\nYou can compound 2 Pure Orbs\ninto a Compounded one.\n\nEach Compounded Orb requires \na different pair of Pure Orbs.",
+  "tr": "[DICA 16]\nUse pontos de tecnica para\nobter um pergaminho de\ncomposição. Você pode combinar\n2 orbes puros em um combinado.\n\nCada orbe combinado exige um\npar diferente de orbes puros.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 17]\nMonsters have a chance of \ngiving you Technique Points.\n\nTechnique Points can be used \nat the ORB MIX menu to obtain \nOrb Composition Scrolls. ",
+  "tr": "[DICA 17]\nMonstros podem dar\npontos de tecnica.\n\nUse-os no menu ORB MIX\npara obter pergaminhos\nde composição.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 18]\nOrbs provide a different set \nof abilities. \n\nYou can equip/unequip Orbs\nthrough the Blacksmith in \ntown to Equipment with\nempty sockets.",
+  "tr": "[DICA 18]\nCada orbe da\nhabilidades diferentes.\n\nVocê pode equipar ou remover\norbes com o ferreiro da vila\nem equipamentos com encaixes\nvazios.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 19]\nOrbs do not have levels, but \ntheir quality can be selected \namong High, Average, and Low\nbefore equipped to items. ",
+  "tr": "[DICA 19]\nOrbes não tem nível, mas\nvocê escolhe a qualidade\nentre Alta, Media e Baixa\nantes de equipa-los.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 20]\nBoss monsters do not drop \nitems when they are defeated \nfor the first time.",
+  "tr": "[DICA 20]\nChefes não deixam\nitens na primeira vez\nque são derrotados.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 21]\nGo to Menu > System > Options \nto save your data to our \nserver.\nIt comes handy when you have \nto reinstall the game under \nvarious circumstances.",
+  "tr": "[DICA 21]\nVá em Menu > Sistema >\nOpções para salvar seus\ndados no servidor. E\nútil se precisar\nreinstalar o jogo por\nqualquer motivo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 22]\nUse Property Change Scroll\nto change your Property\nfrom anywhere, anytime.\n\nProperty Change Scroll is \navailable to use only after \nchanging to a new job.",
+  "tr": "[DICA 22]\nUse o pergaminho de\ntroca de propriedade em\nqualquer lugar e hora.\n\nSo pode ser usado\ndepois de trocar\nde classe.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 23]\nGrowth items drop in Single \nmode at a very low rate. \nTheir drop rate increases in \nBoss mode, but only slightly. \nThey drop most frequently \nin the Network Dungeons\nlike Ace and Abyss.",
+  "tr": "[DICA 23]\nItens de Evolução caem\nmuito pouco no modo\nindividual. No modo chefe\ncaem um pouco mais. Caem\ncom mais frequencia nas\nmasmorras de rede como As\ne Abismo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 24]\nWhen you obtain a Growth item,\nits EXP bar activates on the \nbottom right of your screen\nand starts filling as you gain \nEXP from monster hunting.",
+  "tr": "[DICA 24]\nAo obter um item de\nEvolução, sua barra de EXP\naparece no canto inferior\ndireito e enche ao ganhar\nEXP cacando monstros.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 25]\nThe EXP gauge on the bottom \nright side of your screen\nis for Growth items;\nit appears only when you are \nequipped with one.",
+  "tr": "[DICA 25]\nA barra de EXP no canto\ninferior direito e para\nitens de Evolução; so\naparece se você tiver\num equipado.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 26]\nWeapons and 4 types of Armor \nitems have a basic option, \nand those at Magic or higher \ngrade also have bonus options \nthat are randomly determined.",
+  "tr": "[DICA 26]\nArmas e 4 tipos de\narmadura tem uma opção\nbasica, e os de grau\nMagico ou maior tem\nopções bonus aleatorias.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 27]\nEquipment basic option: \nWeapons - Attack,  helmets - HP, \nArmor - Defense, Gloves - SP, \nShoes - Skill Damage\nBonus options: Attack Strength, \nHP, Defense, SP, Skill Damage, \nCritical Damage ",
+  "tr": "[DICA 27]\nOpção basica do equipamento:\nArmas - Ataque, elmos - HP, \nArmadura - Defesa, Luvas - SP, \nBotas - Dano de habilidade\nOpções bonus: Força de ataque,\nHP, Defesa, SP, Dano habilid.,\nDano critico ",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 28]\nYou can decide whether or not\nto perform Sub quests.\n\nSub quests provide various \nrewards including Forging \nStones and Equipment\nat various grades.",
+  "tr": "[DICA 28]\nVocê decide se faz\nmissões secundarias.\n\nElas dão premios\ncomo pedras de forja\ne equipamentos de\nvarios graus.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 29]\nMost quest descriptions \ninclude the information about\nthe quest maps.\n\nYou can use the information \nto locate your quest place\nin the World map.",
+  "tr": "[DICA 29]\nQuase todas as missões\nindicam em quais mapas\nacontecem.\n\nUse essa informação\npara achar o local\nno mapa-mundi.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 30]\nSub quests can be abandoned at \nany point of time, but their \nquest items are deleted at the \nsame time.\nAbandoned Sub quests can be \naccepted again when you change \nyour mind.",
+  "tr": "[DICA 30]\nVocê pode abandonar\nmissões secundarias a\nqualquer momento, mas\nos itens da missão\nsão apagados. Pode\naceita-las de novo se\nmudar de ideia.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 31]\nGo to Main Menu > System > \nNETWORK to connect to the \nnetwork.\n\nIn the network, you can enjoy\na variety of events anytime.",
+  "tr": "[DICA 31]\nVá em Menu principal\n> Sistema > REDE para\nse conectar a rede.\n\nNa rede você aproveita\nvarios eventos.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 32]\nUse the Menu button to quickly \naccess the K Shop.",
+  "tr": "[DICA 32]\nUse o botão Menu para\nir rápido a loja K.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 33]\nK is a Cash currency\nrequired to buy\nCash items.\n\nSome Cash items may require\nreal money for purchase.",
+  "tr": "[DICA 33]\nK e a moeda premium\npara comprar itens\npagos.\n\nAlguns podem exigir\ndinheiro real.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 34]\nUse links in the Event \nto receive free K \n     (Cash currency). \n\nEnjoy!",
+  "tr": "[DICA 34]\nUse os links do evento \npara receber K grátis \n     (moeda premium). \n\nDivirta-se!",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 35]\nUsers that attempt to modify \nthe game program are subject \nto character data removal \nwithout a warning.",
+  "tr": "[DICA 35]\nQuem tentar modificar o\nprograma do jogo pode\nperder os dados do\npersonagem sem aviso.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 36]\nSpecial Potions from K Shop\ntakes effect until exiting \nthe game.",
+  "tr": "[DICA 36]\nAs poções especiais\nda loja K duram até\nsair do jogo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 37]\nWhen failing on refine using \nMediocre Forging Stone, the \ntarget equipment is destroyed.\nBut with Superior Forging Stone,\nequipment never gets destroyed \nupon fail.",
+  "tr": "[DICA 37]\nSe o refino falhar com\npedra de forja comum, o\nequipamento e destruído.\nCom pedra de forja\nsuperior, ele nunca e\ndestruído ao falhar.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 38]\nEquipment becomes more radiant\nas refind success rate increases.\nA special bonus option is added \nto an item at Refine Level 7, \nand then 15. The bonus option \ntype and figure  \nare determined randomly.",
+  "tr": "[DICA 38]\nO equipamento brilha mais\nconforme o refino sobe.\nUma opção bonus especial\ne adicionada no nível de\nrefino 7 e depois no 15.\nO tipo e o valor são\ndefinidos ao acaso.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 39]\nMediocre Refine is available \nonly up to Refine Level 15. \nTo refine further, you have to \nuse Superior Forging Stones \nthat safeguard\nEquipment from destruction.",
+  "tr": "[DICA 39]\nO refino comum so vai\naté o nível 15. Para\ncontinuar, use pedras de\nforja superiores, que\nprotegem o equipamento\nda destruição.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 40]\nSkill Potions from K Shop\nrestore SP as well as\nreset the cooldown time\nof the corresponding skills.",
+  "tr": "[DICA 40]\nAs poções de habilidade\nda loja K restauram SP\ne zeram a recarga das\nhabilidades.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 41]\nBuy K Shop items in a bundle\nand save your K. \n\nSome items may be purchasable\nin singles or bundles only.)",
+  "tr": "[DICA 41]\nCompre itens da loja K\nem pacote e economize K.\n\nAlguns itens so são vendidos\navulsos ou em pacote.)",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 42]\nActive skills have a chance of \ncausing an Abnormal Status \neffect. \n\nChoose skills according to your \ncombat situation to maximize\ntheir Abnormal Status effects.",
+  "tr": "[DICA 42]\nHabilidades ativas\npodem causar\nefeitos anormais.\n\nEscolha as habilidades\nconforme o combate para\naproveitar esses efeitos.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 43]\nAbnormal Status is composed \nof Stun, Contagion, Blind, \nPoison, Slow, Burn, Freeze, \nElectrocution, and Petrifaction.",
+  "tr": "[DICA 43]\nEfeitos anormais: atordoar,\ncontagio, cegueira, veneno,\nlentidao, queimadura, congelar,\neletrocução e petrificação.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 44]\nActive skills, not your normal \nattack, have a chance of \ncausing an Abnormal Status \neffect to their targets.\nTo increase their chance,\nyou must increase the level \nof Passive skills.",
+  "tr": "[DICA 44]\nHabilidades ativas, não\no ataque normal, podem\ncausar efeitos anormais\nnos alvos. Para\naumentar a chance, suba\no nível das habilidades\npassivas.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 45]\nItem Merchant: Sells and buys \ngeneral items.\nEquipment Merchant: Sells and \nbuys Mediocre Equipment items.\nStorekeeper: Enables to access \nyour account storage.\nBlacksmith: Refine, equip Orbs ",
+  "tr": "[DICA 45]\nVend. itens: compra e vende\nitens gerais.\nVend. equip.: compra e vende\nequipamento comum.\nLojista: da acesso ao\ndepósito da conta.\nFerreiro: refina, equipa orbes",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 46]\nEvery village has a portal \nstone. Save your point to\nthe portal stone to return \nanytime using a teleport \nscroll.\n(Cannot teleport during \ncertain quests.)",
+  "tr": "[DICA 46]\nCada vila tem uma pedra\nportal. Salve seu ponto\nnela para voltar quando\nquiser com um pergaminho\nde teleporte. (Não\nfunciona em certas\nmissões.)",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 47]\nUpon entering a Boss room, a \npop-up window appears alerting \nyou of the important battle as \nyour point is saved \nautomatically.",
+  "tr": "[DICA 47]\nAo entrar na sala de\num chefe surge um\naviso da batalha\nimportante e seu ponto\ne salvo sozinho.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 48]\nElite monsters radiate light\nfor easy recognition and they \nare superior to the normal.\n\nElite monsters drop an \nEquipment item at a 100% rate.",
+  "tr": "[DICA 48]\nMonstros elite brilham para\nserem reconhecidos e são\nmais fortes que os normais.\n\nElites deixam equipamento\nem 100% das vezes.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 49]\nMediocre Artifact: Rare,Magic\nSuperior Artifact: Magic,Epic\nSupreme Artifact: Epic, Legend\nSpecial Artifact: Growth Weapon\nArtifact Box generate a random \nEquipment item at a grade \ndescribed above.",
+  "tr": "[DICA 49]\nArt. comum: Raro, Magico\nArt. superior: Magico,\nEpico Art. supremo: Epico,\nLenda Art. especial: Arma\nEvolução A caixa de\nartefato da um equipamento\naleatorio do grau indicado.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 50]\nBags can be purchased up to 3 \nfor each character.\n\nEach bag has a set of 18 slots,\nallowing a character to have\nup to 72 inventory slots.\n(Account storage not included)",
+  "tr": "[DICA 50]\nCada personagem pode\ncomprar até 3 bolsas.\n\nCada bolsa tem 18\nespacos, até 72 espacos\nde inventario. (Sem\ncontar o depósito)",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 51]\nYou can restore items that are\ndestroyed while being refined \nwith Mediocre Forging Stone.\n\nRestoring an item, however, \ncosts a certain amount of gold.",
+  "tr": "[DICA 51]\nVocê pode restaurar itens\ndestruidos ao refinar com\npedra de forja comum.\n\nMas restaurar um item custa\ncerta quantia de ouro.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 52]\nYour account storage can be \nshared by all your 3 characters.\n\nIn the beginning, however, only \na limited number of slots is \navailable and you can unlock \nthe rest by making payments.",
+  "tr": "[DICA 52]\nSeus 3 personagens compartilham\no depósito da conta.\n\nNo início há poucos\nespacos e o resto\npode ser desbloqueado\npagando.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 53]\nTypes of Ranking\n1. Max Damage\n2. Kills (Single/Network)\n3. Refine\n4. ACE.D\n5. ABY.D\n6. Event",
+  "tr": "[DICA 53]\nTipos de ranking\n1. Dano máximo\n2. Abates (Individual/Rede)\n3. Refino\n4. ACE.D\n5. ABY.D\n6. Evento",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 54]\nEvents are always available\nto reward highest rankers \nwith various prizes.\n\nChallenge to your highest \nscore today.",
+  "tr": "[DICA 54]\nSempre há eventos\ncom premios para os\nmelhores do ranking.\n\nSupere sua melhor\npontuação hoje.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 55]\nGold, K, Quest, and Cash \nitems cannot be traded or \ngifted.\n(Mediocre and Equipment \nitems not included)",
+  "tr": "[DICA 55]\nOuro, K, itens de missão e\npagos não podem ser\ntrocados nem presenteados.\n(Exceto itens comuns e\nequipamento)",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 56]\nOnly the following types of \nitem can be registered to \nthe Trading Post:\nMediocre Potion, Mediocre \nForging Stone, Return Scroll, \nPure Orb, and Equipment.",
+  "tr": "[DICA 56]\nSo estes itens podem ser\nregistrados no Mercado:\npoção comum, pedra de\nforja comum, pergaminho\nde retorno, orbe puro e\nequipamento.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 57]\nUp to 18 items per account\ncan be registered to the \nTrading Post at a time.\nRegistered items expire \nafter a set period.\nYou can delete registered \nitems anytime in MY INFO.",
+  "tr": "[DICA 57]\nAté 18 itens por conta\npodem ser registrados\nno Mercado ao mesmo\ntempo. Os itens expiram\napos um periodo. Você\npode exclui-los quando\nquiser em MY INFO.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 58]\nAce Dungeon is a network \ndungeon that contains countless \nitems hidden everywhere.\n\nExplore the dungeon today and \ndiscover amazing items that are \nnot available in anywhere else.",
+  "tr": "[DICA 58]\nA Masmorra As e uma\nmasmorra de rede com\ninumeros itens escondidos.\n\nExplore-a hoje e descubra\nitens incríveis que não\nexistem em outro lugar.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 59]\nAce Dungeon requires an \nadmission ticket to enter, \nand the ticket is available \nto buy with K.",
+  "tr": "[DICA 59]\nPara entrar na Masmorra\nAs você precisa de um\ningresso, comprado com\nK.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 60]\nSome Ace Dungeon admission \ntickets come with bonuses.\n\nThose tickets increase your \nitem drop rate, Attack \nStrength, Defense, or HP at \nan additional charge.",
+  "tr": "[DICA 60]\nAlguns ingressos da\nMasmorra As trazem bonus.\n\nEles aumentam o drop\nde itens, a Força de\nataque, a Defesa ou o\nHP por um custo extra.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 61]\nAce Dungeon has a secret \nchamber filled with riches \nand treasures. Defeat Ace Dungeon \nboss 5 times and enter in \nfirst-come, first-served basis or \nwith an admission ticket. You may \nobtain mysterious items.",
+  "tr": "[DICA 61]\nA Masmorra As tem uma\ncamara secreta cheia de\nriquezas e tesouros. Venca\no chefe 5 vezes e entre\npor ordem de chegada ou\ncom ingresso. Você pode\nobter itens misteriosos.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 62]\nThe rarest Unique items\nare available\nonly in Ace Dungeon.\n\nExplore the dungeon today.\nYou can be the lucky one.",
+  "tr": "[DICA 62]\nOs itens Únicos mais\nraros so existem na\nMasmorra As.\n\nExplore-a hoje. Você\npode ser o sortudo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 63]\nAce Dungeon opens free of charge\nbetween 7 a.m. and 8 a.m. daily.\nTo enter in any other time or \nenter more than once in the free \nhour, you must use an admission \nticket.",
+  "tr": "[DICA 63]\nA Masmorra As e grátis\ntodo dia das 7 a.m. as 8\na.m. Para entrar em\noutro horario ou mais de\numa vez na hora grátis,\nuse um ingresso.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 64]\nAce Dungeon Pass (1 Day)\nallows you to enter Ace Dungeon \nanytime and as many times as you \nwant for 24 hours after its use.",
+  "tr": "[DICA 64]\nO Passe As (1 dia) permite\nentrar na Masmorra As a\nqualquer hora e quantas vezes\nquiser por 24 horas apos o uso.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 65]\nIn Abyss Dungeon, you will wager \nyour Equipment items on to your \nvictory.\nWhen you successfully clear the \ndungeon, you will be given\nrewards that can guarantee \nyour unlimited growth.",
+  "tr": "[DICA 65]\nNa Masmorra Abismo você\naposta seu equipamento\nna vitoria. Ao concluir\na masmorra, você ganha\npremios que garantem\nseu crescimento\nilimitado.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 66]\nOnly Equipment items can be\nregistered to Abyss Dungeon,\nand they are destroyed when \nyou fail to clear the dungeon.\nDestroyed items can be restored\nimmediately.",
+  "tr": "[DICA 66]\nSo equipamentos podem ser\nregistrados na Masmorra\nAbismo, e são destruidos\nse você falhar. Itens\ndestruidos podem ser\nrestaurados na hora.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 67]\nAbyss Dungeon opens free of \ncharge between 8 a.m. and 9 \na.m. daily. To enter in any \nother time or enter more than \nonce in the free hour, you must \nuse an admission ticket.",
+  "tr": "[DICA 67]\nA Masmorra Abismo e grátis\ntodo dia das 8 a.m. as 9\na.m. Para entrar em outro\nhorario ou mais de uma vez\nna hora grátis, use um\ningresso.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 68]\nWhen you use the same Equipment \nitem to clear Abyss Dungeon \nmultiple times, you will become \nrestricted from entering the \ndungeon for the day.",
+  "tr": "[DICA 68]\nSe usar o mesmo equipamento\npara concluir a Masmorra\nAbismo várias vezes, você\nnão podera entrar nela pelo\nresto do dia.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 69]\nAbyss Dungeon consists of \nmultiple rounds. Upon entering \nthe dungeon, you will be given \na number of points and \nassigned to a round depending \non the Equipment item that \nyou register.",
+  "tr": "[DICA 69]\nA Masmorra Abismo\ntem várias rodadas.\nAo entrar você\nrecebe pontos e uma\nrodada conforme o\nequipamento\nregistrado.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 70]\nSome Abyss Dungeon admission \ntickets give additional \nStarting Points.\nThe additional Starting Points \nvary from 3 to 36 depending on\nthe grade of the tickets.",
+  "tr": "[DICA 70]\nAlguns ingressos da\nMasmorra Abismo dão\npontos iniciais\nextras. Variam de 3\na 36 conforme o\ngrau do ingresso.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 71]\nAbyss Dungeon consists of\nthe following 3 zones.\n1. Enchant Zone \n2. Value Zone\n3. Grow Zone\nEach zone gives a different \nreward.",
+  "tr": "[DICA 71]\nA Masmorra Abismo tem\nestas 3 zonas.\n1. Zona Encanto \n2. Zona Valor\n3. Zona Evoluir\nCada zona da um prêmio \ndiferente.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 72]\nEnchant Zone Reward\n\nExtends Max refines by 1. If \nthe equipment is at\n16 or higher refine Level, \nonly Superior refine \nis allowed.",
+  "tr": "[DICA 72]\nPrêmio da Zona Encanto\n\nAmplia em 1 o refino\nmáximo. Se o equipamento\ntiver refino 16 ou mais,\nso o refino superior e\npermitido.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 73]\nGrowth items' capped level \nis 99, but their growth is \nlimited to level 10 in the \nbeginning.\nPlay in the Grow Zone of \nAbyss Dungeon to unlock \nthe level cap.",
+  "tr": "[DICA 73]\nO nível máximo dos\nitens de Evolução e\n99, mas no início vão\nso até o nível 10.\nJogue na Zona Evoluir\nda Masmorra Abismo\npara liberar o limite.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 74]\nAce and Abyss Dungeons have \na chance of generating Cash \nitems that usually require K \nfor the purchase. Play in the \nNetwork Dungeons and have a \nchance to receive free Cash \nitems.",
+  "tr": "[DICA 74]\nAs masmorras As e\nAbismo podem gerar\nitens pagos que\nnormalmente custam K.\nJogue nas masmorras\nde rede e ganhe itens\npagos grátis.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 75]\n       <Ranking Type>\n1. Max Damage\n2. Accumulative Monster Kills\n3. Max Refines\n4. Ace Dungeon Clear Count\n5. Abyss Dungeon Clear Count\n6. Event Ranking",
+  "tr": "[DICA 75]\n       <Tipo de ranking>\n1. Dano máximo\n2. Monstros abatidos\n3. Refino máximo\n4. Masmorra As concluída\n5. Masmorra Abismo concl.\n6. Ranking de evento",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 76]\nYou have to register to a \nranking system to check \nyour ranking.",
+  "tr": "[DICA 76]\nRegistre-se no\nranking para ver\nsua posição.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 77]\nGift Box consists of 24 slots.\nWhen they are full, no more \ngift can be received.\n\nMake sure to keep at least \n1 slot empty in order to \nreceive a new gift.",
+  "tr": "[DICA 77]\nA caixa de presentes tem 24\nespacos. Se encher, você\nnão recebe mais presentes.\n\nDeixe ao menos 1 espaço\nlivre para receber\npresentes novos.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 78]\nFatal Strike is your chance \nof finishing a monster with \na single blow. When it \nactivates, the cooldown time \nof your HP, SP, and skills \nresets instantly.",
+  "tr": "[DICA 78]\nO Golpe fatal e a\nchance de acabar com um\nmonstro num golpe so.\nAo ativar, a recarga de\nHP, SP e habilidades e\nzerada na hora.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 79]\nThe Fatal Strike chance is \nfixed and can be increased \nonly with Cash Potion items.",
+  "tr": "[DICA 79]\nA chance de Golpe fatal\ne fixa e so aumenta com\npoções pagas.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 80]\nAccumulative Damage increases \nyour damage by % each time\nyou achieve 5 combos.\n\nThe more combos you do,\nthe higher the damage percent.",
+  "tr": "[DICA 80]\nO Dano acumulado\naumenta seu dano em\n% a cada 5 combos.\n\nQuanto mais combos,\nmaior a porcentagem.",
+  "max": 990,
+  "w": 34
+ }
+]

@@ -1,0 +1,320 @@
+[
+ {
+  "en": "Guard",
+  "tr": "Guarda",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Daisy",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Isidora",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Becky",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Lani",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Lennon",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Jason",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Vella",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Bliss",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Stalla",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Brander",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Equipment Merchant",
+  "tr": "Vendedor de equip.",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Item Merchant",
+  "tr": "Vendedor de itens",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Storekeeper",
+  "tr": "Lojista",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Blacksmith",
+  "tr": "Ferreiro",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Riturdo",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "E. Merchant",
+  "tr": "Vend. equip.",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Seeley",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Conner",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "E.Merchant",
+  "tr": "Vend.equip.",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Adel",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Cash",
+  "tr": "Loja K",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Engineer",
+  "tr": "Engenheiro",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Cliff",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Selina",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Bruno",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Adora",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Chloe",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Urojen",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Ierre",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Xeranos",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Kendrick",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Sally",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Lorain",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Avril",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Cindy",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Clack",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Edwin",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Paul",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Bianca",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Anna",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Captain",
+  "tr": "Capitão",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Conrad",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Estern",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Herald",
+  "tr": "Arauto",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Noel",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Steiner",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Rian",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Yeriel",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Jayce",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Lucia",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Maid",
+  "tr": "Criada",
+  "max": 27,
+  "w": 20
+ },
+ {
+  "en": "Bhit",
+  "tr": "",
+  "max": 27,
+  "w": 20
+ }
+]

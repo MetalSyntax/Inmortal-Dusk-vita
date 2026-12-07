@@ -1,0 +1,4304 @@
+[
+ {
+  "en": "Worn Sword",
+  "tr": "Espada gasta",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rusty Sword",
+  "tr": "Espada enferrujada",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sturdy Sword",
+  "tr": "Espada robusta",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Reinforced Sword",
+  "tr": "Espada reforcada",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Karma Sword",
+  "tr": "Espada Karma",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nego sword",
+  "tr": "Espada Nego",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Spar Sword",
+  "tr": "Espada Spar",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Iron Sword",
+  "tr": "Espada de ferro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Giant Sword",
+  "tr": "Espada gigante",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lion Sword",
+  "tr": "Espada leao",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gunsunjung Sword",
+  "tr": "Espada Gunsunjung",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ghost Sword",
+  "tr": "Espada fantasma",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Wolf Sword",
+  "tr": "Espada lobo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Captain Sword",
+  "tr": "Espada de capitão",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Chris Sword",
+  "tr": "Espada Chris",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Counter Sword",
+  "tr": "Espada contra",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Are",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tour",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Spin",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tammuz",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Verid",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Asmote",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Jin",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rotima",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Leuf",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ena",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Elf",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sillima",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Wakil",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bera",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Yst",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kiba",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nota",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Loisy",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lene",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pagai",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Leon",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Weiner",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Palma",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hevibu",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Orihor",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Heil",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Zurun",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lanos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Poz",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Seneske",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Orchi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hawke",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cross",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Erst",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pogel",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Alloces",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Deverre",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Edge",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Old Sword",
+  "tr": "Espada velha",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mithril Sword",
+  "tr": "Espada de mithril",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Broad Sword",
+  "tr": "Espada larga",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Short Sword",
+  "tr": "Espada curta",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bastard Sword",
+  "tr": "Espada bastarda",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hero Sword",
+  "tr": "Espada de herói",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Legacy Sword",
+  "tr": "Espada legado",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Fighter Sword",
+  "tr": "Espada lutador",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Blood Sword",
+  "tr": "Espada de sangue",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Saber",
+  "tr": "Sabre",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gladius",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Shiny Sword",
+  "tr": "Espada brilhante",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Blade",
+  "tr": "Lamina",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Metal Sword",
+  "tr": "Espada metalica",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rakshasa Sword",
+  "tr": "Espada Rakshasa",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Frozen Sword",
+  "tr": "Espada congelada",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Grimma",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Avili",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Axinite",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rothes",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ally",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hite",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Wumao",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dex",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Orobas",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Camel",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Corona",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mors",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Xero",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Toray",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tute",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Feather",
+  "tr": "Pena",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bonnie",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Spre",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lydia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gania",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Spell",
+  "tr": "Feitiço",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kilia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cruel",
+  "tr": "Cruel",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pasao",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Taas",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "K'mun",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hara",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pirune",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Acinth",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Aura",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Fey",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Niss",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Empire",
+  "tr": "Imperio",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sotira",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Yari",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nigma",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pares",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tio",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Merfin",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Frayed Whip",
+  "tr": "Chicote pudo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Leather Whip",
+  "tr": "Chicote de couro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tough Whip",
+  "tr": "Chicote duro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Wooden Whip",
+  "tr": "Chicote de madeira",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sturdy Whip",
+  "tr": "Chicote robusto",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dou-bladed Whip",
+  "tr": "Chicote duas laminas",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Torturer Whip",
+  "tr": "Chicote carrasco",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tamer Whip",
+  "tr": "Chicote domador",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Snake Skin Whip",
+  "tr": "Chicote pele cobra",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Anaconda Whip",
+  "tr": "Chicote anaconda",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Chain Whip",
+  "tr": "Chicote de corrente",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Quirt",
+  "tr": "Rebenque",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dice Whip",
+  "tr": "Chicote dados",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Wire Strap Whip",
+  "tr": "Chicote de arame",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Certified Whip",
+  "tr": "Chicote certificado",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Solar Whip",
+  "tr": "Chicote solar",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Animus",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Foresight",
+  "tr": "Previsao",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hepa",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Etar",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Topia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Biasi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Death",
+  "tr": "Morte",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hierro",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Xex",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bune",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cherry",
+  "tr": "Cereja",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Perok",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pacien",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nors",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hudrina",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kichael",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ruuv",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lanada",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Maira",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Laudi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Heina",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ligis",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Vine",
+  "tr": "Videira",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pekuni",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Epik",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Heman",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Zilio",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Choe",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Clip",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Esso",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Podina",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Aris",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Begalo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bajin",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tasha",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Fonas",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tymid",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mirani",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Power Globe",
+  "tr": "Luva de poder",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sipello Globe",
+  "tr": "Luva Sipello",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nira Globe",
+  "tr": "Luva Nira",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tabura Globe",
+  "tr": "Luva Tabura",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gapello Globe",
+  "tr": "Luva Gapello",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bija Globe",
+  "tr": "Luva Bija",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Extreme Globe",
+  "tr": "Luva extrema",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Faith Globe",
+  "tr": "Luva da fé",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Metal Deck Globe",
+  "tr": "Luva de metal",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dual Globe",
+  "tr": "Luva dupla",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Soul Globe",
+  "tr": "Luva da alma",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Violet Globe",
+  "tr": "Luva violeta",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Age Globe",
+  "tr": "Luva da era",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dragon Globe",
+  "tr": "Luva dragao",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mage Globe",
+  "tr": "Luva de mago",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Absolute Globe",
+  "tr": "Luva absoluta",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ffizier",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Oijo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mahes",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Wizard",
+  "tr": "Feiticeiro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ritzitas",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Howlite",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cure",
+  "tr": "Cura",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Poison",
+  "tr": "Veneno",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Glina",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ervo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "K'nos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tria",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Arina",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Leif",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Jou",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kizna",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Terre",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Toride",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ruby",
+  "tr": "Rubi",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Paradi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Aeror",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tiji",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Panak",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kuna",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kasianu",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gremory",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Vepar",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ara",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kismo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Eva",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sekos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Amble",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Aebili",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hed",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Luto",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Fiance",
+  "tr": "Noivo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pito",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Wakare",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Onyx",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Froy",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Paracion",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nakafe",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Morveno",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lime",
+  "tr": "Lima",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mika",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kimber",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Opal",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Aanz",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Labeden",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Snopi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Basemo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Piga",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Podumen",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Uvar",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ross",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Montes",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Garets",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nanur",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tsueri",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Polio",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Insula",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nique",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Maria",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dusa",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nume",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dechao",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Narceria",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Linzia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Passe",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rooney",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lidero",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Izur",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Asiria",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Harry",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Maine",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Aeus",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Damai",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Jay",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hana",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Master",
+  "tr": "Mestre",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Vice",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Izzy",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Freja",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rainy Light",
+  "tr": "Luz da chuva",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mitchi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nediro",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mohe",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Saturn",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Zukyung",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Prize",
+  "tr": "Prêmio",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Labos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Laiten",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Heria",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gospell",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Conso",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Passero",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Siath",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Martina",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Modai",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ganvi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Buxemon",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tosse",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Maestro",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Flow",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ligas",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Venito",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kragon",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Luchita",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Eyad",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Claycle",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Veo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ikotsu",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Depa",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "D'ye",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Konit",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Luzba",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cratia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cover",
+  "tr": "Cobertura",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Amant",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Une",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lakusso",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lover",
+  "tr": "Amante",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sporam",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ransea",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Celenie",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Setrre",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Holov",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Masto",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Polaris",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ole",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sinjeo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Muchi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Baun",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Yanic",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Barbara",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Imperial",
+  "tr": "Imperial",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lussia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rachi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Acho",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ezino",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pertona",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ashura",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cain",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sepia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Scale",
+  "tr": "Escama",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ferarin",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ciro",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Yasiru",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Teian",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dra",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Victu",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dazzini",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gertua",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Phili",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tugi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cholarast",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Varican",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Seppel",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Chiletu",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Entai",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kass",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Marpie",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cursiter",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Charoa",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Marlary",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gai",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Beten",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gehet",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "S'rang",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Toniko",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hatra",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nozzela",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pram",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Korei",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Roto",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Haniko",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lence",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rainbow",
+  "tr": "Arco-iris",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sion",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tida",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Leso",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lugajun",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ome",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mentor",
+  "tr": "Mentor",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dakion",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tukas",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Billy\n&\nBoram",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kosti",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mirage",
+  "tr": "Miragem",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sedu",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kidi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Jagnos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Miedo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tenos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lithis",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Zanna",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Chamro",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Merr",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sleo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Monia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Uchi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kiwan",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Spier",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gorgon",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Banni",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Orpis",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Curtos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rambar",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Remory",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Liax",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Velia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Delos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Jicoln",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Torres",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Purak",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lielle",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sirius",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lepor",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Satnet",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Garlac",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lateno",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Legos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rins",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lepert",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Koh",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rante",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rede",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tambu",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Laci",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Opaar",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lucy",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Planey",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Venom",
+  "tr": "Peconha",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Limas",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Giath",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mazii",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mercury",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Meku",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Order",
+  "tr": "Ordem",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tanit",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Minmi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Jua",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Amigo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Genne",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Vanbutz",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Glacier",
+  "tr": "Geleira",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Elev",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Chenny",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Naras",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gardi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Serri",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Schubart",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lekato",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pojung",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cisne",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Uther",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Brorey",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bareth Necklace",
+  "tr": "Colar Bareth",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pazzi Necklace",
+  "tr": "Colar Pazzi",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bivo Necklace",
+  "tr": "Colar Bivo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mai Necklace",
+  "tr": "Colar Mai",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lius Necklace",
+  "tr": "Colar Lius",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Triss Necklace",
+  "tr": "Colar Triss",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Arth Necklace",
+  "tr": "Colar Arth",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nesda Necklace",
+  "tr": "Colar Nesda",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Demon Necklace",
+  "tr": "Colar Demon",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Frehi Necklace",
+  "tr": "Colar Frehi",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Keld Necklace",
+  "tr": "Colar Keld",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Yajad Necklace",
+  "tr": "Colar Yajad",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Fermon Necklace",
+  "tr": "Colar Fermon",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dessi Necklace",
+  "tr": "Colar Dessi",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ado Necklace",
+  "tr": "Colar Ado",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Geras Necklace",
+  "tr": "Colar Geras",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nezia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bolac",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Anes",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Phoenix",
+  "tr": "Fenix",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Andras",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kara",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Elios",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Larre",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Spiegel",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pumot",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lomar",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hajes",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Buon",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Geto",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sabi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Celle",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Balam",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bunos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Xetis",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lebea",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Limessi",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "A'aksse",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Limp",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Magor",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bumatun",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Onred",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Zephyr",
+  "tr": "Zefiro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Pirus",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Padum",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Daimon",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ade",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ceo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kataro",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Templar",
+  "tr": "Templario",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Saarp",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sidin",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Athena",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Reggo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Caria",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Leucite Ring",
+  "tr": "Anel Leucite",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Veril Ring",
+  "tr": "Anel Veril",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Karxai Ring",
+  "tr": "Anel Karxai",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Crusobe Ring",
+  "tr": "Anel Crusobe",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lundum Ring",
+  "tr": "Anel Lundum",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Daiamond Ring",
+  "tr": "Anel de diamante",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sythe Ring",
+  "tr": "Anel Sythe",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Clay Ring",
+  "tr": "Anel de argila",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Opherd Ring",
+  "tr": "Anel Opherd",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Light Ling",
+  "tr": "Anel de luz",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Paisser Ring",
+  "tr": "Anel Paisser",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Florai Ring",
+  "tr": "Anel Florai",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rope Ring",
+  "tr": "Anel de corda",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Armadi Ring",
+  "tr": "Anel Armadi",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Spezar Ring",
+  "tr": "Anel Spezar",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rhodolite Ring",
+  "tr": "Anel Rhodolite",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ria",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Damy",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cerme",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Force",
+  "tr": "Força",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Peccanite",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "July",
+  "tr": "Julho",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Maujun",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Aion",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nairun",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Socer",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rossina",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Branti",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dew",
+  "tr": "Orvalho",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sartin",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hilog",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Kopel",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cube",
+  "tr": "Cubo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tafe",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Baster",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Zircon",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Karsedo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Jirail",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Merlin",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dock",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Eros",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Titane",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tals",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Smith",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Halla",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Flowstone",
+  "tr": "Estalagmite",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Tomso",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Troll",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ajeo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Georgia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Yuga",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Daepo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Jisuk",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ploma",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Qudan",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "HP Potion (S)",
+  "tr": "Poção HP (S)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "HP Potion (M)",
+  "tr": "Poção HP (M)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "HP Potion (L)",
+  "tr": "Poção HP (L)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "HP Potion (Jumbo)",
+  "tr": "Poção HP (Jumbo)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "HP Potion (Deluxe)",
+  "tr": "Poção HP (Deluxe)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "SP Potion (S)",
+  "tr": "Poção SP (S)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "SP Potion (M)",
+  "tr": "Poção SP (M)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "SP Potion (L)",
+  "tr": "Poção SP (L)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "SP Potion (Jumbo)",
+  "tr": "Poção SP (Jumbo)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "SP Potion (Deluxe)",
+  "tr": "Poção SP (Deluxe)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Multi Potion (S)",
+  "tr": "Poção Multi (S)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Multi Potion (M)",
+  "tr": "Poção Multi (M)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Multi Potion (L)",
+  "tr": "Poção Multi (L)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Multi Potion (Jumbo)",
+  "tr": "Poção Multi (Jumbo)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Multi Potion (Deluxe)",
+  "tr": "Poção Multi (Deluxe)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Skill Vial",
+  "tr": "Frasco habilidade",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Attack Vial",
+  "tr": "Frasco de ataque",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Defense Vial",
+  "tr": "Frasco de defesa",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Critical Rate Vial",
+  "tr": "Frasco taxa critica",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Critical Damage Vial",
+  "tr": "Frasco dano critico",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Skill Damage Vial",
+  "tr": "Frasco dano habilid.",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Evasion Vial",
+  "tr": "Frasco de esquiva",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hit Rate Vial",
+  "tr": "Frasco de precisao",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Defense Pierce Vial",
+  "tr": "Frasco perfura def.",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Accumulative Damage Vial",
+  "tr": "Frasco dano acumulado",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Absorption Vial",
+  "tr": "Frasco de absorção",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Cooldown Time Vial",
+  "tr": "Frasco de recarga",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Recovery Vial",
+  "tr": "Frasco de recuperação",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "SP Consumption Vial",
+  "tr": "Frasco consumo SP",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Fatal Strike Vial",
+  "tr": "Frasco golpe fatal",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Max HP Potion",
+  "tr": "Poção HP max.",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Max SP Potion",
+  "tr": "Poção SP max.",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Return Scroll",
+  "tr": "Pergaminho de retorno",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Reed Teleport",
+  "tr": "Teleporte Leed",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Runo Teleport",
+  "tr": "Teleporte Runo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Eden Teleport",
+  "tr": "Teleporte Eden",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Campsite Teleport",
+  "tr": "Teleporte acampamento",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Resurrection",
+  "tr": "Ressurreição",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Property Change",
+  "tr": "Troca de atributo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Simple Enchant",
+  "tr": "Encanto simples",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Stat Reset",
+  "tr": "Redefinir atributos",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Skill Reset",
+  "tr": "Redefinir habilidades",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Skill Points",
+  "tr": "Pontos de habilidade",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Technique Points",
+  "tr": "Pontos de tecnica",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mediocre Artifact Box",
+  "tr": "Caixa artefato comum",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Superior Artifact Box",
+  "tr": "Caixa artefato superior",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Supreme Artifact Box",
+  "tr": "Caixa artefato suprema",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Special Artifact Box",
+  "tr": "Caixa artefato especial",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "18 Slot Bag",
+  "tr": "Bolsa de 18 espacos",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "M. Forging Stone",
+  "tr": "Pedra de forja M.",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "S. Forging Stone",
+  "tr": "Pedra de forja S.",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Life Orb",
+  "tr": "Orbe de vida",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mana Orb",
+  "tr": "Orbe de mana",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bravery Orb",
+  "tr": "Orbe de bravura",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Protection Orb",
+  "tr": "Orbe de proteção",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Raging Orb",
+  "tr": "Orbe de fúria",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Fatal Orb",
+  "tr": "Orbe fatal",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Critical Orb",
+  "tr": "Orbe de critico",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Evasion Orb",
+  "tr": "Orbe de esquiva",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Accuracy Orb",
+  "tr": "Orbe de precisao",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Piercing Orb",
+  "tr": "Orbe de perfurante",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Multiplying Orb",
+  "tr": "Orbe de multiplicador",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Absorptive Orb",
+  "tr": "Orbe de absorvente",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Time Orb",
+  "tr": "Orbe de tempo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Healing Orb",
+  "tr": "Orbe de cura",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Knowledge Orb",
+  "tr": "Orbe de saber",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Alternative Orb",
+  "tr": "Orbe de alternativo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gold Orb",
+  "tr": "Orbe de ouro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lucky Orb",
+  "tr": "Orbe de sorte",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Technique Orb",
+  "tr": "Orbe de tecnica",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lasting Orb",
+  "tr": "Orbe de duração",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Experience Orb",
+  "tr": "Orbe de experiência",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Mushroom Juice",
+  "tr": "Suco de cogumelo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ars",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ogre Skin",
+  "tr": "Pele de ogro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Scrap Iron",
+  "tr": "Sucata",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sticky Mucus",
+  "tr": "Muco pegajoso",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Red Golem Horn",
+  "tr": "Chifre golem vermelho",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Scourel",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Efos",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Rinea",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bomb",
+  "tr": "Bomba",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Herald's Belonging",
+  "tr": "Pertence do arauto",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Jumbled Scrap Iron",
+  "tr": "Sucata misturada",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lunes",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Shining Ring",
+  "tr": "Anel brilhante",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Engine",
+  "tr": "Motor",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ertan",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Seeley's Necklace",
+  "tr": "Colar de Seeley",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Seeley's Boots",
+  "tr": "Botas de Seeley",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Folium",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bona",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Iron Piece",
+  "tr": "Peça de ferro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Unsmelted Basium",
+  "tr": "Basium bruto",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Prison Key",
+  "tr": "Chave da prisão",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Portia",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Nero",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Terra",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Clava",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Complete Basium",
+  "tr": "Basium completo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Replica S Rank Mercenary Badge",
+  "tr": "Réplica insígnia S",
+  "max": 30,
+  "w": 34
+ },
+ {
+  "en": "Authentic B Rank Mercenary Badge",
+  "tr": "Insígnia merc. B real",
+  "max": 32,
+  "w": 34
+ },
+ {
+  "en": "Sweet Juice",
+  "tr": "Suco doce",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Garoy",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Birr",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sour Juice",
+  "tr": "Suco azedo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Baron",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Hibee",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sus",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Red Bead",
+  "tr": "Conta vermelha",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Blue Bead",
+  "tr": "Conta azul",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bud",
+  "tr": "Broto",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Dented Scrap Iron",
+  "tr": "Sucata amassada",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Clear Gem",
+  "tr": "Gema clara",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Fruit",
+  "tr": "Fruta",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Red Stone",
+  "tr": "Pedra vermelha",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Silver Stone",
+  "tr": "Pedra prateada",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gold Stone",
+  "tr": "Pedra dourada",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Skeleton Bone",
+  "tr": "Osso de esqueleto",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bat Eyeball",
+  "tr": "Olho de morcego",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Treasure Chest",
+  "tr": "Baú do tesouro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Letter",
+  "tr": "Carta",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lucid Necklace",
+  "tr": "Colar lucido",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Recipe",
+  "tr": "Receita",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Sabo",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Jup",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Reinforced Iron",
+  "tr": "Ferro reforçado",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Golem Core",
+  "tr": "Núcleo de golem",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Magic Stone",
+  "tr": "Pedra mágica",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Fire Core",
+  "tr": "Núcleo de fogo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ice Core",
+  "tr": "Núcleo de gelo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Earth Core",
+  "tr": "Núcleo de terra",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Bez",
+  "tr": "",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gold",
+  "tr": "Ouro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Critical Orb Scroll",
+  "tr": "Perg. orbe de critico",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Evasion Orb Scroll",
+  "tr": "Perg. orbe de esquiva",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Accuracy Orb Scroll",
+  "tr": "Perg. orbe de precisao",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Piercing Orb Scroll",
+  "tr": "Perg. orbe de perfurante",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Multiplying Orb Scroll",
+  "tr": "Perg. orbe de multiplicador",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Absorptive Orb Scroll",
+  "tr": "Perg. orbe de absorvente",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Time Orb Scroll",
+  "tr": "Perg. orbe de tempo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Healing Orb Scroll",
+  "tr": "Perg. orbe de cura",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Knowledge Orb Scroll",
+  "tr": "Perg. orbe de saber",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Alternative Orb Scroll",
+  "tr": "Perg. orbe de alternativo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Gold Orb Scroll",
+  "tr": "Perg. orbe de ouro",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lucky Orb Scroll",
+  "tr": "Perg. orbe de sorte",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Technique Orb Scroll",
+  "tr": "Perg. orbe de tecnica",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Lasting Orb Scroll",
+  "tr": "Perg. orbe de duração",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Experience Orb Scroll",
+  "tr": "Perg. orbe de experiência",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ace Admission Ticket",
+  "tr": "Ingresso Masmorra As",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ace Admission+Drop Rate",
+  "tr": "Entrada As+Drop",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ace Admission+ATK",
+  "tr": "Entrada As+ATK",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ace Admission+DEF",
+  "tr": "Entrada As+DEF",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ace Admission+HP",
+  "tr": "Entrada As+HP",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ace Pass (1 Day)",
+  "tr": "Passe As (1 dia)",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ace (1 Day)+Drop Rate",
+  "tr": "As (1 dia)+Drop",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ace (3 Day)+Drop Rate",
+  "tr": "As (3 dias)+Drop",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ace (7 Day)+Drop Rate",
+  "tr": "As (7 dias)+Drop",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Ace (10 Day)+Drop Rate",
+  "tr": "As (10 dias)+Drop",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Abyss Admission Ticket",
+  "tr": "Ingresso Masm. Abismo",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Abyss Admission+3Pt",
+  "tr": "Entrada Abismo+3Pt",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Abyss Admission+6Pt",
+  "tr": "Entrada Abismo+6Pt",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Abyss Admission+9Pt",
+  "tr": "Entrada Abismo+9Pt",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Abyss Admission+12Pt",
+  "tr": "Entrada Abismo+12Pt",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Abyss Admission+24Pt",
+  "tr": "Entrada Abismo+24Pt",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Abyss Admission+36Pt",
+  "tr": "Entrada Abismo+36Pt",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Novice Set",
+  "tr": "Conjunto novato",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Intermediate Set",
+  "tr": "Conjunto intermediario",
+  "max": 27,
+  "w": 34
+ },
+ {
+  "en": "Expert Set",
+  "tr": "Conjunto experiente",
+  "max": 27,
+  "w": 34
+ }
+]

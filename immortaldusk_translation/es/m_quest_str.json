@@ -1,0 +1,4586 @@
+[
+ {
+  "en": "Today is the day.",
+  "tr": "Hoy es el día.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Finally I'm taking the Graduation Test. If I pass, I'll graduate the Leed Academy and can travel Immortal Dusk as an official knight!",
+  "tr": "¡Por fin haré la prueba de graduación! Si la paso, me graduaré de la Academia de Leed y podré recorrer Immortal Dusk como caballero oficial.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "20 years ago I lost my memories, but I've known there's something around me that's protecting me in some way, somehow.",
+  "tr": "Hace 20 inviernos perdí mis recuerdos, pero sé que algo a mi alrededor me protege de alguna manera.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now I can have a chance to figure it out, only if I pass this test.",
+  "tr": "Ahora tengo la oportunidad de averiguarlo, pero solo si apruebo esta prueba.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Okay, my first text objective is to get Fresh Mushroom Juice.",
+  "tr": "Bien, mi primer objetivo es conseguir Jugo de hongo fresco.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Those monsters look like mushrooms. Maybe they have the juice.",
+  "tr": "Esos monstruos parecen hongos. Quizás tengan el jugo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I should press OK or touch the Attack button to attack monsters. ",
+  "tr": "Debo presionar OK o tocar el botón de Ataque para atacar a los monstruos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've got 5 potions from the Academy. They'll be enough to keep me alive for this hunting.",
+  "tr": "La Academia me dio 5 pociones. Serán suficientes para sobrevivir a esta cacería.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I should go to the Menu and add the potions to a hotkey for efficient combat. If I can't handle the game speed, I can slow it down in the Options window.",
+  "tr": "Debería ir al Menú y asignar las pociones a un atajo para combatir mejor. Si no puedo con la velocidad del juego, puedo bajarla en la ventana de Opciones.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I should finish collecting Fresh Mushroom Juice quickly because I want to wait for Bhit.",
+  "tr": "Debo terminar de recolectar el Jugo de hongo fresco rápido, porque quiero esperar a Bhit.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Graduation Test 1]\nYou have acquired the quest.",
+  "tr": "[Prueba de graduación 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Graduation Test 1]\nYou have finished the quest.",
+  "tr": "[Prueba de graduación 1]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Graduation Test Report 1]\nYou have acquired the quest.",
+  "tr": "[Informe de la prueba de graduación 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Did you bring your test results?",
+  "tr": "¿Trajiste los resultados de tu prueba?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, here.",
+  "tr": "Sí, aquí están.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Both of you brought everything, but Key, what took you so long?",
+  "tr": "Ambos trajeron todo, pero Kay, ¿por qué tardaste tanto?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I expected better from you.",
+  "tr": "Esperaba más de ti.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I didn't think the speed would matter.",
+  "tr": "No pensé que la velocidad importara.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're the first in your class, and yet you're the last one to submit the test results. For you Bhit, I know you did your best.",
+  "tr": "Eres el primero de tu clase y aun así fuiste el último en entregar los resultados. Bhit, sé que diste lo mejor de ti.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I had a reason, but I don't want to talk about it.",
+  "tr": "Tuve una razón, pero no quiero hablar de ello.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Well, then but I won't ask further. You're dismissed.",
+  "tr": "Bueno, entonces no preguntaré más. Pueden retirarse.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Test Report 1]\nYou have finished the quest.\n- 2 HP Potion (S) obtained. -",
+  "tr": "[Informe de la prueba 1]\nHas completado la misión.\n- Obtuviste 2 Poción de HP (S). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What's the second test?",
+  "tr": "¿Cuál es la segunda prueba?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Your second test requires partnership and patience.",
+  "tr": "Tu segunda prueba requiere compañerismo y paciencia.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And as you know, you'll perform it in a party of two.",
+  "tr": "Y como sabes, la harán en un grupo de dos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The party is determined by the order that you've submitted your test results.",
+  "tr": "El grupo se determina por el orden en que entregaron los resultados.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Therefore, you Kay will partner up with Bhit.",
+  "tr": "Por lo tanto, Kay, tú harás pareja con Bhit.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What's our objective?",
+  "tr": "¿Cuál es nuestro objetivo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "When you enter deep inside the South Saren Forest, you'll see Mush4. Your objective is to collect a poisonous ingredient from the monsters.",
+  "tr": "Al adentrarte en el Bosque Saren Sur, verás a los Mush4. Su objetivo es recolectar un ingrediente venenoso de esos monstruos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "A poisonous ingredient?",
+  "tr": "¿Un ingrediente venenoso?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Worry not; this test is to determine your eligibility to graduate, not to kill you.",
+  "tr": "No se preocupen; esta prueba es para determinar si pueden graduarse, no para matarlos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Got it. We'll be right back.",
+  "tr": "Entendido. Volvemos enseguida.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I expect better results this time.",
+  "tr": "Espero mejores resultados esta vez.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Graduation Test 2]\nYou have acquired the quest.",
+  "tr": "[Prueba de graduación 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This poison only causes a mild paralysis effect, unlike some others that can kill an elephant.",
+  "tr": "Este veneno solo causa una parálisis leve, a diferencia de otros que pueden matar a un elefante.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Because it's being used widely as a medical anesthetic, we thought we could use this test to let our students have an experience with it.",
+  "tr": "Como se usa mucho como anestésico médico, pensamos que podíamos usar esta prueba para que nuestros alumnos lo experimentaran.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You didn't fail me.",
+  "tr": "No me fallaste.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How are you?",
+  "tr": "¿Cómo están?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We're okay, although my fingers are still tingly from toughing the poison.",
+  "tr": "Estamos bien, aunque aún me hormiguean los dedos de tocar el veneno.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "(Bhit came back without a scratch. Maybe Kay is stronger than I thought..)",
+  "tr": "(Bhit volvió sin un rasguño. Quizás Kay es más fuerte de lo que pensaba...)",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Graduation Test 2]\nYou have finished the quest.\n- Level 7 Jacket Passero obtained. -",
+  "tr": "[Prueba de graduación 2]\nHas completado la misión.\n- Obtuviste Chaqueta Passero Nv. 7. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Your third test is combat.",
+  "tr": "Tu tercera prueba es de combate.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Since one of you is the first in the class and the other is the last, I can't say how this test would turn out.",
+  "tr": "Como uno de ustedes es el primero de la clase y el otro el último, no puedo decir cómo saldrá esta prueba.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Kay, you may be at the top of the class, but you can't do this alone.",
+  "tr": "Kay, quizás seas el mejor de la clase, pero no puedes hacerlo solo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I understand you're worried, but Bhit isn't as weak as you think.",
+  "tr": "Entiendo que te preocupes, pero Bhit no es tan débil como crees.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "In fact, he's better than me in many aspects.",
+  "tr": "De hecho, es mejor que yo en muchos aspectos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hmm..",
+  "tr": "Mmm...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are we fighting monsters for this test, anyway?",
+  "tr": "¿Vamos a pelear contra monstruos en esta prueba?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Your target is Serpent2 deep inside the Saren Forest. They're the most aggressive kind in the entire Silent Woods.",
+  "tr": "Su objetivo son los Serpent2 en lo profundo del Bosque Saren. Son los más agresivos de todo el Bosque Silencioso.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We're trying to inhibit their multiplication every chance we get, so they won't be a problem to us.",
+  "tr": "Intentamos frenar su multiplicación cada vez que podemos, para que no sean un problema para nosotros.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Got it.",
+  "tr": "Entendido.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Graduation Test 3]\nYou have acquired the quest.",
+  "tr": "[Prueba de graduación 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't underestimate Loop Serpents.",
+  "tr": "No subestimen a las serpientes Loop.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Anything can happen in the forest. Keep your eyes peeled and stay on guard.",
+  "tr": "En el bosque puede pasar cualquier cosa. Estén atentos y en guardia.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "There you go.",
+  "tr": "Aquí tiene.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm impressed. I really didn't think you could make it.",
+  "tr": "Estoy impresionado. De verdad no pensé que lo lograrían.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "As you may know, the last test is so difficult that only a few teams have passed it in the entire history of the Academy.",
+  "tr": "Como quizás sepan, la última prueba es tan difícil que solo unos pocos equipos la han pasado en toda la historia de la Academia.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You'd better prepare yourself thoroughly.",
+  "tr": "Será mejor que se preparen a fondo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Graduation Test 3]\nYou have finished the quest.\n- Level 7 Shoes Gorgon obtained. -",
+  "tr": "[Prueba de graduación 3]\nHas completado la misión.\n- Obtuviste Zapatos Gorgon Nv. 7. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Our last test is to hunt Ogres. Is that right?",
+  "tr": "Nuestra última prueba es cazar ogros. ¿Es correcto?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes.",
+  "tr": "Sí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Ogres..",
+  "tr": "Ogros...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Ogres are in the deepest part of the Saren Forest. They're so big and strong, even an army of mercenaries has a hard time hunting them.",
+  "tr": "Los ogros viven en lo más profundo del Bosque Saren. Son tan grandes y fuertes que hasta un ejército de mercenarios tiene problemas para cazarlos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Then how do you expect just the two of us..",
+  "tr": "Entonces, ¿cómo espera que solo nosotros dos...?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I said an army of mercenaries. You're of an entirely different caliber; apprentice knights are trained to employ the power of Solar at will.",
+  "tr": "Dije un ejército de mercenarios. Ustedes son de otro calibre; los caballeros aprendices están entrenados para usar el poder de Solar a voluntad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Both of you are more or less in the middle ranks of the Academy, meaning you're expected to handle Ogres without killing yourself, if not with breeze.",
+  "tr": "Los dos están más o menos en el rango medio de la Academia, así que se espera que puedan con los ogros sin matarse, si no con facilidad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Besides if you can't kill Ogres, you don't deserve to be knighted anyway.",
+  "tr": "Además, si no pueden matar ogros, no merecen ser caballeros.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What I'm really worried is that Bhit might get in your way.",
+  "tr": "Lo que realmente me preocupa es que Bhit te estorbe.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The Academy has many great expectations from you. Your promotion to knight is guaranteed, regardless of this test results.",
+  "tr": "La Academia tiene grandes expectativas en ti. Tu ascenso a caballero está garantizado, sin importar el resultado de esta prueba.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Besides, you already passed that test.",
+  "tr": "Además, ya pasaste esa prueba.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I don't want to repeat myself, but I don't want to go to that place or be given special treatment.",
+  "tr": "No quiero repetirme, pero no quiero ir a ese lugar ni recibir trato especial.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "..I understand.",
+  "tr": "...Entiendo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Go with Bhit and bring me Ogre Skin. ",
+  "tr": "Ve con Bhit y tráeme Piel de ogro.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you accomplish this mission, you'll be promoted to the official Knights of Leed.",
+  "tr": "Si cumples esta misión, serás ascendido a caballero oficial de Leed.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": " Kay.",
+  "tr": " Kay.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I know you want to graduate, but your life is more important. If things get out of hand, run and save yourself.",
+  "tr": "Sé que quieres graduarte, pero tu vida es más importante. Si las cosas se salen de control, huye y ponte a salvo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Nothing can get out of my hand. You know that.",
+  "tr": "Nada se me sale de control. Tú lo sabes.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Graduation Test 4]\nYou have acquired the quest.",
+  "tr": "[Prueba de graduación 4]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Ogres are so strong, even I can't handle them by myself.",
+  "tr": "Los ogros son tan fuertes que ni yo puedo con ellos solo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't be overconfident.",
+  "tr": "No te confíes.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Graduation Test 4]\nYou have finished the quest.",
+  "tr": "[Prueba de graduación 4]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "..K-Kay? ",
+  "tr": "¿K-Kay?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Where on earth have you been?!",
+  "tr": "¡¿Dónde demonios has estado?!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Tell me everything. Start with how Bhit died and you've become the Heir.",
+  "tr": "Cuéntamelo todo. Empieza por cómo murió Bhit y cómo te convertiste en el Heredero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Speru Desert]\nYou have acquired the quest.",
+  "tr": "[Desierto Speru]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Speru Desert]\nYou have finished the quest.",
+  "tr": "[Desierto Speru]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Oasis]\nYou have acquired the quest.",
+  "tr": "[Hacia el oasis]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Why are you still doing in here?",
+  "tr": "¿Por qué sigues aquí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Phew, I feel better now.",
+  "tr": "Uf, ya me siento mejor.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How long are you planning to stay here?",
+  "tr": "¿Cuánto piensas quedarte aquí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't rush me. I've got something to do before we go to Runo.",
+  "tr": "No me apures. Tengo algo que hacer antes de ir a Runo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Oasis]\nYou have finished the quest.",
+  "tr": "[Hacia el oasis]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What do I do now?",
+  "tr": "¿Qué hago ahora?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What's up with so many questions? Can't you just let me take a break? ",
+  "tr": "¿Por qué tantas preguntas? ¿No puedes dejarme descansar un poco?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I don't have time to waste. I have to get to the Eastern Continent.",
+  "tr": "No tengo tiempo que perder. Tengo que llegar al Continente Este.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Nagging isn't the best way of asking for help, don't you think?",
+  "tr": "Quejarse no es la mejor manera de pedir ayuda, ¿no crees?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Besides, I don't even know why you're in such a hurry.",
+  "tr": "Además, ni siquiera sé por qué tienes tanta prisa.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You must be some kind of nobleman, wearing expensive clothes like that. Well Your Highness, I humble mercenary need rest.",
+  "tr": "Debes de ser algún noble, con esa ropa tan cara. Pues bien, Su Alteza, este humilde mercenario necesita descansar.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm sorry, but I need to go to Leed. There's something I must do. ",
+  "tr": "Lo siento, pero necesito ir a Leed. Hay algo que debo hacer.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Alright, alright! God, you're as stubborn as a mule. Okay, I'll tell you.",
+  "tr": "¡Está bien, está bien! Dios, eres terco como una mula. Bueno, te lo diré.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Like I said earlier, the latest earthquake has weakened the protective shield around this country.",
+  "tr": "Como dije antes, el último terremoto debilitó el escudo protector de este país.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "As a cautionary measure to prevent monster invasion, Runo and every other state on Immortal Dusk have tightened their immigration inspection system.",
+  "tr": "Como medida de precaución contra la invasión de monstruos, Runo y todos los demás estados de Immortal Dusk han endurecido su control de inmigración.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "That means you need a solid identification card to enter any country.",
+  "tr": "Eso significa que necesitas una identificación sólida para entrar a cualquier país.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Then what you've got to do is..?",
+  "tr": "Entonces lo que tienes que hacer es...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yeap, I'm going to make us fake Mercenary Badges for entering Runo.",
+  "tr": "Sí, voy a fabricarnos insignias mercenarias falsas para entrar a Runo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "F-fake?!",
+  "tr": "¿F-falsas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't worry; I've done this many times and never been caught. I've made quite good money doing this, too.",
+  "tr": "No te preocupes; lo he hecho muchas veces y nunca me han atrapado. Hasta he ganado buen dinero con esto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What do you need to make the fake Mercenary Badges?",
+  "tr": "¿Qué necesitas para hacer las insignias mercenarias falsas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "First, bring me 15 pieces of Scrap Iron from the West Aren Desert. Search for ones looking exactly like this.",
+  "tr": "Primero, tráeme 15 trozos de Chatarra de hierro del Desierto Aren Oeste. Busca unos que se vean exactamente así.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Okay.",
+  "tr": "De acuerdo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Replica Mercenary Badge 1]\nYou have acquired the quest.",
+  "tr": "[Insignia mercenaria réplica 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'll try to make the badges as best as I can, but I'm kind of anxious because of your nagging; I might make a mistake.",
+  "tr": "Haré las insignias lo mejor que pueda, pero estoy algo ansioso por tus quejas; podría cometer un error.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've brought them.",
+  "tr": "Los trajiste.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Let's move on to the second phase.",
+  "tr": "Pasemos a la segunda fase.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Replica Mercenary Badge 1]\nYou have finished the quest.\n- Level 13 Helmet Nakafe obtained. -",
+  "tr": "[Insignia mercenaria réplica 1]\nHas completado la misión.\n- Obtuviste Casco Nakafe Nv. 13. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What do you mean, the second phase? Do you need something else?",
+  "tr": "¿A qué te refieres con la segunda fase? ¿Necesitas algo más?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Of course! In fact, Replica Mercenary Badge requires 3 kinds of materials, and you've brought just one.",
+  "tr": "¡Claro! De hecho, la insignia mercenaria réplica requiere 3 tipos de materiales y solo trajiste uno.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Next up, Sticky Mucus. I need it to replicate the pattern of the real badge.",
+  "tr": "Lo siguiente es Moco pegajoso. Lo necesito para replicar el patrón de la insignia real.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You can find Sticky Mucus from Swims. Bring me 15. That's the minimum I need.",
+  "tr": "Puedes conseguir Moco pegajoso de los Swim. Tráeme 15. Es el mínimo que necesito.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Take your time. Don't strain yourself!",
+  "tr": "Tómate tu tiempo. ¡No te esfuerces!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Unfortunately I have to. There is something I must check in the Eastern Continent.",
+  "tr": "Por desgracia, sí. Tengo algo que revisar en el Continente Este.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Replica Mercenary Badge 2]\nYou have acquired the quest.",
+  "tr": "[Insignia mercenaria réplica 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Things get messy when you're in hurry.",
+  "tr": "Las cosas salen mal cuando uno anda con prisa.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Haste makes waste. Remember that!",
+  "tr": "¡Las prisas no traen nada bueno! ¡Recuérdalo!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hey, you've brought them so quickly. Is this really your first time in the Aren Desert?",
+  "tr": "Oye, los trajiste muy rápido. ¿De verdad es tu primera vez en el Desierto Aren?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You have the makings of a good mercenary. Good job.",
+  "tr": "Tienes madera de buen mercenario. Buen trabajo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Replica Mercenary Badge 2]\nYou have finished the quest.\n- Level 13 Gloves Dazzini obtained. -",
+  "tr": "[Insignia mercenaria réplica 2]\nHas completado la misión.\n- Obtuviste Guantes Dazzini Nv. 13. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now only one material is left, but it's going to be harder to get.",
+  "tr": "Ahora solo falta un material, pero será más difícil de conseguir.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What is it?",
+  "tr": "¿Cuál es?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Golem Horns. ",
+  "tr": "Cuernos de Golem.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Golem Horns?",
+  "tr": "¿Cuernos de Golem?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, Golems have red horns on the shoulders.",
+  "tr": "Sí, los Golem tienen cuernos rojos en los hombros.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And they're the most crucial materials.",
+  "tr": "Y son los materiales más importantes.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I use them as a carving knife to replicate the pattern of the badge rank.",
+  "tr": "Los uso como cuchillo de tallado para replicar el patrón del rango de la insignia.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Golems aren't easy to deal with, but at least I don't need their horns as many as the rest.",
+  "tr": "Los Golem no son fáciles de enfrentar, pero al menos no necesito tantos cuernos como de los demás materiales.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How many exactly?",
+  "tr": "¿Cuántos exactamente?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "That's a relief.",
+  "tr": "Qué alivio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But are you sure you don't need a break before going out again?",
+  "tr": "Pero ¿seguro que no necesitas un descanso antes de salir otra vez?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't worry. I can take care of myself.",
+  "tr": "No te preocupes. Sé cuidarme solo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Okay, if you say so.",
+  "tr": "Está bien, si tú lo dices.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Replica Mercenary Badge 3]\nYou have acquired the quest.",
+  "tr": "[Insignia mercenaria réplica 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Golems are humongous. Be careful.",
+  "tr": "Los Golem son enormes. Ten cuidado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Did you bring them?",
+  "tr": "¿Los trajiste?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Wow, I can't believe you've gathered these all in such a short time.",
+  "tr": "Vaya, no puedo creer que hayas reunido todo esto en tan poco tiempo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How long do you need to make the Replica Mercenary Badges?",
+  "tr": "¿Cuánto tardas en hacer las insignias mercenarias réplica?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've been making them while you're gone. I'm done once I add the badge rank. Give me a moment.",
+  "tr": "Las he ido haciendo mientras no estabas. Termino en cuanto les agregue el rango. Dame un momento.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "There you go!",
+  "tr": "¡Aquí tienes!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What do you think? I've made your identical to mine.",
+  "tr": "¿Qué te parece? Hice la tuya idéntica a la mía.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "S Rank?! Isn't that the highest rank of mercenaries?",
+  "tr": "¿¡Rango S?! ¿No es el rango más alto de los mercenarios?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Why not? You want to best, don't you? And who knows? We might need the rank for something else later.",
+  "tr": "¿Por qué no? Quieres lo mejor, ¿no? Y quién sabe, quizás necesitemos el rango para otra cosa más adelante.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm afraid such a high rank can bring unnecessary attention to us. ",
+  "tr": "Me temo que un rango tan alto nos traiga atención innecesaria.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If that happens, we can run like hell and get out of the village. No mercenary or guard will follow us because they have to be on guard for the weakening shield. ",
+  "tr": "Si eso pasa, podemos correr como locos y salir de la aldea. Ningún mercenario ni guardia nos seguirá, porque tienen que vigilar el escudo que se debilita.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Just so you know, I'm leaving you behind if that happens.",
+  "tr": "Para que lo sepas, si eso pasa, te dejo atrás.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've been a mercenary for 10 years. I'll be ahead of you before you even know it.",
+  "tr": "Llevo 10 años de mercenario. Estaré delante de ti antes de que te des cuenta.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We've got ourselves the badges and I feel well-rested. Let's take off to Runo.",
+  "tr": "Ya tenemos las insignias y me siento descansado. Vámonos a Runo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Replica Mercenary Badge 3]\nYou have finished the quest.",
+  "tr": "[Insignia mercenaria réplica 3]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To Runo]\nYou have acquired the quest.",
+  "tr": "[Hacia Runo]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To Runo]\nYou have finished the quest.",
+  "tr": "[Hacia Runo]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Silent Runo]\nYou have acquired the quest.",
+  "tr": "[Runo silenciosa]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Silent Runo]\nYou have finished the quest.",
+  "tr": "[Runo silenciosa]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Test]\nYou have acquired the quest.",
+  "tr": "[Prueba mercenaria]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Test]\nYou have finished the quest.",
+  "tr": "[Prueba mercenaria]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now let me tell you about the mercenary test.",
+  "tr": "Ahora te hablaré de la prueba mercenaria.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "As you know, mercenaries are incapable of using skills because they don't have the ability to accumulate Solar in their body as can knights, who inherit the ability through their bloodline of nobles.",
+  "tr": "Como sabes, los mercenarios no pueden usar habilidades porque no pueden acumular Solar en el cuerpo como los caballeros, que heredan esa capacidad por su linaje noble.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I know.",
+  "tr": "Lo sé.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And that makes this test much simple compared to the knight one.",
+  "tr": "Y eso hace que esta prueba sea mucho más sencilla que la de los caballeros.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "All you have to do is hunt Golem3 in the south part of the desert.",
+  "tr": "Solo tienes que cazar Golem3 en la parte sur del desierto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But your rank is determined by your speed and effectiveness.",
+  "tr": "Pero tu rango se determina por tu rapidez y eficacia.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you think you can do this?",
+  "tr": "¿Crees que puedes hacerlo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, it sounds easy.",
+  "tr": "Sí, suena fácil.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Golem3 are so strong, even the most seasoned mercenaries have a hard time hunting them. You should retreat at any moment if you feel like you're in danger.",
+  "tr": "Los Golem3 son tan fuertes que hasta los mercenarios más curtidos tienen problemas para cazarlos. Debes retirarte en cualquier momento si sientes que estás en peligro.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Test 2]\nYou have acquired the quest.",
+  "tr": "[Prueba mercenaria 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You look tensed. Are you nervous for the test?",
+  "tr": "Te ves tenso. ¿Estás nervioso por la prueba?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're much stronger than you look.",
+  "tr": "Eres mucho más fuerte de lo que pareces.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Okay, you've passed.",
+  "tr": "Bien, has aprobado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What rank am I?",
+  "tr": "¿Qué rango tengo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Based on your speed and effectiveness..",
+  "tr": "Según tu rapidez y eficacia...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're good enough to be ranked S. By the way, how old are you? You may be the youngest S ranker recorded in our guild.",
+  "tr": "Eres lo bastante bueno para el rango S. Por cierto, ¿cuántos años tienes? Podrías ser el rango S más joven registrado en nuestro gremio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm flattered, but I want Rank B like she is.",
+  "tr": "Me halaga, pero quiero el Rango B, como ella.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are you sure? There's a huge wage difference between S and B, not to mention everything else that comes with S.",
+  "tr": "¿Seguro? Hay una enorme diferencia de paga entre S y B, sin contar todo lo demás que viene con el S.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, I'm sure.",
+  "tr": "Sí, estoy seguro.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Okay. I'll give you your badge right away.",
+  "tr": "De acuerdo. Te daré tu insignia enseguida.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you.",
+  "tr": "Gracias.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Test 2]\nYou have finished the quest.\n- 1 Return Scroll obtained. -",
+  "tr": "[Prueba mercenaria 2]\nHas completado la misión.\n- Obtuviste 1 Pergamino de retorno. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Here's your badge.",
+  "tr": "Aquí tienes tu insignia.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're welcome. By the way, where are you heading now?",
+  "tr": "De nada. Por cierto, ¿a dónde te diriges ahora?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "To the East Continent.",
+  "tr": "Al Continente Este.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "To the East Continent? Eden is still recuperating from the last invasion, I reckon.",
+  "tr": "¿Al Continente Este? Supongo que Eden todavía se está recuperando de la última invasión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you mean the port isn't in operation?",
+  "tr": "¿Quieres decir que el puerto no está en operación?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, and it won't for a while. Why don't you stay with us and make money for a while?",
+  "tr": "Sí, y no lo estará por un buen tiempo. ¿Por qué no te quedas con nosotros y ganas dinero un tiempo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you, but I don't have time.",
+  "tr": "Gracias, pero no tengo tiempo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I really don't think you can get to the East Continent as quickly as you want. Even if Eden is restored, it'll cost you a fortune to get a cruise ticket.",
+  "tr": "De verdad no creo que llegues al Continente Este tan rápido como quieres. Aunque reabran Eden, un boleto de crucero te costará una fortuna.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Many people are waiting to get to the continent just like you, you know. You can get money more than enough to buy yourself a ticket, if you work for us.",
+  "tr": "Mucha gente espera para ir al continente, igual que tú, ¿sabes? Con nosotros puedes ganar más que suficiente para comprar tu boleto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "..Okay, but I'll have to leave as soon as Eden reopens.",
+  "tr": "...Está bien, pero tendré que irme en cuanto reabran Eden.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good choice. We've got so many missions to do; monsters are making our business boom.",
+  "tr": "Buena elección. Tenemos muchísimas misiones; los monstruos están haciendo florecer nuestro negocio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Let me check what missions we have..",
+  "tr": "Veamos qué misiones tenemos...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This looks good.",
+  "tr": "Esta se ve bien.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "A group of merchants is unable to leave the town because of Shaper3 outside.",
+  "tr": "Un grupo de vendedores no puede salir del pueblo por los Shaper3 que hay afuera.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you think you can take care of them?",
+  "tr": "¿Crees que puedas encargarte de ellos?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can try.",
+  "tr": "Puedo intentarlo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Experience 1]\nYou have acquired the quest.",
+  "tr": "[Experiencia mercenaria 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Since this is your first mission, don't strain yourself; if you don't think you can make it, come back anytime.",
+  "tr": "Como es tu primera misión, no te esfuerces de más; si crees que no puedes, vuelve cuando quieras.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We need you to stay unharmed so you can do more work, okay?",
+  "tr": "Necesitamos que no te hagan daño para que puedas hacer más trabajos, ¿de acuerdo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Perfect!",
+  "tr": "¡Perfecto!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've done much better than I thought.",
+  "tr": "Lo hiciste mucho mejor de lo que pensaba.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I think you're capable of more difficult missions.",
+  "tr": "Creo que eres capaz de misiones más difíciles.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good job.",
+  "tr": "Buen trabajo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please take your money.",
+  "tr": "Por favor, toma tu dinero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": " You should keep it safe from Seeley if you want to buy a cruise ticket.",
+  "tr": " Debes mantenerlo a salvo de Seeley si quieres comprar un boleto de crucero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Experience 1]\nYou have finished the quest.\n- Level 21 Helmet Nanur obtained. -",
+  "tr": "[Experiencia mercenaria 1]\nHas completado la misión.\n- Obtuviste Casco Nanur Nv. 21. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm ready to take on another mission.",
+  "tr": "Estoy listo para otra misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "..And I have a favor to ask.",
+  "tr": "...Y tengo un favor que pedirte.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I want to know how far Eden is away from reopening.",
+  "tr": "Quiero saber cuánto falta para que Eden reabra.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Ah, that. I already sent someone to check it out. You'll be the first one to know.",
+  "tr": "Ah, eso. Ya envié a alguien a averiguarlo. Serás el primero en saberlo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No, thank you; you're making me more money than anyone else can. This is the least I can do for you. ",
+  "tr": "No, gracias; me haces ganar más dinero que nadie. Es lo mínimo que puedo hacer por ti.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Speaking of a mission, I've got a subjugation request. ",
+  "tr": "Hablando de misiones, tengo una solicitud de exterminio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "As you may know, Golems are a problem. The village has hired more guards because of them, but there's only so much the guards can do.",
+  "tr": "Como sabrás, los Golem son un problema. La aldea contrató más guardias por ellos, pero los guardias solo pueden hacer cierta cantidad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I want to put you on helping them get rid of Golems. Can you do it?",
+  "tr": "Quiero que los ayudes a deshacerse de los Golem. ¿Puedes hacerlo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Of course.",
+  "tr": "Por supuesto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Experience 2]\nYou have acquired the quest.",
+  "tr": "[Experiencia mercenaria 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How do you like being a mercenary?",
+  "tr": "¿Qué tal te va como mercenario?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You'll get used to it with time.",
+  "tr": "Te acostumbrarás con el tiempo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The others told me that you finished your mission nicely. ",
+  "tr": "Los demás me dijeron que cumpliste muy bien tu misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Seeley doesn't deserve you.",
+  "tr": "Seeley no te merece.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Why don't you stay here with us?",
+  "tr": "¿Por qué no te quedas aquí con nosotros?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No, but thanks.",
+  "tr": "No, pero gracias.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I really wish you could, but I understand that you have to go.",
+  "tr": "De verdad desearía que pudieras, pero entiendo que tienes que irte.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Experience 2]\nYou have finished the quest.\n- Level 21 Gloves Gehet obtained. -",
+  "tr": "[Experiencia mercenaria 2]\nHas completado la misión.\n- Obtuviste Guantes Gehet Nv. 21. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've got a very important mission from someone in the government. I need someone who can keep his mouth shut.",
+  "tr": "Tengo una misión muy importante de alguien del gobierno. Necesito a alguien que sepa guardar silencio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Can you do it?",
+  "tr": "¿Puedes hacerlo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Sure, if it doesn't kill me.",
+  "tr": "Claro, si no me mata.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Then I gotta be honest with you. Everything we do can be life-threatening, but this one is more so than the others.",
+  "tr": "Entonces debo ser sincero contigo. Todo lo que hacemos puede poner la vida en peligro, pero esta más que las demás.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The government has finally come to a conclusion that defense is not the solution for long-term security.",
+  "tr": "El gobierno por fin ha llegado a la conclusión de que la defensa no es la solución para la seguridad a largo plazo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Meaning?",
+  "tr": "¿Qué significa eso?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We're ordered to subjugate monsters around Runo.",
+  "tr": "Nos ordenaron exterminar a los monstruos alrededor de Runo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How?",
+  "tr": "¿Cómo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm thinking to use a Bomb, but the chances are slim.",
+  "tr": "Pienso usar una Bomba, pero las probabilidades son escasas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Bomb?",
+  "tr": "¿Una Bomba?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, it's an explosive that can blow up everything in its vicinity. We can install it on where monsters frequent the most, getting rid of the majority of them at once.",
+  "tr": "Sí, es un explosivo que puede volar todo a su alrededor. Podemos instalarla donde más abundan los monstruos y eliminar a la mayoría de una vez.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Your job is to supply the materials for the Bomb.",
+  "tr": "Tu trabajo es conseguir los materiales para la Bomba.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What do you need?",
+  "tr": "¿Qué necesitas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The first thing is Efos. You can find it from Shaper2 in the Western Aren Desert.",
+  "tr": "Lo primero es Efos. Puedes conseguirlo de los Shaper2 en el Desierto Aren Oeste.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Got it. I'll try to bring it as quickly as I can.",
+  "tr": "Entendido. Intentaré traerlo lo más rápido que pueda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Okay, thank you.",
+  "tr": "Bien, gracias.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Experience 3]\nYou have acquired the quest.",
+  "tr": "[Experiencia mercenaria 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Your mission just has begun.",
+  "tr": "Tu misión acaba de comenzar.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Experience 3]\nYou have finished the quest.\n- Level 21 Shoes Lateno obtained. -",
+  "tr": "[Experiencia mercenaria 3]\nHas completado la misión.\n- Obtuviste Zapatos Lateno Nv. 21. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now what else do you need?",
+  "tr": "Ahora, ¿qué más necesitas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now it's time to get Rinea.",
+  "tr": "Ahora toca conseguir Rinea.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please hurry. I don't want to mean to hassle you, but we don't have time.",
+  "tr": "Por favor, apúrate. No quiero molestarte, pero no tenemos tiempo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No worries.",
+  "tr": "Descuida.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You'll find Rineas dropped on the ground deep inside the South Aren Desert. Bring me 15.",
+  "tr": "Encontrarás Rineas tiradas en el suelo en lo profundo del Desierto Aren Sur. Tráeme 15.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Experience 4]\nYou have acquired the quest.",
+  "tr": "[Experiencia mercenaria 4]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We don't have time.",
+  "tr": "No tenemos tiempo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You came back in time.",
+  "tr": "Volviste a tiempo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You look busy. What's going on?",
+  "tr": "Te ves ocupado. ¿Qué sucede?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've heard monsters are closing in on us.",
+  "tr": "He oído que los monstruos se nos acercan.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Then we should evacuate the people.",
+  "tr": "Entonces deberíamos evacuar a la gente.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No. If they know, they'll panic. It's better not to tell them for now. ",
+  "tr": "No. Si lo saben, entrarán en pánico. Es mejor no decírselo por ahora.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Experience 4]\nYou have finished the quest.\n- Level 21 Jacket Depa obtained. -",
+  "tr": "[Experiencia mercenaria 4]\nHas completado la misión.\n- Obtuviste Chaqueta Depa Nv. 21. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You did very well.",
+  "tr": "Lo hiciste muy bien.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What you see is the shell of the Bomb. Rineas are what gives the Bomb the explosive power. Let me add them into it.",
+  "tr": "Lo que ves es la carcasa de la Bomba. Las Rineas son las que le dan poder explosivo. Déjame ponérselas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Did Lern make it?",
+  "tr": "¿La hizo Lern?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, I asked them to design it especially for this mission.",
+  "tr": "Sí, les pedí que la diseñaran especialmente para esta misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now I need someone to install this Bomb..",
+  "tr": "Ahora necesito a alguien que instale esta Bomba...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can do it.",
+  "tr": "Yo puedo hacerlo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are you sure?",
+  "tr": "¿Seguro?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Sure. Where should I install it?",
+  "tr": "Seguro. ¿Dónde debo instalarla?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Near the Western Aren Desert, you'll find a junkyard filled with scrap iron.",
+  "tr": "Cerca del Desierto Aren Oeste encontrarás un depósito de chatarra lleno de hierro viejo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Place the Bomb in there, and then press this button to unlock the detonator.",
+  "tr": "Coloca la Bomba allí y luego presiona este botón para desbloquear el detonador.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Got it. I'll be back.",
+  "tr": "Entendido. Vuelvo enseguida.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Experience 5]\nYou have acquired the quest.",
+  "tr": "[Experiencia mercenaria 5]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The Bomb has to work, or we'll be in deep trouble.",
+  "tr": "La Bomba tiene que funcionar, o tendremos graves problemas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've unlocked the detonator. Now all I have to do is wait for the Bomb to go off.",
+  "tr": "He desbloqueado el detonador. Ahora solo me queda esperar a que la Bomba explote.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": " I should report back to Herald.",
+  "tr": " Debería informar a Herald.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Mercenary Experience 5]\nYou have finished the quest.",
+  "tr": "[Experiencia mercenaria 5]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How did it go?",
+  "tr": "¿Cómo te fue?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I installed it on the junkyard like you asked, but the Bomb wasn't timer-based.",
+  "tr": "La instalé en el depósito de chatarra como pediste, pero la Bomba no tenía temporizador.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "A time-bomb does more harm than good when probabilistic variables are involved. ",
+  "tr": "Una bomba de tiempo hace más daño que bien cuando hay variables probabilísticas de por medio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I mean, who knows when monsters would attack us?",
+  "tr": "Es decir, ¿quién sabe cuándo nos atacarán los monstruos?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I see your point.",
+  "tr": "Entiendo tu punto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, I left something of mine to the Item Merchant.",
+  "tr": "Ah, le dejé algo mío al vendedor de objetos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you mind going and picking it up for me? I can't leave my guild unattended.",
+  "tr": "¿Te importaría ir a recogerlo por mí? No puedo dejar mi gremio sin atender.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Hushed Silence]\nYou have acquired the quest.",
+  "tr": "[Silencio sepulcral]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you for picking this up for me. I really appreciate it.",
+  "tr": "Gracias por recogerlo por mí. Te lo agradezco mucho.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Hushed Silence]\nYou have finished the quest.",
+  "tr": "[Silencio sepulcral]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Monster Invasion 1]\nYou have acquired the quest.",
+  "tr": "[Invasión de monstruos 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I don't know what the hell is going on,",
+  "tr": "No sé qué demonios está pasando,",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "but it has to stop. Or I'm leaving!",
+  "tr": "¡pero tiene que parar! ¡O me voy!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What's going on?",
+  "tr": "¿Qué sucede?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The Bomb..",
+  "tr": "La Bomba...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The Bomb, what?",
+  "tr": "¿La Bomba, qué?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We shouldn't have hurried making the Bomb; it detonated on its own and the sounds of the explosion agitated monsters dearly. ",
+  "tr": "No debimos apresurarnos con la Bomba; detonó sola y el estruendo de la explosión alteró muchísimo a los monstruos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Then this is not an earthquake but..",
+  "tr": "Entonces esto no es un terremoto, sino...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The footsteps of monsters. They're coming.",
+  "tr": "Las pisadas de los monstruos. Vienen hacia aquí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, no.",
+  "tr": "Oh, no.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What do we do now?",
+  "tr": "¿Qué hacemos ahora?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We can't just sit and watch.",
+  "tr": "No podemos quedarnos mirando.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've been collecting monster information for times like this. Let me skim through the documents. Hold on.",
+  "tr": "He estado reuniendo información sobre monstruos para momentos como este. Déjame revisar los documentos. Espera.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Monster Invasion 1]\nYou have finished the quest.",
+  "tr": "[Invasión de monstruos 1]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": " Is something wrong with Herald's plan?",
+  "tr": " ¿Pasa algo con el plan de Herald?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Monster Invasion 2]\nYou have acquired the quest.",
+  "tr": "[Invasión de monstruos 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": " Seeley can be reckless sometimes.",
+  "tr": " Seeley a veces puede ser imprudente.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Keep an eye on her, will you?",
+  "tr": "Vigílala, ¿quieres?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Monster Invasion 2]\nYou have finished the quest.",
+  "tr": "[Invasión de monstruos 2]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of the Cave]\nYou have acquired the quest.",
+  "tr": "[En busca de la cueva]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of the Cave]\nYou have finished the quest.",
+  "tr": "[En busca de la cueva]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Cave Investigation]\nYou have acquired the quest.",
+  "tr": "[Investigación de la cueva]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Cave Investigation]\nYou have finished the quest.",
+  "tr": "[Investigación de la cueva]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How did you get in? This place is sealed away from the rest of the world.",
+  "tr": "¿Cómo entraste? Este lugar está sellado del resto del mundo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't be surprised. I'm Xeranos Enell. I was one of the Mates that died for Solar's regeneration.",
+  "tr": "No te sorprendas. Soy Xeranos Enell. Fui uno de los Mate que murieron para la regeneración de Solar.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The Mates?",
+  "tr": "¿Los Mate?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes. In life, I was intelligence and knowledgeable.",
+  "tr": "Sí. En vida fui inteligente y sabio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I was the first leader of Lern. But despite of everything I had to offer, I was a mere human to them.",
+  "tr": "Fui el primer líder de Lern. Pero a pesar de todo lo que tenía para ofrecer, para ellos solo era un simple humano.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Before I was killed as the Mate, I left my body to preserve my spirit.",
+  "tr": "Antes de que me mataran como Mate, dejé mi cuerpo para preservar mi espíritu.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I was able to escape from them, but I lost most of my memories in the process. What you're seeing is what's left of me.",
+  "tr": "Logré escapar de ellos, pero perdí la mayoría de mis recuerdos en el proceso. Lo que ves es lo que queda de mí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Who are they?",
+  "tr": "¿Quiénes son ellos?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "They have the most important memories as well as the body of mine.",
+  "tr": "Tienen los recuerdos más importantes, además de mi cuerpo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're the first one who's ever found this place. I want to present you with my will.",
+  "tr": "Eres el primero que ha encontrado este lugar. Quiero entregarte mi voluntad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Find the rest three spirits and acquire their wills. Your questions will be answered in the meantime.",
+  "tr": "Encuentra a los otros tres espíritus y obtén sus voluntades. Mientras tanto, tus preguntas serán respondidas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But you have to be The Chosen One.",
+  "tr": "Pero tienes que ser El Elegido.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Okay. I'm at my wits' end anyway. I'll do what you ask, but you have to let me get out.",
+  "tr": "Está bien. De todos modos ya no sé qué hacer. Haré lo que pides, pero tienes que dejarme salir.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good, I take that as you've agreed to prove you're The Chosen One. Let the test begin.",
+  "tr": "Bien, lo tomo como que aceptas demostrar que eres El Elegido. Que comience la prueba.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Chosen One 1]\nYou have acquired the quest.",
+  "tr": "[El Elegido 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My test is simple. Show me your strength.",
+  "tr": "Mi prueba es simple. Muéstrame tu fuerza.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're proven.",
+  "tr": "Has sido probado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Chosen One 1]\nYou have finished the quest.",
+  "tr": "[El Elegido 1]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Your presence in here means you've passed Lern Leader Xeranos's test.",
+  "tr": "Que estés aquí significa que pasaste la prueba del Líder de Lern, Xeranos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Welcome. My name is Ierre. ",
+  "tr": "Bienvenido. Mi nombre es Ierre.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "In life, I was a Leader Loader of Srugiel. Like Xeranos, I escaped from their purchases",
+  "tr": "En vida fui Líder Loader de Srugiel. Como Xeranos, escapé de sus garras",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "to meet someone like you.",
+  "tr": "para encontrarme con alguien como tú.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've lost my body and memories, but I can try to answer your questions if you want.",
+  "tr": "He perdido mi cuerpo y mis recuerdos, pero puedo intentar responder tus preguntas si quieres.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You and him and the rest. Why are you here?",
+  "tr": "Tú, él y los demás. ¿Por qué están aquí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "All I know is that I must give you my will.",
+  "tr": "Lo único que sé es que debo entregarte mi voluntad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You don't have to tell me more.",
+  "tr": "No tienes que decirme más.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I know what I want to do.",
+  "tr": "Sé lo que quiero hacer.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Let the test begin.",
+  "tr": "Que comience la prueba.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Chosen One 2]\nYou have acquired the quest.",
+  "tr": "[El Elegido 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My test is the same as Xeranos's.",
+  "tr": "Mi prueba es la misma que la de Xeranos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're proven. ",
+  "tr": "Has sido probado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Chosen One 2]\nYou have finished the quest.",
+  "tr": "[El Elegido 2]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": " You've passed Ierre's test. ",
+  "tr": " Has pasado la prueba de Ierre.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My name is Urojen and I was also a member of Srugiel like Ierre, but I was a Leader Xera.",
+  "tr": "Mi nombre es Urojen y también fui miembro de Srugiel como Ierre, pero yo era Líder Xera.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I was sacrificed as the Mate like the rest two. I've been waiting for someone who can take over my will,",
+  "tr": "Fui sacrificado como Mate igual que los otros dos. He esperado a alguien que pueda heredar mi voluntad",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "and let me rest in peace.",
+  "tr": "y dejarme descansar en paz.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can take over your will.",
+  "tr": "Puedo heredar tu voluntad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No need to. I'm doing this only because I have a purpose of my own. ",
+  "tr": "No hace falta. Hago esto solo porque tengo un propósito propio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Chosen One 3]\nYou have acquired the quest.",
+  "tr": "[El Elegido 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Soon I can rest in peace.",
+  "tr": "Pronto podré descansar en paz.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. It's time to say goodbye...",
+  "tr": "Gracias. Es hora de despedirnos...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Chosen One 3]\nYou have finished the quest.",
+  "tr": "[El Elegido 3]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've acquired the will of the rest three. I'm Kendrick.",
+  "tr": "Has obtenido la voluntad de los otros tres. Soy Kendrick.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "..I sense something familiar about you. Wait, did you take the test?",
+  "tr": "...Siento algo familiar en ti. Espera, ¿hiciste la prueba?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What test?",
+  "tr": "¿Qué prueba?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The exclusive Leed Academy test. Ones that take the test get to have a unique aura about them",
+  "tr": "La prueba exclusiva de la Academia de Leed. Quienes la hacen adquieren un aura única",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "regardless of their test results.",
+  "tr": "sin importar sus resultados.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I guess I'm right, huh? I used to be a member of the academy 100 years ago.",
+  "tr": "Supongo que tengo razón, ¿eh? Fui miembro de la academia hace 100 años.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I was loyal, but they killed me.",
+  "tr": "Fui leal, pero me mataron.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Were you killed by them, too?",
+  "tr": "¿A ti también te mataron ellos?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes. They killed me, but my spirit survived. I was determined to tell the world the truth. ",
+  "tr": "Sí. Me mataron, pero mi espíritu sobrevivió. Estaba decidido a contarle al mundo la verdad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you can pass my test, you'll get to know some truths if not the whole truth.",
+  "tr": "Si pasas mi prueba, conocerás algunas verdades, si no toda la verdad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And I believe you can; you passed the rest three already.",
+  "tr": "Y creo que puedes; ya pasaste las otras tres.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Chosen One 4]\nYou have acquired the quest.",
+  "tr": "[El Elegido 4]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm counting on you.",
+  "tr": "Cuento contigo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please don't disappoint me.",
+  "tr": "Por favor, no me decepciones.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Chosen One 4]\nYou have finished the quest.",
+  "tr": "[El Elegido 4]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[New Power]\nYou have acquired the quest.",
+  "tr": "[Nuevo poder]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Use this power to make her wish come true...",
+  "tr": "Usa este poder para cumplir su deseo...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We'll trust you.",
+  "tr": "Confiaremos en ti.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[New Power]\nYou have finished the quest.",
+  "tr": "[Nuevo poder]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Use your new power to defeat the enemy waiting for you.",
+  "tr": "Usa tu nuevo poder para derrotar al enemigo que te espera.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Encounter]\nYou have acquired the quest.",
+  "tr": "[El encuentro]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Believe in yourself.",
+  "tr": "Cree en ti mismo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Who is she you're talking about?",
+  "tr": "¿Quién es ella, de quien hablas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "There aren't many things we can tell you.",
+  "tr": "No hay mucho que podamos decirte.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But a perilous journey is ahead of you. You have to be strong,",
+  "tr": "Pero te espera un viaje peligroso. Tienes que ser fuerte,",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "for not just yourself but everyone else.",
+  "tr": "no solo por ti, sino por todos los demás.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "They'll suffer if you suffer.",
+  "tr": "Ellos sufrirán si tú sufres.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "She wanted nothing but the peace and happiness of everyone in Ast.",
+  "tr": "Ella no quería más que la paz y la felicidad de todos en Ast.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're the only one who can grant her wish. ",
+  "tr": "Eres el único que puede cumplir su deseo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "May Arune bless you.",
+  "tr": "Que Arune te bendiga.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Encounter]\nYou have finished the quest.",
+  "tr": "[El encuentro]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You'll know everything soon enough.",
+  "tr": "Pronto lo sabrás todo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Back to Runo]\nYou have acquired the quest.",
+  "tr": "[De vuelta a Runo]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Back to Runo]\nYou have finished the quest.",
+  "tr": "[De vuelta a Runo]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Kay's Secret]\nYou have acquired the quest.",
+  "tr": "[El secreto de Kay]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Kay's Secret]\nYou have finished the quest.",
+  "tr": "[El secreto de Kay]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Port]\nYou have acquired the quest.",
+  "tr": "[Hacia el puerto]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Port]\nYou have finished the quest.",
+  "tr": "[Hacia el puerto]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Seeley's Proposition]\nYou have acquired the quest.",
+  "tr": "[La propuesta de Seeley]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please get it done as soon as possible.",
+  "tr": "Por favor, hazlo lo antes posible.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is this what you wanted?",
+  "tr": "¿Esto es lo que querías?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Seeley's Proposition]\nYou have finished the quest.\n- 2 Eden Teleport Scrolls obtained. -",
+  "tr": "[La propuesta de Seeley]\nHas completado la misión.\n- Obtuviste 2 Pergamino de teletransporte a Eden. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What else do you need?",
+  "tr": "¿Qué más necesitas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This time, you're not gathering materials.",
+  "tr": "Esta vez no se trata de reunir materiales.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Then what?",
+  "tr": "¿Entonces qué?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "A group of Runo engineers was on its way to repair my cruise.",
+  "tr": "Un grupo de ingenieros de Runo venía a reparar mi crucero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've just got a message that they're unable to come because of Loden Mummies.",
+  "tr": "Acabo de recibir un mensaje de que no pueden venir por las Momias de Loden.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you think you can get rid of them?",
+  "tr": "¿Crees que puedas deshacerte de ellas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Okay. Is that all you want?",
+  "tr": "De acuerdo. ¿Eso es todo lo que quieres?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, the engineers have their own escorts. I'm sure they can come on their own, once the Mummies are gone.",
+  "tr": "Sí, los ingenieros tienen sus propias escoltas. Estoy segura de que podrán venir solos una vez que las Momias desaparezcan.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "They're stuck in the east side of the desert. Please hurry.",
+  "tr": "Están atrapados en el lado este del desierto. Por favor, apúrate.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Eastern Continent 1]\nYou have acquired the quest.",
+  "tr": "[Al Continente Este 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please hurry; we have no time to spare.",
+  "tr": "Por favor, apúrate; no tenemos tiempo que perder.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Did you take care of them?",
+  "tr": "¿Te encargaste de ellas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Your engineers will arrive soon.",
+  "tr": "Tus ingenieros llegarán pronto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Does that mean you took care of all the Mummies? By yourself?",
+  "tr": "¿Eso significa que acabaste con todas las Momias? ¿Tú solo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Wow, no wonder why you're ranked S. In fact, you're the first mercenary who came back alive.",
+  "tr": "Vaya, con razón eres rango S. De hecho, eres el primer mercenario que regresa con vida.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Eastern Continent 1]\nYou have finished the quest.",
+  "tr": "[Al Continente Este 1]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need to find Lunes.",
+  "tr": "Necesito encontrar Lunes.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you have an idea?",
+  "tr": "¿Tienes alguna idea?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Lunes?",
+  "tr": "¿Lunes?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes. I need it to repair my cruise, but it has become extremely rare since the rising of monsters.",
+  "tr": "Sí. Lo necesito para reparar mi crucero, pero se ha vuelto extremadamente raro desde el auge de los monstruos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Let me ask around.",
+  "tr": "Preguntaré por ahí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Eastern Continent 2]\nYou have acquired the quest.",
+  "tr": "[Al Continente Este 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Lenes is a magic stone that magicians use. It's usually found in the deepest part of the desert, which is now infested with monsters.",
+  "tr": "Lunes es una piedra mágica que usan los magos. Suele encontrarse en lo más profundo del desierto, que ahora está infestado de monstruos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How can I help you?",
+  "tr": "¿En qué puedo ayudarlos?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you know how we can get Lunes? We asked around, but no one seems to know.",
+  "tr": "¿Sabes cómo podemos conseguir Lunes? Preguntamos por ahí, pero nadie parece saberlo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Why do you need Lunes?",
+  "tr": "¿Para qué necesitan Lunes?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Gunno needs it for its repair.",
+  "tr": "El Gunno lo necesita para su reparación.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you know?",
+  "tr": "¿Sabes algo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No, but I have one in my possession.",
+  "tr": "No, pero yo tengo uno en mi poder.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are you serious?",
+  "tr": "¿En serio?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Can you sell it to us?",
+  "tr": "¿Podrías vendérnoslo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No, I can't.",
+  "tr": "No, no puedo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Then what do you want? We'll get it for you.",
+  "tr": "Entonces, ¿qué quieres? Te lo conseguiremos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "That's..",
+  "tr": "Es que...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Eastern Continent 2]\nYou have finished the quest.",
+  "tr": "[Al Continente Este 2]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We need Lunes...",
+  "tr": "Necesitamos Lunes...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm from Runo. I came to Eden to avoid monsters,",
+  "tr": "Soy de Runo. Vine a Eden para evitar a los monstruos",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "and I lost my engagement ring on the way.",
+  "tr": "y perdí mi anillo de compromiso en el camino.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "That ring is more precious than anything else.",
+  "tr": "Ese anillo es más valioso que cualquier otra cosa.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you bring the ring back to me, my Lunes is yours.",
+  "tr": "Si me traes el anillo, mi Lunes es tuyo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you remember where you lost it?",
+  "tr": "¿Recuerdas dónde lo perdiste?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, near the east part of the desert.",
+  "tr": "Sí, cerca de la parte este del desierto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good. We'll bring it back for you.",
+  "tr": "Bien. Te lo traeremos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Eastern Continent 3]\nYou have acquired the quest.",
+  "tr": "[Al Continente Este 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are you sure you can find my ring? It'll be like finding a needle in a haystack. ",
+  "tr": "¿Seguros de que pueden encontrar mi anillo? Será como buscar una aguja en un pajar.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is this your ring?",
+  "tr": "¿Es este tu anillo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, this is it!",
+  "tr": "¡Sí, es este!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh my God, thank you so much.",
+  "tr": "Dios mío, muchísimas gracias.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We're glad to be of help. ",
+  "tr": "Nos alegra haber ayudado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Eastern Continent 3]\nYou have finished the quest.",
+  "tr": "[Al Continente Este 3]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And about Lunes..",
+  "tr": "Y sobre el Lunes...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Here, take it. It's no use to me anyway.",
+  "tr": "Toma, llévatelo. De todos modos no me sirve.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good luck repairing the cruise.",
+  "tr": "Buena suerte reparando el crucero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Eastern Continent 4]\nYou have acquired the quest.",
+  "tr": "[Al Continente Este 4]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My ring is still shiny as if it's giving us blessings.",
+  "tr": "Mi anillo sigue brillando como si nos diera su bendición.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is this the Lunes you want?",
+  "tr": "¿Es este el Lunes que quieres?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh my goodness, yes!",
+  "tr": "¡Dios mío, sí!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I didn't think it was possible. You're amazing.",
+  "tr": "No pensé que fuera posible. Eres increíble.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Eastern Continent 4]\nYou have finished the quest.",
+  "tr": "[Al Continente Este 4]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now I'm going to propose to my fiance.",
+  "tr": "Ahora le voy a proponer matrimonio a mi prometido.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now it's time to get the last component.",
+  "tr": "Ahora toca conseguir el último componente.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Before I've met you, I ordered the component to my friend engineer in Runo.",
+  "tr": "Antes de conocerte, le encargué el componente a un amigo ingeniero en Runo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I want you to pick it up for me.",
+  "tr": "Quiero que lo recojas por mí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Who's your fried in Runo?",
+  "tr": "¿Quién es tu amigo en Runo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "His name is Estern.",
+  "tr": "Se llama Estern.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Ask him for the Engine.",
+  "tr": "Pídele el Motor.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Eastern Continent 5]\nYou have acquired the quest.",
+  "tr": "[Al Continente Este 5]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Just so you know, Estern has a reputation for being eccentric, but he's a nice guy.",
+  "tr": "Solo para que lo sepas, Estern tiene fama de excéntrico, pero es buena persona.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Eastern Continent 5]\nYou have finished the quest.",
+  "tr": "[Al Continente Este 5]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Information about Ertan]\nYou have acquired the quest.",
+  "tr": "[Información sobre Ertan]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Where's the Ertan? I can't see.. ",
+  "tr": "¿Dónde está el Ertan? No veo...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Excuse me.",
+  "tr": "Disculpa.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Information about Ertan]\nYou have finished the quest.\n- 1 Bravery Orb obtained. -",
+  "tr": "[Información sobre Ertan]\nHas completado la misión.\n- Obtuviste 1 Orbe de valentía. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you know where we can find Ertan?",
+  "tr": "¿Sabes dónde podemos encontrar Ertan?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Did you say Ertan?",
+  "tr": "¿Dijiste Ertan?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, Ertan.",
+  "tr": "Sí, Ertan.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You can find it in a cave north of here.",
+  "tr": "Lo encontrarás en una cueva al norte de aquí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You should be careful, though; it's swarming with monsters. Last time I went there for Ertans, I came back injured.",
+  "tr": "Ten cuidado, eso sí; está plagada de monstruos. La última vez que fui por Ertans, volví herido.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Okay, thanks.",
+  "tr": "De acuerdo, gracias.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Ertan]\nYou have acquired the quest.",
+  "tr": "[Ertan]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No one goes there anymore. Why don't you think it over? You can get killed, you know.",
+  "tr": "Nadie va ya por allá. ¿Por qué no lo piensas mejor? Te pueden matar, ¿sabes?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Ertan]\nYou have finished the quest.",
+  "tr": "[Ertan]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What are you still doing in here?",
+  "tr": "¿Qué sigues haciendo aquí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Engine]\nYou have obtained the Engine.",
+  "tr": "[Motor]\nHas obtenido el Motor.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Delivering the Engine]\nYou have acquired the quest.",
+  "tr": "[Entrega del Motor]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Delivering the Engine]\nYou have finished the quest.",
+  "tr": "[Entrega del Motor]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Seeley 1]\nYou have acquired the quest.",
+  "tr": "[En busca de Seeley 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Seeley 1]\nYou have finished the quest.",
+  "tr": "[En busca de Seeley 1]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Seeley 2]\nYou have acquired the quest.",
+  "tr": "[En busca de Seeley 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Seeley 2]\nYou have finished the quest.",
+  "tr": "[En busca de Seeley 2]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Seeley 3]\nYou have acquired the quest.",
+  "tr": "[En busca de Seeley 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Seeley 3]\nYou have finished the quest.",
+  "tr": "[En busca de Seeley 3]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[My Home Leed]\nYou have acquired the quest.",
+  "tr": "[Mi hogar, Leed]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[My Home Leed]\nYou have finished the quest.",
+  "tr": "[Mi hogar, Leed]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Steiner 1]\nYou have acquired the quest.",
+  "tr": "[Steiner 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can't be happier these days.",
+  "tr": "Estos días no puedo estar más feliz.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What's the news?",
+  "tr": "¿Qué noticias hay?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Steiner 1]\nYou have finished the quest.",
+  "tr": "[Steiner 1]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Some prisoner wardens have been buying my goods in Bundles.",
+  "tr": "Unos carceleros han estado comprando mis mercancías en grandes lotes.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And it turns out there's a hidden prison near here. ",
+  "tr": "Y resulta que hay una prisión oculta cerca de aquí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What else do you know about the prison?",
+  "tr": "¿Qué más sabes de la prisión?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Nothing. I don't ask, I don't tell as long as they make me rich.",
+  "tr": "Nada. Yo no pregunto ni cuento, mientras me hagan rico.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you want to know, you should ask around ladies.",
+  "tr": "Si quieres saber, pregunta a las damas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "When it comes to gossips, women take the cake.",
+  "tr": "En cuestión de chismes, las mujeres se llevan el premio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, if you find out anything, I want to know too.",
+  "tr": "Ah, si averiguas algo, yo también quiero saberlo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Information helps my business.",
+  "tr": "La información ayuda a mi negocio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you tell me, I'll give you some free goodies in return.",
+  "tr": "Si me lo cuentas, te daré unas golosinas gratis a cambio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Steiner 2]\nYou have acquired the quest.",
+  "tr": "[Steiner 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What can I do for you?",
+  "tr": "¿Qué puedo hacer por ti?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My son has gotten back to his old job.",
+  "tr": "Mi hijo ha vuelto a su antiguo trabajo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Steiner 2]\nYou have finished the quest.",
+  "tr": "[Steiner 2]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What kind of job?",
+  "tr": "¿Qué tipo de trabajo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "He's a prison warden.",
+  "tr": "Es carcelero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The Leed Prison was shut down 10 years ago, but it's reopened recently.",
+  "tr": "La Prisión de Leed fue cerrada hace 10 inviernos, pero reabrió hace poco.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I thank God for that; my son was jobless for 10 years.",
+  "tr": "Gracias a Dios; mi hijo estuvo sin trabajo 10 inviernos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you know what kind of prison it is?",
+  "tr": "¿Sabes qué tipo de prisión es?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My son said it's with maximum security, for worst types of criminals.",
+  "tr": "Mi hijo dice que es de máxima seguridad, para los peores criminales.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I wanted to know where his workplace is, in case he forgot to take his lunch with him.",
+  "tr": "Quería saber dónde trabaja, por si se le olvidaba llevar el almuerzo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "He wouldn't tell me. It's confidential, he said.",
+  "tr": "No quiso decírmelo. Es confidencial, dijo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "So you don't know where the prison is.",
+  "tr": "Entonces no sabes dónde está la prisión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Well, officially yes. But I once tried to follow him.",
+  "tr": "Bueno, oficialmente no. Pero una vez intenté seguirlo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I lost him halfway though.",
+  "tr": "Lo perdí a medio camino.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Where did you follow him to?",
+  "tr": "¿Hasta dónde lo seguiste?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "To west. But I can't be sure.",
+  "tr": "Hacia el oeste. Pero no estoy seguro.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Steiner 3]\nYou have acquired the quest.",
+  "tr": "[Steiner 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But why do you want to know?",
+  "tr": "Pero ¿por qué quieres saberlo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, what do I do? ",
+  "tr": "Ay, ¿qué hago?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is something wrong?",
+  "tr": "¿Pasa algo malo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Steiner 3]\nYou have finished the quest.",
+  "tr": "[Steiner 3]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I keep forgetting things as I'm getting old, and it's frustrating.",
+  "tr": "Se me olvidan las cosas con la edad, y es frustrante.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Tell me. What's wrong?",
+  "tr": "Dime. ¿Qué pasa?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I lost my necklace while trying to run away from some monsters.",
+  "tr": "Perdí mi collar mientras huía de unos monstruos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "That necklace was the only thing my mom left...",
+  "tr": "Ese collar era lo único que me dejó mi madre...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you want me to get it back for you?",
+  "tr": "¿Quieres que te lo recupere?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "(These iron bars. They can't be coincident.)",
+  "tr": "(Estas rejas de hierro. No pueden ser coincidencia.)",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "(Why would someone want to build iron bars? What if he has a secret to protect?)",
+  "tr": "(¿Por qué alguien querría construir rejas de hierro? ¿Y si tiene un secreto que proteger?)",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm sorry, but I'm not strong enough to get rid of these.",
+  "tr": "Lo siento, pero no soy lo bastante fuerte para quitarlas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need some kind of welding machine.. Ah, Basium will do.",
+  "tr": "Necesito alguna máquina de soldar... Ah, el Basium servirá.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hold on.",
+  "tr": "Espera.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "(Someone has built the bars to keep people out of some place behind it.)",
+  "tr": "(Alguien construyó las rejas para mantener a la gente fuera de algún lugar detrás de ellas.)",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "(It's definitely worth checking.)",
+  "tr": "(Definitivamente vale la pena revisarlo.)",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Steiner 4]\nYou have acquired the quest.",
+  "tr": "[Steiner 4]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you really think you can get rid of these bars?",
+  "tr": "¿De verdad crees que puedes quitar estas rejas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you have Basium?",
+  "tr": "¿Tienes Basium?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Steiner 4]\nYou have finished the quest.",
+  "tr": "[Steiner 4]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I did, but not anymore.",
+  "tr": "Tenía, pero ya no.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you know where I can get it?",
+  "tr": "¿Sabes dónde puedo conseguirlo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can smelt Basium if you find one and get someone to smelt it.",
+  "tr": "Puedo fundir Basium si consigues los materiales y alguien que los funda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Talk to Lani; she works with the town blacksmith to make Basiums.",
+  "tr": "Habla con Lani; ella trabaja con el herrero del pueblo para hacer Basium.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium]\nYou have acquired the quest.",
+  "tr": "[Crear Basium]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Basium takes a long time to make; you won't find it easily.",
+  "tr": "El Basium tarda mucho en hacerse; no lo encontrarás fácilmente.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium]\nYou have finished the quest.",
+  "tr": "[Crear Basium]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need Basium.",
+  "tr": "Necesito Basium.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you need it right away?",
+  "tr": "¿Lo necesitas de inmediato?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Then I'm sorry, I can't help you.",
+  "tr": "Entonces lo siento, no puedo ayudarte.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I haven't been able to find enough Basium materials because of monsters.",
+  "tr": "No he podido encontrar suficientes materiales de Basium por culpa de los monstruos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can go find them for you.",
+  "tr": "Puedo ir a buscarlos por ti.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But you'll have to give me the first Basium you smelt.",
+  "tr": "Pero tendrás que darme el primer Basium que fundas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Okay, but I want 70% of materials you find.",
+  "tr": "De acuerdo, pero quiero el 70% de los materiales que encuentres.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "00200990Kay\nDeal.",
+  "tr": "00200990Kay\nTrato hecho.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "First, I need Foliums. You can find them from Serpent3 in the Saren Forest 10.",
+  "tr": "Primero, necesito Foliums. Puedes conseguirlos de los Serpent3 en el Bosque Saren 10.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please bring me 15 Foliums.",
+  "tr": "Por favor, tráeme 15 Foliums.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 2]\nYou have acquired the quest.",
+  "tr": "[Crear Basium 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "It takes special skills to smelt Basiums.",
+  "tr": "Fundir Basium requiere habilidades especiales.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've brought everything.",
+  "tr": "Trajiste todo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 2]\nYou have finished the quest.\n- 2 HP Potion (L) obtained. -",
+  "tr": "[Crear Basium 2]\nHas completado la misión.\n- Obtuviste 2 Poción de HP (L). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Bonas. They're dropped from Trents in the Saren Forest 11.",
+  "tr": "Bonas. Las sueltan los Trent del Bosque Saren 11.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "00299081Lani\nI need at least 15 Bonas to smelt 1 Basium.",
+  "tr": "00299081Lani\nNecesito al menos 15 Bonas para fundir 1 Basium.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is that the last thing you need to smelt Basium?",
+  "tr": "¿Es lo último que necesitas para fundir Basium?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 3]\nYou have acquired the quest.",
+  "tr": "[Crear Basium 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Happy hunting.",
+  "tr": "Buena cacería.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 3]\nYou have finished the quest.\n- 2 HP Potion (L) obtained. -",
+  "tr": "[Crear Basium 3]\nHas completado la misión.\n- Obtuviste 2 Poción de HP (L). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now I have to tell you something.",
+  "tr": "Ahora tengo que decirte algo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need Iron Pieces to smelt Basiums.",
+  "tr": "Necesito Trozos de hierro para fundir Basium.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I forgot to pick them up from the town blacksmith.",
+  "tr": "Olvidé recogerlos con el herrero del pueblo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Can you do that for me? I'll smelt my brazier in the meantime.",
+  "tr": "¿Puedes hacerlo por mí? Mientras tanto, fundiré mi brasero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 4]\nYou have acquired the quest.",
+  "tr": "[Crear Basium 4]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm sorry, but please hurry.",
+  "tr": "Lo siento, pero por favor apúrate.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How may I help you?",
+  "tr": "¿En qué puedo ayudarte?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 4]\nYou have finished the quest.",
+  "tr": "[Crear Basium 4]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": " I came to pick up Iron Pieces on Lani's behalf.",
+  "tr": " Vine a recoger los Trozos de hierro de parte de Lani.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Sure.",
+  "tr": "Claro.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Lani must be busy, huh?  Here, take this.",
+  "tr": "Lani debe de estar ocupada, ¿eh? Toma, llévate esto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, she is.",
+  "tr": "Sí, lo está.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 5]\nYou have acquired the quest.",
+  "tr": "[Crear Basium 5]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Those Iron Pieces have sharp edges; try not to cut yourself.",
+  "tr": "Esos Trozos de hierro tienen bordes afilados; trata de no cortarte.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'll smelt your Basium as quickly as I can.",
+  "tr": "Fundiré tu Basium lo más rápido que pueda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 5]\nYou have finished the quest.",
+  "tr": "[Crear Basium 5]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Send my regard to Lani, will you?",
+  "tr": "Saluda a Lani de mi parte, ¿sí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "As you may know, this isn't a Basium yet. You have to smelt it.",
+  "tr": "Como sabrás, esto todavía no es Basium. Hay que fundirlo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And you can ask Item Merchant for the job.",
+  "tr": "Y puedes pedirle el trabajo al vendedor de objetos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 6]\nYou have acquired the quest.",
+  "tr": "[Crear Basium 6]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've been very helpful.",
+  "tr": "Has sido de mucha ayuda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've brought it.",
+  "tr": "Lo trajiste.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You want me for 2nd Lvl smelting, right?",
+  "tr": "Me quieres para la fundición de nivel 2, ¿verdad?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Sure, give me a moment.",
+  "tr": "Claro, dame un momento.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 6]\nYou have finished the quest.",
+  "tr": "[Crear Basium 6]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Ugh, my body's aching over; it's been a while since I worked on Basium last time.",
+  "tr": "Uf, me duele todo el cuerpo; hacía tiempo que no trabajaba con Basium.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "That's the complete Basium.",
+  "tr": "Ese es el Basium completo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Whatever you do with it, be careful.",
+  "tr": "Hagas lo que hagas con él, ten cuidado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "It's so acidic, it can burn through your skin.",
+  "tr": "Es tan ácido que puede quemarte la piel.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'll keep that in mind.",
+  "tr": "Lo tendré en cuenta.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 7]\nYou have acquired the quest.",
+  "tr": "[Crear Basium 7]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Creating Basium 7]\nYou have finished the quest.",
+  "tr": "[Crear Basium 7]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Escaping the Waterway]\nYou have acquired the quest.",
+  "tr": "[Escapar del canal]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Escaping the Waterway]\nYou have finished the quest.",
+  "tr": "[Escapar del canal]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Where's the Prison?]\nYou have acquired the quest.",
+  "tr": "[¿Dónde está la prisión?]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Where's the Prison?]\nYou have finished the quest.",
+  "tr": "[¿Dónde está la prisión?]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Entering the Prison]\nYou have acquired the quest.",
+  "tr": "[Entrar a la prisión]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Entering the Prison]\nYou have finished the quest.",
+  "tr": "[Entrar a la prisión]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Steiner 1]\nYou have acquired the quest.",
+  "tr": "[En busca de Steiner 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Steiner 1]\nYou have finished the quest.",
+  "tr": "[En busca de Steiner 1]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Steiner 2]\nYou have acquired the quest.",
+  "tr": "[En busca de Steiner 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Steiner 2]\nYou have finished the quest.",
+  "tr": "[En busca de Steiner 2]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Steiner 3]\nYou have acquired the quest.",
+  "tr": "[En busca de Steiner 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[In Search of Steiner 3]\nYou have finished the quest.",
+  "tr": "[En busca de Steiner 3]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Escaping the Prison]\nYou have acquired the quest.",
+  "tr": "[Escapar de la prisión]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Escaping the Prison]\nYou have finished the quest.",
+  "tr": "[Escapar de la prisión]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Waterway]\nYou have acquired the quest.",
+  "tr": "[Hacia el canal]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Waterway]\nYou have finished the quest.",
+  "tr": "[Hacia el canal]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Lab]\nYou have acquired the quest.",
+  "tr": "[Hacia el laboratorio]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Lab]\nYou have finished the quest.",
+  "tr": "[Hacia el laboratorio]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Aesti's Study]\nYou have acquired the quest.",
+  "tr": "[El estudio de Aesti]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Aesti's Study]\nYou have finished the quest.",
+  "tr": "[El estudio de Aesti]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Campsite 1]\nYou have acquired the quest.",
+  "tr": "[Hacia el campamento 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Isn't there another way?",
+  "tr": "¿No hay otro camino?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No. I looked, but this is the only way.",
+  "tr": "No. Busqué, pero este es el único.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I don't have time to waste. Dang it!",
+  "tr": "No tengo tiempo que perder. ¡Maldición!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Campsite 1]\nYou have finished the quest.\n- 3 HP Potion (L) obtained. -",
+  "tr": "[Hacia el campamento 1]\nHas completado la misión.\n- Obtuviste 3 Poción de HP (L). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Well..",
+  "tr": "Bueno...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How about we use= a teleporting device? We can use the coordinates of the other side of the bridge.",
+  "tr": "¿Y si usamos un dispositivo de teletransporte? Podemos usar las coordenadas del otro lado del puente.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Sigh...",
+  "tr": "Suspiro...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't you think it's easier to use a teleporting spell?",
+  "tr": "¿No crees que es más fácil usar un hechizo de teletransporte?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Solar's unstable in this Polia Forest. Using magic is asking for more trouble. Hell, it can turn you into a vegetable.",
+  "tr": "Solar es inestable en este Bosque Polia. Usar magia es buscarse más problemas. Demonios, puede dejarte como un vegetal.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Didn't you hear what I said earlier?",
+  "tr": "¿No oíste lo que dije antes?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "So, is that the only way?",
+  "tr": "Entonces, ¿es la única manera?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you have a better idea?",
+  "tr": "¿Tienes una idea mejor?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I guess not. Do you have a teleporting device left?",
+  "tr": "Supongo que no. ¿Te queda algún dispositivo de teletransporte?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Nope.",
+  "tr": "No.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Then what's the point?",
+  "tr": "Entonces, ¿de qué sirve?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You go get the materials. I can build one. Fortunately, everything we need to make a teleporting device can be found in this Polia Forest.",
+  "tr": "Ve por los materiales. Yo puedo construir uno. Por suerte, todo lo que necesitamos para hacer un dispositivo de teletransporte se encuentra en este Bosque Polia.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "God's telling us to do this. Don't you think?",
+  "tr": "Dios nos está diciendo que lo hagamos. ¿No crees?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Tell me what you need.",
+  "tr": "Dime qué necesitas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "First, 15 Portias from Fire Fairies.",
+  "tr": "Primero, 15 Portias de las Hadas de fuego.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Disconnected Bridge 1]\nYou have acquired the quest.",
+  "tr": "[Puente desconectado 1]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Nigers are hot to the touch, obviously. Be careful.",
+  "tr": "Los Nigers queman al tacto, obviamente. Ten cuidado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are these the Portias you want?",
+  "tr": "¿Son estas las Portias que quieres?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yeah, good job.",
+  "tr": "Sí, buen trabajo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Disconnected Bridge 1]\nYou have finished the quest.\n- 3 HP Potion (L) obtained. -",
+  "tr": "[Puente desconectado 1]\nHas completado la misión.\n- Obtuviste 3 Poción de HP (L). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now we have Portias.",
+  "tr": "Ya tenemos las Portias.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "It's time to get Neros.",
+  "tr": "Es hora de conseguir Neros.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "They're available from Water Fairies.",
+  "tr": "Se consiguen de las Hadas de agua.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Bring 15, alright?",
+  "tr": "Trae 15, ¿de acuerdo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Disconnected Bridge 2]\nYou have acquired the quest.",
+  "tr": "[Puente desconectado 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Neros are cold to the touch, obviously. Be careful.",
+  "tr": "Los Neros son fríos al tacto, obviamente. Ten cuidado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Disconnected Bridge 2]\nYou have finished the quest.\n- 3 Multi Potion (L) obtained. -",
+  "tr": "[Puente desconectado 2]\nHas completado la misión.\n- Obtuviste 3 Poción múltiple (L). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What else do you need now?",
+  "tr": "¿Qué más necesitas ahora?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Well, let's see..",
+  "tr": "Bueno, veamos...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, Terras!",
+  "tr": "¡Ah, Terras!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need Terras. ",
+  "tr": "Necesito Terras.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Disconnected Bridge 3]\nYou have acquired the quest.",
+  "tr": "[Puente desconectado 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Terras are dropped from Earth Fairies.",
+  "tr": "Las Terras las sueltan las Hadas de tierra.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now we've got all the elemental crystals we need.",
+  "tr": "Ya tenemos todos los cristales elementales que necesitamos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "There's only one thing left to find.",
+  "tr": "Solo falta encontrar una cosa.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Let's get it over with!",
+  "tr": "¡Terminemos con esto!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Disconnected Bridge 3]\nYou have finished the quest.",
+  "tr": "[Puente desconectado 3]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What's the last thing?",
+  "tr": "¿Cuál es lo último?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "When you search west, you'll find an herb called Clava.",
+  "tr": "Si buscas hacia el oeste, encontrarás una hierba llamada Clava.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need 10 Clavas.",
+  "tr": "Necesito 10 Clavas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "That sounds like a piece of cake.",
+  "tr": "Eso suena a pan comido.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Clava is the most crucial material.",
+  "tr": "La Clava es el material más importante.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "These three types of elemental crystal have different properties.",
+  "tr": "Estos tres tipos de cristal elemental tienen propiedades distintas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And Clava keep them balanced; without Clava, everything we've got is useless.",
+  "tr": "Y la Clava los mantiene equilibrados; sin Clava, todo lo que tenemos es inútil.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I see.",
+  "tr": "Ya veo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "So, find Clavas. No matter what the cost.",
+  "tr": "Así que encuentra Clavas. Cueste lo que cueste.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Disconnected Bridge 4]\nYou have acquired the quest.",
+  "tr": "[Puente desconectado 4]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hurry!",
+  "tr": "¡Apúrate!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good, give me a moment.",
+  "tr": "Bien, dame un momento.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "It won't take long...",
+  "tr": "No tardará mucho...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Disconnected Bridge 4]\nYou have finished the quest.",
+  "tr": "[Puente desconectado 4]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Campsite 2]\nYou have acquired the quest.",
+  "tr": "[Hacia el campamento 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[To the Campsite 2]\nYou have finished the quest.",
+  "tr": "[Hacia el campamento 2]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Suspicious Air in the Campsite]\nYou have acquired the quest.",
+  "tr": "[Ambiente sospechoso en el campamento]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Excuse me, do you know Lieun?",
+  "tr": "Disculpa, ¿conoces a Lieun?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Suspicious Air in the Campsite]\nYou have finished the quest.",
+  "tr": "[Ambiente sospechoso en el campamento]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Who? Lieun?",
+  "tr": "¿Quién? ¿Lieun?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, the leader of Loaders.",
+  "tr": "Sí, el líder de los Loaders.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "He's..",
+  "tr": "Él está...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Why, is he not here?",
+  "tr": "¿Por qué, no está aquí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Well, we just had a visit from a group of knights and magicians.",
+  "tr": "Bueno, acabamos de recibir la visita de un grupo de caballeros y magos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "They were looking for Lieun, like you.",
+  "tr": "Buscaban a Lieun, igual que tú.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And what happened?",
+  "tr": "¿Y qué pasó?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We told them he's not here, but they wouldn't listen. We tried to stop them, but.. ",
+  "tr": "Les dijimos que no estaba, pero no quisieron escuchar. Intentamos detenerlos, pero...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Did they take him?",
+  "tr": "¿Se lo llevaron?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Did they?",
+  "tr": "¿Lo hicieron?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Lieun volunteered to go with them.",
+  "tr": "Lieun se ofreció a ir con ellos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Where did they leave?",
+  "tr": "¿Por dónde se fueron?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Follow the road on the right side, but it's...",
+  "tr": "Sigue el camino de la derecha, pero es...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hey, that's..! ",
+  "tr": "¡Oye, eso es...!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Disarming the Shield]\nYou have acquired the quest.",
+  "tr": "[Desarmar el escudo]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Disarming the Shield]\nYou have finished the quest.",
+  "tr": "[Desarmar el escudo]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Lude Knights]\nYou have acquired the quest.",
+  "tr": "[Los caballeros de Lude]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Wake up!",
+  "tr": "¡Despierta!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Lude Knights]\nYou have finished the quest.",
+  "tr": "[Los caballeros de Lude]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Liuen..",
+  "tr": "Liuen...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Where is he?",
+  "tr": "¿Dónde está?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Keep following this road...",
+  "tr": "Sigue por este camino...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": " Kay! We don't have time. Let's go!",
+  "tr": " ¡Kay! No tenemos tiempo. ¡Vamos!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You don't have to tell me that.",
+  "tr": "No hace falta que me lo digas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "God, what have I done to deserve this?!",
+  "tr": "Dios, ¿qué hice para merecer esto?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Meeting Liuen]\nYou have acquired the quest.",
+  "tr": "[Encuentro con Liuen]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": ".. (She's not breathing.)",
+  "tr": "... (Ella no respira.)",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Meeting Liuen]\nYou have finished the quest.",
+  "tr": "[Encuentro con Liuen]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual]\nYou have acquired the quest.",
+  "tr": "[Espacio del ritual]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hey, are you okay?",
+  "tr": "Oye, ¿estás bien?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Bhit..? Is it you?",
+  "tr": "¿Bhit...? ¿Eres tú?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Yes, it's me Bhit.",
+  "tr": "Sí, soy yo, Bhit.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I thought you'd have forgotten me by now.",
+  "tr": "Pensé que ya me habrías olvidado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hell, no! Wait, am I..?",
+  "tr": "¡Claro que no! Espera, ¿estoy...?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Nope, you're not dead. And there's something only you can do.",
+  "tr": "No, no estás muerto. Y hay algo que solo tú puedes hacer.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Bhit.. I..",
+  "tr": "Bhit... Yo...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You don't have to tell me. I know you're sorry for me.",
+  "tr": "No tienes que decirlo. Sé que lo sientes por mí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But this isn't what I want you to be.",
+  "tr": "Pero esto no es lo que quiero que seas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I don't regret what happened. I chose to die for you.",
+  "tr": "No me arrepiento de lo que pasó. Elegí morir por ti.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Bhit...",
+  "tr": "Bhit...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Just don't let my death waste in vain. Can you promise?",
+  "tr": "Solo no dejes que mi muerte sea en vano. ¿Puedes prometerlo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual]\nYou have finished the quest.",
+  "tr": "[Espacio del ritual]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Go over there. There's someone tied to us by destiny.",
+  "tr": "Ve hacia allá. Hay alguien unido a nosotros por el destino.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Come on, you can do this.",
+  "tr": "Vamos, tú puedes.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You have to finish this.",
+  "tr": "Tienes que terminar esto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "For me.",
+  "tr": "Por mí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual 2]\nYou have acquired the quest.",
+  "tr": "[Espacio del ritual 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I have faith in you.",
+  "tr": "Tengo fe en ti.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual 2]\nYou have finished the quest.",
+  "tr": "[Espacio del ritual 2]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual 3]\nYou have acquired the quest.",
+  "tr": "[Espacio del ritual 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I don't know what to say.",
+  "tr": "No sé qué decir.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I know this is hard to believe, but trust me. ",
+  "tr": "Sé que es difícil de creer, pero confía en mí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm on your side. ",
+  "tr": "Estoy de tu lado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't worry. You're the only one that has kept me gong this far since I became the Heir.",
+  "tr": "No te preocupes. Eres el único que me ha mantenido en pie hasta aquí desde que me convertí en el Heredero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You trusted me when no one else did. And now it's my turn.",
+  "tr": "Confiaste en mí cuando nadie más lo hizo. Y ahora me toca a mí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "..Thank you.",
+  "tr": "...Gracias.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But to find the truth, you have to fight yourself once again.",
+  "tr": "Pero para encontrar la verdad, tienes que luchar contra ti mismo una vez más.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual 3]\nYou have finished the quest.",
+  "tr": "[Espacio del ritual 3]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "There's something I must do. No matter what the cost.",
+  "tr": "Hay algo que debo hacer. Cueste lo que cueste.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've become stronger than I thought.",
+  "tr": "Te has vuelto más fuerte de lo que pensaba.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No, you're wrong. I'm so weak, I almost gave up on everything.",
+  "tr": "No, te equivocas. Soy tan débil que casi me rindo con todo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "No, believe in yourself. I'll be waiting for you.",
+  "tr": "No, cree en ti mismo. Te estaré esperando.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual 4]\nYou have acquired the quest.",
+  "tr": "[Espacio del ritual 4]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now I need your trust. Whatever happens, you have to be patient. I'll tell you everything when the time comes.",
+  "tr": "Ahora necesito tu confianza. Pase lo que pase, debes tener paciencia. Te lo contaré todo cuando llegue el momento.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual 4]\nYou have finished the quest.",
+  "tr": "[Espacio del ritual 4]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual 5]\nYou have acquired the quest.",
+  "tr": "[Espacio del ritual 5]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you how much I'm worried about you?",
+  "tr": "¿Sabes cuánto me preocupo por ti?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't worry. I'll be right out.",
+  "tr": "No te preocupes. Salgo enseguida.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You know there's something only I can do. I have to do this for Ast.",
+  "tr": "Sabes que hay algo que solo yo puedo hacer. Tengo que hacerlo por Ast.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But try not to hurry, alright?",
+  "tr": "Pero trata de no apresurarte, ¿de acuerdo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual 5]\nYou have finished the quest.",
+  "tr": "[Espacio del ritual 5]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I won't say more.",
+  "tr": "No diré más.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'll see you soon when you're out.",
+  "tr": "Nos vemos pronto, cuando salgas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual 6]\nYou have acquired the quest.",
+  "tr": "[Espacio del ritual 6]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hang on, you can do this.",
+  "tr": "Aguanta, tú puedes.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Space of Ritual 6]\nYou have finished the quest.",
+  "tr": "[Espacio del ritual 6]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Lude Order Hall]\nYou have acquired the quest.",
+  "tr": "[Sala de la Orden de Lude]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Lude Order Hall]\nYou have finished the quest.",
+  "tr": "[Sala de la Orden de Lude]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Amor]\nYou have acquired the quest.",
+  "tr": "[Amor]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Amor]\nYou have finished the quest.",
+  "tr": "[Amor]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Aesti's Whereabouts]\nYou have acquired the quest.",
+  "tr": "[Paradero de Aesti]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Aesti's Whereabouts]\nYou have finished the quest.",
+  "tr": "[Paradero de Aesti]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Ventus]\nYou have acquired the quest.",
+  "tr": "[Ventus]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Ventus]\nYou have finished the quest.",
+  "tr": "[Ventus]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Agent]\nYou have acquired the quest.",
+  "tr": "[El Agente]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Agent]\nYou have finished the quest.",
+  "tr": "[El Agente]\nHas completado la misión.",
+  "max": 990,
+  "w": 990
+ }
+]

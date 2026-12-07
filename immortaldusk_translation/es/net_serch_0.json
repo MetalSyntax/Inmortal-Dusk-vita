@@ -1,0 +1,446 @@
+[
+ {
+  "en": "Weapon\nMediocre\n1~33",
+  "tr": "Arma\nComun\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nMediocre\n34~66",
+  "tr": "Arma\nComun\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nMediocre\n67~99",
+  "tr": "Arma\nComun\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nMediocre\nAll",
+  "tr": "Arma\nComun\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nRare\n1~33",
+  "tr": "Arma\nRaro\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nRare\n34~66",
+  "tr": "Arma\nRaro\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nRare\n67~99",
+  "tr": "Arma\nRaro\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nRare\nAll",
+  "tr": "Arma\nRaro\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nMagic\n1~33",
+  "tr": "Arma\nMagico\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nMagic\n34~66",
+  "tr": "Arma\nMagico\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nMagic\n67~99",
+  "tr": "Arma\nMagico\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nMagic\nAll",
+  "tr": "Arma\nMagico\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nEpic\n1~33",
+  "tr": "Arma\nEpico\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nEpic\n34~66",
+  "tr": "Arma\nEpico\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nEpic\n67~99",
+  "tr": "Arma\nEpico\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nEpic\nAll",
+  "tr": "Arma\nEpico\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nLegend\n1~33",
+  "tr": "Arma\nLeyenda\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nLegend\n34~66",
+  "tr": "Arma\nLeyenda\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nLegend\n67~99",
+  "tr": "Arma\nLeyenda\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nLegend\nAll",
+  "tr": "Arma\nLeyenda\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nAll\n1~33",
+  "tr": "Arma\nTodo\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nAll\n34~66",
+  "tr": "Arma\nTodo\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nAll\n67~99",
+  "tr": "Arma\nTodo\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Weapon\nAll\nAll",
+  "tr": "Arma\nTodo\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nMediocre\n1~33",
+  "tr": "Armadura\nComun\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nMediocre\n34~66",
+  "tr": "Armadura\nComun\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nMediocre\n67~99",
+  "tr": "Armadura\nComun\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nMediocre\nAll",
+  "tr": "Armadura\nComun\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nRare\n1~33",
+  "tr": "Armadura\nRaro\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nRare\n34~66",
+  "tr": "Armadura\nRaro\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nRare\n67~99",
+  "tr": "Armadura\nRaro\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nRare\nAll",
+  "tr": "Armadura\nRaro\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nMagic\n1~33",
+  "tr": "Armadura\nMagico\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nMagic\n34~66",
+  "tr": "Armadura\nMagico\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nMagic\n67~99",
+  "tr": "Armadura\nMagico\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nMagic\nAll",
+  "tr": "Armadura\nMagico\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nEpic\n1~33",
+  "tr": "Armadura\nEpico\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nEpic\n34~66",
+  "tr": "Armadura\nEpico\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nEpic\n67~99",
+  "tr": "Armadura\nEpico\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nEpic\nAll",
+  "tr": "Armadura\nEpico\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nLegend\n1~33",
+  "tr": "Armadura\nLeyenda\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nLegend\n34~66",
+  "tr": "Armadura\nLeyenda\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nLegend\n67~99",
+  "tr": "Armadura\nLeyenda\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nLegend\nAll",
+  "tr": "Armadura\nLeyenda\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nAll\n1~33",
+  "tr": "Armadura\nTodo\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nAll\n34~66",
+  "tr": "Armadura\nTodo\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nAll\n67~99",
+  "tr": "Armadura\nTodo\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Armor\nAll\nAll",
+  "tr": "Armadura\nTodo\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nMediocre\n1~33",
+  "tr": "Accesorio\nComun\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nMediocre\n34~66",
+  "tr": "Accesorio\nComun\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nMediocre\n67~99",
+  "tr": "Accesorio\nComun\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nMediocre\nAll",
+  "tr": "Accesorio\nComun\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nRare\n1~33",
+  "tr": "Accesorio\nRaro\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nRare\n34~66",
+  "tr": "Accesorio\nRaro\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nRare\n67~99",
+  "tr": "Accesorio\nRaro\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nRare\nAll",
+  "tr": "Accesorio\nRaro\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nMagic\n1~33",
+  "tr": "Accesorio\nMagico\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nMagic\n34~66",
+  "tr": "Accesorio\nMagico\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nMagic\n67~99",
+  "tr": "Accesorio\nMagico\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nMagic\nAll",
+  "tr": "Accesorio\nMagico\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nEpic\n1~33",
+  "tr": "Accesorio\nEpico\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nEpic\n34~66",
+  "tr": "Accesorio\nEpico\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nEpic\n67~99",
+  "tr": "Accesorio\nEpico\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nEpic\nAll",
+  "tr": "Accesorio\nEpico\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nLegend\n1~33",
+  "tr": "Accesorio\nLeyenda\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nLegend\n34~66",
+  "tr": "Accesorio\nLeyenda\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nLegend\n67~99",
+  "tr": "Accesorio\nLeyenda\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nLegend\nAll",
+  "tr": "Accesorio\nLeyenda\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nAll\n1~33",
+  "tr": "Accesorio\nTodo\n1~33",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nAll\n34~66",
+  "tr": "Accesorio\nTodo\n34~66",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nAll\n67~99",
+  "tr": "Accesorio\nTodo\n67~99",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Accessory\nAll\nAll",
+  "tr": "Accesorio\nTodo\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "Misc\nAll\nAll",
+  "tr": "Varios\nTodo\nTodo",
+  "max": 990,
+  "w": 9
+ },
+ {
+  "en": "All\nAll\nAll",
+  "tr": "Todo\nTodo\nTodo",
+  "max": 990,
+  "w": 9
+ }
+]

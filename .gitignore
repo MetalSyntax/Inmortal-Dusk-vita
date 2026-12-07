@@ -102,3 +102,8 @@ extras/livearea/._*
 !LICENSE
 !*.md
 !.gitignore
+# vendored vitaGL/vitaShaRK build output
+lib/vitagl/**/*.o
+lib/vitagl/*.a
+lib/vitashark/**/*.o
+lib/vitashark/*.a

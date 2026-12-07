@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="extras/livearea/pic0.png" alt="Immortal Dusk PS Vita Banner" width="700"><br>
+  <img src="extras/livearea/bg0.png" alt="Immortal Dusk PS Vita Banner" width="700"><br>
   Immortal Dusk · PS Vita Port
 </h1>
 
@@ -42,33 +42,38 @@ game's network protocol (the cash shop and K-Points).
 
 ## 🎮 Status & Playability
 
-**Status: Boots (v1.0)**. A device log (`logs/game_003.log`, opened from `ux0:data/immortaldusk/logs/`) shows the loader
+**Status: Boots (v1.1)**. A device log (`logs/game_003.log`, opened from `ux0:data/immortaldusk/logs/`) shows the loader
 running the game's JNI initialization on the console. That log has no frame output and ends during boot, so gameplay on
 hardware is not confirmed yet.
 
 - [x] **Loader & JNI bootstrap**: `libaist-jni.so` loads and its JNI calls run on the console (`logs/game_003.log`). *Verified on console.*
 - [ ] **Rendering and gameplay**: no frames are recorded in the logs yet; the 60 FPS and the menus have not been measured or confirmed.
-- [ ] **Options menu (Start + Select), button remapping and live language switch**: implemented; the notes list them as pending a console test.
-- [ ] **Spanish / Portuguese text and accents**: implemented; pending console checks (accents, `¿ ¡`, dialog paging, cash-shop popups).
+- [ ] **Unified `menu-extras-vita` (`START + SELECT`, v1.1)**: 4-tab overlay (Controls, Graphics, Performance, System) with touch and stick/D-Pad navigation, button remapping, Aspect Ratio (`16:9` / `5:3`), Filter (`LINEAR` / `NEAREST`), MSAA, CRT/LCD/Sharpen shaders, `L + R` / menu toggle for bottom virtual controls (`0%` opacity via `draw_game_ui`/`drawImage` hook), and live language switch; pending console test.
+- [ ] **Spanish / Portuguese text and accents (`accent_font.c`)**: implemented; pending console checks (accents, `¿ ¡`, dialog paging, cash-shop popups).
 - [ ] **Audio**: native WAV and MP3 playback is implemented; not yet confirmed on the console.
 - [ ] **Offline cash shop**: implemented; not yet confirmed on the console.
+- [x] **`ad0` LiveArea & 3-language Vita manual** (v1.1): `ad0` LiveArea layout (without `pic0.png`) and lightweight 3-language manual (`en`/`es`/`pt` in `extras/manual/`).
 
 ### Key Points
 
-- **Native 60 FPS target**: internal 800x480 RGB565 software rasterizer, hardware-scaled to full screen (**960x544**) with
-  bilinear filtering via `vitaGL`. *The 60 FPS figure is the design target; it has not been measured yet.*
-- **Full physical controls & touchscreen**: dual mapping with the physical action buttons, 8-way directional movement
-  (D-Pad and Left Analog Stick), quick hotkeys for potions and the menu, and full front touchscreen interaction.
-- **Options menu & translations**: START + SELECT opens a pause menu with button remapping, frame-rate mode and a live
-  text language switch (English / Spanish / Portuguese).
+- **Native 60 FPS target & display pipeline**: internal 800x480 RGB565 software rasterizer scaled to full screen (**960x544**) via `vitaGL`, with selectable **Aspect Ratio** (`16:9` / `5:3`), **Filter** (`LINEAR` / `NEAREST`), **MSAA** (`OFF` / `2X` / `4X`), and **CRT / LCD / Sharpen** post-process shaders. *The 60 FPS figure is the design target; it has not been measured yet.*
+- **Full physical controls, touch & hideable virtual HUD**: dual mapping with the physical action buttons, 8-way directional movement
+  (D-Pad and Left Analog Stick), quick hotkeys for potions and the menu, full front touchscreen interaction, and **`L + R`** (or menu toggle) to hide all bottom virtual controls (`0%` opacity via `draw_game_ui`/`drawImage` hook).
+- **Unified extras menu & live translations**: `START + SELECT` opens the 4-tab `menu-extras-vita` overlay (touch & stick navigation) with button remapping, graphics/shader options, performance controls, and live text translation (`EN / ES / PT` with `accent_font.c`).
 - **Low-latency native audio**: native WAV PCM sound effects and looping MP3 background music, played through `sceAudio`
   (the port notes describe a 12-voice mixer with `minimp3`).
 - **Fully offline cash shop & K-Point emulation**: local simulation of Gamevil's network protocol, so purchases of potions,
   resurrection stones, teleport scrolls, inventory / storage expansions and artifact orbs complete without a server.
-- **High-definition LiveArea assets**: icon, background, startup gate and key art indexed to 8-bit palettes that meet the
-  PS Vita OS specifications (error `0x8010113D` safe).
+- **`ad0` LiveArea & lightweight manual**: updated LiveArea (`bg0.png`, `icon0.png`, `startup.png`, `template.xml` without `pic0.png`) and a lightweight 3-language Vita manual (`en`/`es`/`pt`).
 
 ### Changelog
+
+**v1.1**
+- **Unified `menu-extras-vita` (`START + SELECT`)**: 4-tab menu (Controls, Graphics, Performance, System) with front touch and stick/D-Pad navigation.
+- **Graphics & post-process options**: Aspect Ratio (`16:9` / `5:3`), Filter (`LINEAR` / `NEAREST`), MSAA (`OFF` / `2X` / `4X`), and CRT / LCD / Sharpen shaders.
+- **Hideable virtual controls (`L + R` / menu)**: hides all bottom on-screen controls (`0%` opacity via `draw_game_ui` / `drawImage` hook).
+- **`EN / ES / PT` live text translation**: live language switch with accented glyph rendering via `accent_font.c`.
+- **`ad0` LiveArea & 3-language Vita manual**: `ad0` LiveArea layout (without `pic0.png`) and lightweight manual in `en`, `es`, and `pt`.
 
 **v1.0** (first official release, `RELEASE_NOTES.md`, `CMakeLists.txt` `VITA_VERSION` 01.00)
 - Native 60 FPS design target with the 800x480 RGB565 software rasterizer scaled to 960x544 through vitaGL.
@@ -84,16 +89,16 @@ hardware is not confirmed yet.
 | Feature | Status | Notes |
 | :--- | :---: | :--- |
 | Boots to gameplay | 🧪 | Loader and JNI bootstrap run on the console (`logs/game_003.log`); no frames logged yet |
-| Graphics / renderer | 🧪 | 800x480 RGB565 software framebuffer scaled to 960x544 through vitaGL. The 60 FPS target is not measured yet |
+| Graphics / renderer | 🧪 | 800x480 RGB565 software framebuffer via vitaGL with Aspect Ratio (`16:9` / `5:3`), Filter (`LINEAR` / `NEAREST`), MSAA, and CRT/LCD/Sharpen shaders. The 60 FPS target is not measured yet |
 | Audio & music | 🧪 | Native WAV PCM effects and looping MP3 music (`minimp3`) on `sceAudio`; not confirmed on the console |
 | Video / cutscenes | 🧪 | Not documented in the repository <!-- TODO: confirm --> |
 | Physical buttons | 🧪 | 8-way movement and face-button actions; not confirmed on the console |
 | Analog sticks / camera | 🧪 | Left stick and D-Pad move the character (8 directions); no camera control is documented |
-| Touch screen | 🧪 | Front touch for menus, inventory and HUD; pending console test |
-| Button remapping / port menu | 🧪 | START + SELECT options menu with remapping, frame-rate mode and language. Implemented; pending console test |
+| Touch screen | 🧪 | Front touch for menus, inventory and HUD; `L + R` hides bottom virtual controls (`0%` opacity); pending console test |
+| Button remapping / port menu | 🧪 | Unified `menu-extras-vita` (`START + SELECT` 4-tab menu with touch & stick navigation): remapping, virtual controls toggle, graphics/shaders, performance, and `EN / ES / PT` language; pending console test |
 | Save data | 🧪 | Saves in `ux0:data/immortaldusk/saves/`; not confirmed on the console |
 | Native trophies | ➖ | No trophy data in the repository |
-| Languages | 🧪 | English, Spanish and Portuguese text (live switch); pending console test |
+| Languages | 🧪 | `EN / ES / PT` live text translation with `accent_font.c`; pending console test |
 | Performance | 🧪 | Target 60 FPS (`AUTO` / `ORIGINAL` / `60 FPS` modes); not measured |
 | Online / IAP / ads | 🧪 | Offline cash shop and K-Point emulation replace Gamevil's servers; pending console test |
 | PS TV | 🧪 | Not tested |
@@ -116,17 +121,19 @@ Legend: `✅ Working (verified on console) · 🧪 Implemented, not yet verified
 | **SELECT** | Quick MP potion |
 | **START** | In-game menu / pause |
 | **Front touchscreen** | Direct touch interaction across menus, inventory and HUD |
-| **START + SELECT** | Options menu (game pauses) |
+| **L + R** | Show / hide bottom virtual controls (`0%` opacity via `draw_game_ui`/`drawImage` hook; also in menu) |
+| **START + SELECT** | Unified `menu-extras-vita` 4-tab menu (game pauses; touch & stick navigation) |
 
-### Options menu (START + SELECT)
+### Extras menu (`START + SELECT`, `menu-extras-vita`)
 
-- **Button remapping**: every action (Attack, Skills 1–4, HP/MP potion, game menu) can be bound to any face button, L1, R1,
-  SELECT or START. `X` replaces the binding, `[]` adds another button, `/\` clears it.
-- **Frame rate**: `AUTO` (default, previous behaviour), `ORIGINAL` (honours the in-game *Game Speed* option exactly like
-  Android) or `60 FPS` (fixed).
-- **Text language**: `ENGLISH` / `ESPANOL` / `PORTUGUES`, switched live (an already open window refreshes when the game
-  redraws it).
-- `O` saves and closes. Everything is stored in `ux0:data/immortaldusk/controls.txt`, which can also be edited by hand.
+Pressing **START + SELECT** pauses the game and opens the unified 4-tab **`menu-extras-vita`** overlay, navigable via **front touch** or **D-Pad / Left Stick**:
+
+- **Controls**: remap actions (Attack, Skills 1–4, HP/MP potion, game menu), left stick -> D-Pad & deadzone, and toggle bottom virtual controls (`L + R` shortcut; `0%` opacity via `draw_game_ui`/`drawImage` hook).
+- **Graphics**: **Aspect Ratio** (`16:9` / `5:3`), **Filter** (`LINEAR` / `NEAREST`), **MSAA** (`OFF` / `2X` / `4X`), and post-process **Shaders** (`OFF` / `CRT` / `LCD` / `Sharpen`).
+- **Performance**: frame-rate mode (`AUTO` / `ORIGINAL` / `60 FPS`), FPS limit, FPS counter, and Vita power profile.
+- **System**: live **Text language** (`ENGLISH` / `ESPANOL` / `PORTUGUES`) and GitHub update/issue tools.
+
+Settings are persisted automatically (legacy bindings can also be read from `ux0:data/immortaldusk/controls.txt`).
 
 ### Text language
 
@@ -228,13 +235,13 @@ The output `.vpk` and `.elf` files will be placed inside the `build/` directory.
 
 ## 📁 Project Structure
 
-- `source/`: loader, JNI bridge (`java.c`), `main.c`, `patch.c`, pause/options menu (`menu.c`, `menu.h`), accent font (`accent_font.c`), debug font (`utils/debugScreenFont.c`).
+- `source/`: loader, JNI bridge (`java.c`), `main.c`, `patch.c`, `menu-extras-vita` integration (`menu.c`, `menu.h`), accent font (`accent_font.c`), debug font (`utils/debugScreenFont.c`).
 - `lib/`: `vitagl`, `vitashark` and the other support libraries.
 - `patches/`: `vitagl-disable-system-app-mode.patch`.
 - `scripts/`: `build_vitagl.sh` and `txt_lang.py` (translation pack builder).
 - `immortaldusk_translation/`: ES and PT translation templates (`es/`, `pt/`).
 - `decompiled/`: JADX output of the APK and the decompiled `libaist-jni` analysis.
-- `extras/`: LiveArea assets and helper scripts.
+- `extras/`: `ad0` LiveArea assets (`bg0.png`, `icon0.png`, `startup.png`, `template.xml` — without `pic0.png`), lightweight 3-language Vita manual (`extras/manual/en|es|pt/`), and helper scripts.
 - `logs/`: device logs from development.
 - `PORTING_PLAN.md`: porting plan. `port_progress.md`: phase-by-phase progress log.
 

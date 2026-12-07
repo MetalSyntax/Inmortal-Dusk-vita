@@ -1,9 +1,13 @@
 #include <falso_jni/FalsoJNI_Impl.h>
 #include <falso_jni/FalsoJNI.h>
 #include "utils/logger.h"
+#include "menu.h"
+
+extern int accent_font_active(void);
 
 #include <stdio.h>
 #include <stdlib.h>
+#include <stdint.h>
 #include <string.h>
 #include <psp2/ctrl.h>
 #include <psp2/io/fcntl.h>
@@ -73,9 +77,18 @@ static jobject jni_getRes(jmethodID id, va_list args) {
         sanitized_name++;
 
     char full_path[512];
-    snprintf(full_path, sizeof(full_path), "%s%s", ASSETS_PATH, sanitized_name);
-
-    SceUID fd = sceIoOpen(full_path, SCE_O_RDONLY, 0777);
+    SceUID fd = -1;
+    // Translated text: txte/X (English) is served from <lang dir>/X when present.
+    const char *lang_dir = menu_lang_dir();
+    if (lang_dir && strncmp(sanitized_name, "txte/", 5) == 0) {
+        snprintf(full_path, sizeof(full_path), "%s%s/%s", ASSETS_PATH, lang_dir, sanitized_name + 5);
+        fd = sceIoOpen(full_path, SCE_O_RDONLY, 0777);
+    }
+    int from_lang = fd >= 0;
+    if (fd < 0) {
+        snprintf(full_path, sizeof(full_path), "%s%s", ASSETS_PATH, sanitized_name);
+        fd = sceIoOpen(full_path, SCE_O_RDONLY, 0777);
+    }
     if (fd < 0) {
         snprintf(full_path, sizeof(full_path), "ux0:data/immortaldusk/%s", sanitized_name);
         fd = sceIoOpen(full_path, SCE_O_RDONLY, 0777);
@@ -95,6 +108,21 @@ static jobject jni_getRes(jmethodID id, va_list args) {
         JavaDynArray *jda = jda_find(ret);
         if (jda && jda->array) {
             sceIoRead(fd, jda->array, size);
+            // Accent codes (0xC9A1.., see accent_font.c) -> base ASCII letter + space
+            // padding when the glyph hooks are off; ' ' keeps the size, the
+            // engine only splits on '#' and CR/LF.
+            if (from_lang && !accent_font_active()) {
+                uint8_t *b = (uint8_t *)jda->array;
+                for (SceOff i = 0; i + 1 < size; i++)
+                    if (b[i] == 0xC9 && b[i + 1] >= 0xA1 && b[i + 1] < 0xA1 + 30) {
+                        b[i] = (uint8_t)"aeiouaaeoaouncAEIOUAAEOAOUNC?!"[b[i + 1] - 0xA1];
+                        b[++i] = '\x7f'; // dropped below
+                    }
+                SceOff o = 0;
+                for (SceOff i = 0; i < size; i++)
+                    if (b[i] != 0x7f) b[o++] = b[i];
+                memset(b + o, ' ', size - o);
+            }
         }
     }
     sceIoClose(fd);

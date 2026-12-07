@@ -1,0 +1,1340 @@
+[
+ {
+  "en": "Do you want to save\nthe changes in your Stat Point?",
+  "tr": "Quieres guardar los cambios\nen tus puntos de atributo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Currently your level is not eligible\nto equip the item.",
+  "tr": "Tu nivel actual no te permite\nequipar este objeto.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has already\nbeen equipped.",
+  "tr": "El objeto ya\nesta equipado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Please equip the item\nin the equipment window.",
+  "tr": "Equipa el objeto\nen la ventana de equipo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item cannot\nbe equipped.",
+  "tr": "El objeto no se\npuede equipar.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you really want to\ndelete the item?",
+  "tr": "Seguro que quieres\nborrar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have no empty slot\nto equip the item.",
+  "tr": "No tienes espacios libres\npara equipar el objeto.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The skill has reached \nits maximum level.",
+  "tr": "La habilidad alcanzo \nsu nivel maximo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have no point\nto invest in the skill.",
+  "tr": "No tienes puntos\npara invertir en la habilidad.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot allocate the point\nbecause the skill is not yet \nunlocked.",
+  "tr": "No puedes asignar el punto\nporque la habilidad aun no esta \ndesbloqueada.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot equip the skill\nbecause it is not yet unlocked.",
+  "tr": "No puedes equipar la habilidad\nporque aun no esta desbloqueada.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Passive skills cannot be equipped\nas they activate automatically.",
+  "tr": "Las habilidades pasivas no se equipan\nporque se activan solas.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have enough\nOrb Points to obtain\nthe scroll.",
+  "tr": "No tienes suficientes\npuntos de orbe para obtener\nel pergamino.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have obtained the Orb\nComposition Scroll.",
+  "tr": "Obtuviste el pergamino de\ncomposición de orbes.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You already have\nthe Orb Composition Scroll.",
+  "tr": "Ya tienes el pergamino\nde composición de orbes.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you really want to\ndelete the quest?",
+  "tr": "Seguro que quieres\nborrar la misión?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to move to the main menu?",
+  "tr": "Quieres volver al menú principal?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to buy the item?",
+  "tr": "Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have enough money \nto buy the item.",
+  "tr": "No tienes dinero suficiente \npara comprar el objeto.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your inventory is full.",
+  "tr": "Tu inventario esta lleno.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to sell the item?",
+  "tr": "Quieres vender el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item is currently in use.\nPlease unequip it first.",
+  "tr": "El objeto esta en uso.\nDesequipalo primero.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have enough Forging Stones.",
+  "tr": "No tienes suficientes piedras de forja.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have enough money.",
+  "tr": "No tienes dinero suficiente.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has been destroyed. Due to \nfailed refine. Do you want to spend $ \nCash and restore the item?",
+  "tr": "El objeto se destruyó por fallar el\nrefinado. ¿Quieres gastar           $ \nen efectivo y restaurarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to buy the Safety \nForging Stone?",
+  "tr": "Quieres comprar la piedra de forja \nsegura?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has been successfully refined.",
+  "tr": "El objeto se refino con éxito.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Failed to refine the item;\nits refine cap has degraded by 1.",
+  "tr": "No se pudo refinar el objeto;\nsu limite de refinado bajo en 1.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has been restored.",
+  "tr": "El objeto fue restaurado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have not yet unlocked the scroll\nto compound the Orbs.",
+  "tr": "Aun no desbloqueaste el pergamino\npara combinar orbes.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have enough Pure Orbs \nto compound into the Orb.",
+  "tr": "No tienes suficientes orbes puros \npara combinar en el orbe.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "A new Orb has been created.",
+  "tr": "Se creo un orbe nuevo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The Orb has a 85% chance of Becom\ning successfully equipped to an item.\nOnce equipped successfully,\nthe Orb adds its default\nabilities to the item.\nDo you want to equip the Orb?",
+  "tr": "El orbe tiene un 85% de probabilidad\nde equiparse con éxito en un objeto.\nSi se equipa con éxito,\nel orbe agrega sus habilidades\nbase al objeto.\nQuieres equipar el orbe?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The Orb has a 55% chance of Becom\ning successfully equipped to an item.\nOnce equipped successfully,\nthe Orb adds its default abilities\nplus a little bit of bonus to the item.\nDo you want to equip the Orb?",
+  "tr": "El orbe tiene un 55% de probabilidad\nde equiparse con éxito en un objeto.\nSi se equipa con éxito,\nel orbe agrega sus habilidades base\ny un pequeño bono al objeto.\nQuieres equipar el orbe?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The Orb has a 10% chance of Becom\ning successfully equipped to an item.\nOnce equipped successfully,\nthe Orb adds its default abilities plus\na substantial bonus to the item.\nDo you want to equip the Orb?",
+  "tr": "El orbe tiene un 10% de probabilidad\nde equiparse con éxito en un objeto.\nSi se equipa con éxito,\nel orbe agrega sus habilidades base y\nun bono considerable al objeto.\nQuieres equipar el orbe?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The socket already contains\nan Orb within.",
+  "tr": "La ranura ya contiene\nun orbe.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The Orb has been successfully \nequipped to the socket.",
+  "tr": "El orbe se equipo con éxito \nen la ranura.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Failed to equip the Orb \nto the socket.",
+  "tr": "No se pudo equipar el orbe \nen la ranura.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has no Orb socket.",
+  "tr": "El objeto no tiene ranura de orbe.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have no Orb.",
+  "tr": "No tienes orbes.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "There is no Orb to extract.",
+  "tr": "No hay orbe para extraer.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "When extracting the Orb, the item\nloses the Orb abilities.\nDo you really want to extract it?",
+  "tr": "Al extraer el orbe, el objeto\npierde las habilidades del orbe.\nSeguro que quieres extraerlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The Orb has been extracted.",
+  "tr": "El orbe fue extraido.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "A socket has been added.",
+  "tr": "Se agrego una ranura.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item cannot have\nany more sockets.",
+  "tr": "El objeto no puede tener\nmas ranuras.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have enough gold to\nadd a socket.",
+  "tr": "No tienes oro suficiente para\nagregar una ranura.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The above gold amount\nis required to add a socket.\nDo you want to continue?",
+  "tr": "Se necesita la cantidad de oro\nde arriba para agregar una ranura.\nQuieres continuar?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to store the item to\nyour Shared Storage?",
+  "tr": "Quieres guardar el objeto en\ntu almacen compartido?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to withdraw the item\nfrom your Shared Storage?",
+  "tr": "Quieres retirar el objeto\nde tu almacen compartido?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your Shared Storage\nis full.",
+  "tr": "Tu almacen compartido\nesta lleno.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item cannot be used.",
+  "tr": "El objeto no se puede usar.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item cannot be\nrefined any further.",
+  "tr": "El objeto ya no se puede\nrefinar mas.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Touch spots have changed.\nDo you want to save?",
+  "tr": "Los puntos tactiles cambiaron.\nQuieres guardar?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Some of the Touch spots are over\nlapped with each other.",
+  "tr": "Algunos puntos tactiles se\nsuperponen entre si.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to restore the default\nTouch settings?",
+  "tr": "Quieres restaurar los ajustes\ntactiles por defecto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have not yet learned the skill.\nPlease learn it first.",
+  "tr": "Aun no aprendiste la habilidad.\nAprendela primero.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The skill is currently in cooldown time.\nPlease try again after the time expires.",
+  "tr": "La habilidad esta en recarga.\nIntentalo cuando termine el tiempo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Not enough SP.",
+  "tr": "SP insuficiente.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "In use",
+  "tr": "En uso",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot move skills\nwhile they are cooling down.",
+  "tr": "No puedes mover habilidades\nmientras se recargan.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot switch slotted skills\nwhile they are cooling down.",
+  "tr": "No puedes cambiar habilidades asignadas\nmientras se recargan.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot move slotted skills \nwhile they are cooling down.",
+  "tr": "No puedes mover habilidades asignadas \nmientras se recargan.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot move slotted items\nwhile they are cooling down.",
+  "tr": "No puedes mover objetos asignados\nmientras se recargan.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot use items\nwhile they are cooling down.",
+  "tr": "No puedes usar objetos\nmientras se recargan.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item resets the cooldown time\nof all skills in use.\nDo you want to use it?",
+  "tr": "Este objeto reinicia la recarga\nde todas las habilidades en uso.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item's abilities are currently in effect.",
+  "tr": "Los efectos del objeto están activos.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item increases your Internal Stats.\nIts effect cancels upon your death\nor disconnection from the game.\nDo you want to use it?",
+  "tr": "Este objeto aumenta tus atributos internos.\nSu efecto se cancela si mueres\no te desconectas del juego.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item sends you back to your save\npoint. Do you want to use it?",
+  "tr": "Este objeto te devuelve a tu punto de\nguardado. Quieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This scroll teleports you to Leed.\nDo you want to use it?",
+  "tr": "Este pergamino te teletransporta a Leed.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This scroll teleports you to Runo.\nDo you want to use it?",
+  "tr": "Este pergamino te teletransporta a Runo.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This scroll teleports you to Eden.\nDo you want to use it?",
+  "tr": "Este pergamino te teletransporta a Eden.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This scroll teleports you to the Camp\nsite. Do you want to use it?",
+  "tr": "Este pergamino te teletransporta al\ncampamento. Quieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item resets all your stats\nto points.\nDo you want to use it?",
+  "tr": "Este objeto convierte todos tus atributos\nen puntos.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item resets\nall of your skill points.\nDo you want to use it?",
+  "tr": "Este objeto reinicia\ntodos tus puntos de habilidad.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item randomly generates a Rare\nto Magic-grade equipment\nitem.\nDo you want to use it?",
+  "tr": "Este objeto genera al azar un equipo\nde grado Raro a Magico\n.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item randomly generates a Rare\nto Epic-grade equipment\nitem.\nDo you want to use it?",
+  "tr": "Este objeto genera al azar un equipo\nde grado Raro a Epico\n.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item randomly generates a Magic\nto Legend-grade equipment\nitem.\nDo you want to use it?",
+  "tr": "Este objeto genera al azar un equipo\nde grado Magico a Leyenda\n.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot use the item\nbecause your inventory is full.",
+  "tr": "No puedes usar el objeto\nporque tu inventario esta lleno.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item is available to use only after\nyou selected your final Property.",
+  "tr": "Este objeto solo se puede usar después\nde elegir tu propiedad final.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The selected Property is the same\nas your current one.",
+  "tr": "La propiedad elegida es igual\na la actual.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your Property has changed.\nSkill slots have been reset.",
+  "tr": "Tu propiedad cambio.\nSe reiniciaron las ranuras de habilidad.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have selected your final Property.",
+  "tr": "Elegiste tu propiedad final.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "scroll resurrects you on the \ncurrent spot without penalty.\nDo you want to use it?\nResurrect at. your save point.\n< Penalty: -30% EXP/Gold >\nDo you want to move to the main menu?",
+  "tr": "El pergamino te revive en el \nlugar actual sin penalización.\nQuieres usarlo?\nRevivir en tu punto de guardado.\n< Penalización: -30% EXP/Oro >\nQuieres volver al menú principal?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have no Resurrection Scroll. \nBuy Bundle(26)     $ in cash will be charg\ned as a data charge aside from the call fee.\nDo you want to buy the item?",
+  "tr": "No tienes pergamino de Resurrección. \nLote (26)          $ en efectivo se cobra\ncomo cargo de datos aparte de la llamada.\n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot save your point in Boss\nmonster maps. Instead your game is\nis saved automatically as you enter.",
+  "tr": "No puedes guardar en mapas de jefe.\nEn su lugar, el juego se guarda\nautomaticamente al entrar.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to accept \nthe quest?",
+  "tr": "Quieres aceptar \nla misión?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to delete the existing data\nand save a new game in the slot?",
+  "tr": "Quieres borrar los datos existentes\ny guardar una partida nueva aqui?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "A melee class that uses Greatswords.\nHas high Attack Strength and HP,\nwhich makes it an ideal tank.",
+  "tr": "Clase cuerpo a cuerpo con mandobles.\nTiene mucha Fuerza de ataque y HP,\nideal para resistir.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "A fast-moving class that yields dual\nweapons.\nHas fast attack and movement speed.",
+  "tr": "Clase veloz que usa dos\narmas.\nAtaca y se mueve rápido.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "A balanced class that uses Whips.\nthis class is invincible in \nshort/medium-ranged combat.",
+  "tr": "Clase equilibrada que usa latigos.\nEs invencible en combate \na corta y media distancia.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "A combat magician class that uses the\nlong-ranged Globes. While it is physically\nweak, its magic skill attacks are superior.",
+  "tr": "Mago de combate que usa guantes de\nlargo alcance. Aunque es fisicamente\ndébil, su magia es superior.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to exit the game?",
+  "tr": "Quieres salir del juego?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "All the data has been deleted\nbecause modified data was detected.",
+  "tr": "Se borraron todos los datos\nporque se detectaron datos alterados.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to pause the game\nand move to the main menu?",
+  "tr": "Quieres pausar el juego\ny volver al menú principal?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Cannot save in the current map.",
+  "tr": "No se puede guardar en este mapa.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Data saved.",
+  "tr": "Datos guardados.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to save your point\nat this portal?",
+  "tr": "Quieres guardar tu punto\nen este portal?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "A Growth item has been obtained.\nGood luck developing the item!",
+  "tr": "Obtuviste un objeto de Crecimiento.\nSuerte desarrollandolo!",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to connect to the network?",
+  "tr": "Quieres conectarte a la red?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to move the item\nto your inventory?",
+  "tr": "Quieres mover el objeto\na tu inventario?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to delete the item\nfrom Gift Box?",
+  "tr": "Quieres borrar el objeto\nde la caja de regalos?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Free admission\n       Y   M   D     H   M  Free Entrance",
+  "tr": "Entrada gratis\n       Y   M   D     H   M  Entrada libre",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Need an admission ticket\n       Y   M   D     H   M  Free Entrance",
+  "tr": "Necesitas un boleto de entrada\n       Y   M   D     H   M  Entrada libre",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Currently the dungeon is charging\nadmissions Please use an admission\nticket to enter.",
+  "tr": "Ahora la mazmorra cobra la\nentrada. Usa un boleto de entrada\npara ingresar.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Currently the dungeon is charging\nadmissions.\nYou have no admission ticket to enter.\nDo you want to move to the ticket shop?",
+  "tr": "Ahora la mazmorra cobra la\nentrada.\nNo tienes boleto de entrada.\nQuieres ir a la tienda de boletos?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "When buying the item set (   count),\nyou will be charged $    in cash as\na data charge aside from the call fee. \nDo not terminate the game \nwhile your order is being processed.\nDo you want to buy the item?",
+  "tr": "Al comprar estos objetos (   u.),\npagarás en efectivo $    como cargo\ncargo de datos aparte de la llamada. \nNo cierres el juego \nmientras se procesa tu pedido.\n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "$        in cash will be charged as a\ndata charge aside from the call fee. \nPlease do not terminate the game \nwhile your order is being processed.\nDo you want to buy the item?",
+  "tr": "$        en efectivo se cobrarán como\ncargo de datos aparte de la llamada. \nNo cierres el juego \nmientras se procesa tu pedido.\n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has been\nsuccessfully purchased.",
+  "tr": "El objeto se\ncompro con éxito.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You will be redirected to the admission\nticket selection page.",
+  "tr": "Iras a la pagina de selección\nde boletos de entrada.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The gift has been sent.",
+  "tr": "El regalo fue enviado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The ID does not exist.\nPlease enter again.",
+  "tr": "El ID no existe.\nIngresalo de nuevo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have to unequip the item\nto send it as a gift.",
+  "tr": "Debes desequipar el objeto\npara enviarlo como regalo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to register\nyour rank to the server?",
+  "tr": "Quieres registrar\ntu rango en el servidor?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Rank has been registered.",
+  "tr": "Rango registrado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to register the item to \nthe Trading Post?\n(5% of the item price will be deducted\nas a service fee upon the registration.)",
+  "tr": "Quieres registrar el objeto en \nel Mercado?\n(Se descontara el 5% del precio\ncomo comisión al registrarlo.)",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have to unequip the item\nto register to the Trading Post.",
+  "tr": "Debes desequipar el objeto\npara registrarlo en el Mercado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has been\nregistered to the Trading Post.",
+  "tr": "El objeto se\nregistro en el Mercado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has been\npurchased.",
+  "tr": "El objeto fue\ncomprado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has been moved \nto the inventory.",
+  "tr": "El objeto se movio \nal inventario.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have enough money\nto pay the service fee.",
+  "tr": "No tienes dinero suficiente\npara pagar la comisión.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to cancel selling the item \nand move it to your inventory?",
+  "tr": "Quieres cancelar la venta del objeto \ny moverlo a tu inventario?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Equipped items must be unequipped\nin order to register to the Trading Post.",
+  "tr": "Debes desequipar los objetos equipados\npara registrarlos en el Mercado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "[1st Growth]\n2 Active and 2 Passive skills \nhave been unlocked.",
+  "tr": "[1er Crecimiento]\nSe desbloquearon 2 habilidades activas \ny 2 pasivas.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "External Stats\nCharacter Strength. ATK bonus.\nCharacter Health. DEF and Max HP bonuses.\nCharacter Dexterity. CRI and CRD bonuses.\nCharacter Spirit. SKI and Max SP bonuses.",
+  "tr": "Atributos externos\nFuerza del personaje. Bono de ATK.\nSalud del personaje. Bonos de DEF y HP max.\nDestreza. Bonos de CRI y CRD.\nEspíritu. Bonos de SKI y SP max.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Internal Stats\nAttack\nDefense\nCritical Rate\nCritical Dam\nSkill Dam\nEvasion\nHit Rate\nDefense Pierce",
+  "tr": "Atributos internos\nAtaque\nDefensa\nProb. critico\nDaño critico\nDaño hábil.\nEvasión\nPrecisión\nPerfora def.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Internal Stats\naccumulate Dam\nAbsorption Rate\nCooldown Time\nRecovery\nSP Consumption\nFatal Strike\nMax HP\nMax SP",
+  "tr": "Atributos internos\nDaño acumul.\nAbsorción\nRecarga\nRecuperación\nConsumo SP\nGolpe fatal\nHP max\nSP max",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The ID already exists.\nPlease enter again.",
+  "tr": "El ID ya existe.\nIngresalo de nuevo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Authenticate your copy\nbefore starting the game.\n(Call fee: 5 $ or less)",
+  "tr": "Autentica tu copia\nantes de iniciar el juego.\n(Costo de llamada: 5 $ o menos)",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The game cannot be started\nwithout authentication.\nDo you want to exit the game?",
+  "tr": "El juego no puede iniciar\nsin autenticación.\nQuieres salir del juego?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Authorized.\nThank you.",
+  "tr": "Autorizado.\nGracias.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The copy is authenticated already.",
+  "tr": "La copia ya esta autenticada.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Use [Data Management] function\nto save your game tata to the \nserver in case you have to change\nyour phone number or device.",
+  "tr": "Usa [Gestion de datos] para\nguardar tu partida en el \nservidor por si cambias de número\no de dispositivo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to check\nif you have the existing data?",
+  "tr": "Quieres comprobar\nsi tienes datos existentes?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Transfer your saved game slot to our server.\nAll the game data in your device resets \nupon the transfer. Do you want to continue?",
+  "tr": "Transfiere tu partida a nuestro servidor.\nLos datos del dispositivo se reinician \nal transferir. Quieres continuar?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your data has been saved successfully.\nThank you for using the service.",
+  "tr": "Tus datos se guardaron con éxito.\nGracias por usar el servicio.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Saved game data exists on the server.\nDo you want to load the data?",
+  "tr": "Hay una partida guardada en el servidor.\nQuieres cargar los datos?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your data has been saved successfully.\nPlease restart the game to finish\nthe game settings.",
+  "tr": "Tus datos se guardaron con éxito.\nReinicia el juego para terminar\nla configuración.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have been disconnected from the\nsever. Please try again.",
+  "tr": "Te desconectaste del\nservidor. Intentalo de nuevo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your Profit\nIt will be added to your money.",
+  "tr": "Tu ganancia\nSe sumara a tu dinero.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Failed to register the item.\nPlease try again.",
+  "tr": "No se pudo registrar el objeto.\nIntentalo de nuevo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have registered the maximum\nnumber of items.",
+  "tr": "Registraste el número maximo\nde objetos.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item does not exist.",
+  "tr": "El objeto no existe.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has been purchased.",
+  "tr": "Objeto comprado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Failed to send the gift.\nPlease try again.",
+  "tr": "No se pudo enviar el regalo.\nIntentalo de nuevo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Cannot send the gift because the\nrecipient's Gift Box is full.",
+  "tr": "No se puede enviar el regalo: la\ncaja de regalos del destino esta llena.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item\ncannot be gifted.",
+  "tr": "Este objeto\nno se puede regalar.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has been deleted\nfrom Gift Box.",
+  "tr": "El objeto se borro\nde la caja de regalos.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Welcome to the Secret Chamber, where\npiles of riches await their new owners.\nDo you want to check\nthe chamber's availability and enter?",
+  "tr": "Bienvenido a la Camara Secreta, donde\nmontones de riquezas esperan dueno.\nQuieres comprobar si esta\ndisponible y entrar?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Currently the Secret Chamber\nis occupied.",
+  "tr": "La Camara Secreta\nesta ocupada.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have already entered this dungeon\nduring the free hour. You have no\nadmission ticket to enter.\nDo you want to move to the ticket shop?",
+  "tr": "Ya entraste a esta mazmorra\nen la hora gratuita. No tienes\nboleto de entrada.\nQuieres ir a la tienda de boletos?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have already entered this dungeon\nduring the free hours.\nYou will be redirected to the admission\nticket shop page.",
+  "tr": "Ya entraste a esta mazmorra\nen las horas gratuitas.\nIras a la tienda de boletos\nde entrada.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The dungeon has expired. You are now\nbeing moved back to the previous map.",
+  "tr": "La mazmorra expiro. Volverás\nal mapa anterior.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have cleared\nAbyss Dungeon.\nLoading the next dungeon info\nfrom the server…",
+  "tr": "Superaste la\nMazmorra Abismo.\nCargando la siguiente mazmorra\ndesde el servidor...",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item's refine cap cannot\nbe extended any further.",
+  "tr": "El limite de refinado del objeto\nya no se puede ampliar.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You can register only Growth items\nto the Grow Zone.",
+  "tr": "Solo puedes registrar objetos de\nCrecimiento en la Zona de Crecer.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item's Growth level cap\ncannot be extended any further.",
+  "tr": "El limite de Crecimiento del objeto\nya no se puede ampliar.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Enchant Zone increases the refine level\nof your registered item.\nIt also unlocks their maximum refine\ncap.",
+  "tr": "La Zona de Encanto sube el nivel de\nrefinado del objeto registrado.\nTambién desbloquea su limite\nde refinado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Value Zone increases the refine level\nof your registered item by 1 with a\nhigher success chance than usual.\n(Items are not destroyed or have their\nMax refine degraded upon an refine failure.)",
+  "tr": "La Zona de Valor sube 1 el refinado\ndel objeto registrado con mas\nprobabilidad de éxito de lo normal.\n(Si falla, el objeto no se destruye\nni baja su refinado maximo.)",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Grow Zone increases the Growth level\nof registered Growth weapon items.\nIt also unlocks their Growth level cap.",
+  "tr": "La Zona de Crecer sube el nivel de\nCrecimiento de armas registradas.\nTambién desbloquea su limite.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The Max refines of your registered \nitem have increased by    .",
+  "tr": "El refinado máx. de tu objeto \nregistrado aumentó en     .",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Updating the dungeon info…\nPlease wait.",
+  "tr": "Actualizando la mazmorra...\nEspera, por favor.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Loading the next round info\nfrom the server…",
+  "tr": "Cargando la siguiente ronda\ndesde el servidor...",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item is registered to\nAbyss Dungeon.",
+  "tr": "El objeto esta registrado en\nla Mazmorra Abismo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item cannot be refined\nany further.",
+  "tr": "El objeto no se puede refinar\nmas.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Failed to refine the item.\n(Item retained)",
+  "tr": "No se pudo refinar el objeto.\n(Objeto conservado)",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item has been refined\nautomatically for one time.",
+  "tr": "El objeto se refino\nautomaticamente una vez.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item's Growth level has increased\nby    .",
+  "tr": "El nivel de Crecimiento del objeto subió\nen    .",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have cleared the dungeon.\nDo you want to transfer\nthe record to the server?\nThis info is relevant to ranking.",
+  "tr": "Superaste la mazmorra.\n¿Quieres enviar\nel registro al servidor?\nEsta información cuenta para el ranking.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "current dungeon clear count is",
+  "tr": "mazmorras superadas:",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Loading Unique item's image\nfrom the server…",
+  "tr": "Cargando la imagen del objeto Único\ndesde el servidor...",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot connect to the network\nwhile in dungeons.",
+  "tr": "No puedes conectarte a la red\ndentro de una mazmorra.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your location has been changed to\nyour save point.",
+  "tr": "Te moviste a tu\npunto de guardado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have    more times to clear\nuntil you can enter the Secret Chamber.",
+  "tr": "Faltan      victorias más para\nentrar a la Cámara Secreta.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your point has been saved.",
+  "tr": "Tu punto fue guardado.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Quest items cannot be\ndeleted.",
+  "tr": "Los objetos de misión no se\npueden borrar.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Restoring the item requires\n$         in cash.\nDo you want to restore the item?",
+  "tr": "Restaurar el objeto cuesta\n$         en efectivo.\n¿Quieres restaurar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Do you want to use \nResurrection Scroll?\nDo you want to move to the Previ\nous map before the dungeon?",
+  "tr": "Quieres usar el \npergamino de Resurrección?\nQuieres ir al mapa anterior\na la mazmorra?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have failed to accomplish the\nclear count to enter\nthe Secret Chamber.",
+  "tr": "No alcanzaste las victorias\nnecesarias para entrar\na la Camara Secreta.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You are qualified\nto enter the Secret Chamber.",
+  "tr": "Puedes entrar\na la Camara Secreta.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You are not in condition\nto use Teleport Scroll.",
+  "tr": "No cumples las condiciones\npara usar el pergamino.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The menu is not available\nat this moment.",
+  "tr": "El menú no esta disponible\nen este momento.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Points will be added\nas the event reward.",
+  "tr": "Se sumaran puntos\ncomo premio del evento.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot connect to the network\nwhile in Boss maps.",
+  "tr": "No puedes conectarte a la red\nen mapas de jefe.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "External Stats\nStrength ATK and CRD bonuses\nHealth DEF and Max HP bonuses.\nDexterity CRI bonus\nSpirit SKI and Max SP bonuses",
+  "tr": "Atributos externos\nFuerza Bonos de ATK y CRD\nSalud Bonos de DEF y HP max.\nDestreza Bono de CRI\nEspíritu Bonos de SKI y SP max.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "External Stats\nStrength CRD bonus\nHealth DEF and Max HP bonuses\nDexterity ATK and CRI bonuses\nSpirit SKI and Max SP bonuses",
+  "tr": "Atributos externos\nFuerza Bono de CRD\nSalud Bonos de DEF y HP max.\nDestreza Bonos de ATK y CRI\nEspíritu Bonos de SKI y SP max.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "External Stats\nStrength CRD bonus\nHealth DEF and Max HP bonuses\nDexterity CRI bonus\nSpirit ATK, SKI, and Max SP bonuses",
+  "tr": "Atributos externos\nFuerza Bono de CRD\nSalud Bonos de DEF y HP max.\nDestreza Bono de CRI\nEspíritu Bonos de ATK, SKI y SP max.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Quest items cannot\nbe sold.",
+  "tr": "Los objetos de misión no\nse pueden vender.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item set (   count) costs        K.\nDo you want to buy the item?",
+  "tr": "El paquete (     u.) vale            K.\n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item costs          K.\nDo you want to buy it?",
+  "tr": "El objeto vale          K.\n¿Quieres comprarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have enough K. You are now\nbeing redirected to the K Shop window.",
+  "tr": "No tienes K suficiente. Iras a\nla ventana de la tienda K.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have Quick Refine Scroll.\nDo you want to buy a set of 10 Quick\nRefine Scrolls? $   in cash will be\ncharged as a data charge aside from \nthe call fee. Please do not terminate the\ngame while your order is being processed.\nDo you want to buy the item?",
+  "tr": "No tienes pergamino de refinado rápido.\n¿Quieres comprar un set de 10 pergaminos\nde refinado?    $   en efectivo se cobrarán\ncomo cargo de datos aparte de la \nllamada. No cierres el juego\nmientras se procesa tu pedido.\n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your inventory has been extended\nby 18 slots.",
+  "tr": "Tu inventario se amplio\nen 18 espacios.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your storage is full.\n6 Storage Slots cost\n$    in cash as a data charge\naside from the call fee.\nPlease do not terminate the game \nwhile your order is being processed.\nDo you want to buy the item?",
+  "tr": "Tu almacén está lleno.\n6 espacios cuestan\n$    en efectivo como cargo de datos\naparte de la llamada.\nNo cierres el juego \nmientras se procesa tu pedido.\n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have enough Superior For\nging Stones to safeguard your items.\nA set of 77 Superior Forging Stones\ncosts $         in cash as a data charge\naside from the call fee.\nPlease do not terminate the game \nwhile your order is being processed.\nDo you want to buy the item?",
+  "tr": "No tienes suficientes piedras de forja\nsuperiores para proteger tus objetos.\nUn set de 77 piedras de forja superior\nvale  $         en efectivo como cargo\nde datos aparte de la llamada.\nNo cierres el juego \nmientras se procesa tu pedido.\n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You do not have enough Skill Points\nto boast your powers.\nA set of 7 Skill Points costs\n$       in cash as a data charge\naside from the call fee.\nPlease do not terminate the game \nwhile your order is being processed.\nDo you want to buy the item?",
+  "tr": "No tienes suficientes puntos de habilidad\npara aumentar tu poder.\nUn set de 7 puntos de habilidad cuesta\n$       en efectivo como cargo de datos\naparte de la llamada.\nNo cierres el juego \nmientras se procesa tu pedido.\n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have been disconnected from the\nserver. Please try again.",
+  "tr": "Te desconectaste del\nservidor. Intentalo de nuevo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The item cannot be \nsold.",
+  "tr": "El objeto no se puede \nvender.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Only the Superior refine option is\navailable after refine level 15.",
+  "tr": "Desde el refinado 15 solo hay\nopción de refinado Superior.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You need 5 empty slots \nto use the set item.",
+  "tr": "Necesitas 5 espacios libres \npara usar el set.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have obtained 5 weapon/equipment \nitems.",
+  "tr": "Obtuviste 5 objetos de arma/equipo\n.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have to unequip the item\nto store it.",
+  "tr": "Debes desequipar el objeto\npara guardarlo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The beta test period has ended.\nThank you for joining\nthe test.",
+  "tr": "La beta termino.\nGracias por participar\nen la prueba.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Quest items cannot be stored\nin the Storage.",
+  "tr": "Los objetos de misión no se\npueden guardar en el almacen.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your storage is full. 8 Storage Slots\ncost $      in cash as a data charge\naside from the call fee. Please do\nnot terminate the game while your\norder is being processed.\nDo you want to buy the item?",
+  "tr": "Tu almacén está lleno. 8 espacios\nvale $      en efectivo como cargo de datos\naparte de la llamada. No cierres\nel juego mientras se procesa tu\npedido.\n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You have obtained Secret \nChamber Key.\nEntering the Secret Chamber…",
+  "tr": "Obtuviste la llave de la \nCamara Secreta.\nEntrando a la Camara Secreta...",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "The Secret Chamber has reached \nits maximum daily capacity.\nPlease come back tomorrow.",
+  "tr": "La Camara Secreta llego a \nsu capacidad diaria máxima.\nVuelve manana.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "This item creates a Rare or \nhigher-grade Growth weapon\nthat is suitable for your level.\nDo you want to use it?",
+  "tr": "Este objeto crea un arma de\nCrecimiento de grado Raro o mayor\nadecuada para tu nivel.\nQuieres usarlo?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "You cannot buy items in Bundle\nwhile in Boss maps.",
+  "tr": "No puedes comprar lotes\nen mapas de jefe.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Items in the Shared Storage can\nnot be not uploaded to the server.\nPlease move your items to the \ninventory and try to upload them again.",
+  "tr": "Los objetos del almacen compartido\nno se pueden subir al servidor.\nMueve tus objetos al \ninventario e intentalo de nuevo.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "When buying a bag, you will be charged \n$         in cash as a data charge aside \nfrom the call fee. Do not terminate the \ngame while your order is being processed.\nDo you want to buy the item?",
+  "tr": "Al comprar una bolsa se cobrarán \n$         en efectivo como cargo de datos \naparte de la llamada. No cierres el \njuego mientras se procesa tu pedido.\n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "All bags have been equipped.\nCannot be equipped anymore.",
+  "tr": "Todas las bolsas están equipadas.\nNo se pueden equipar mas.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "When buying       gold to obtain different \nkinds of items, you will be charged \n$     in cash as a data charge aside \nfrom the call fee. Do not terminate \nthe game while your order is being \nprocessed. Do you want to buy the item?",
+  "tr": "Al comprar        de oro para obtener \ndistintos objetos, se cobrarán \n$     en efectivo como cargo de datos \naparte de la llamada. No cierres \nel juego mientras se procesa tu \npedido. ¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Cannot buy additional gold.",
+  "tr": "No puedes comprar mas oro.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "     Y   M   D   H   M  Free Entrance until",
+  "tr": "     Y   M   D   H   M  Entrada libre hasta",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Successfully bought gold.",
+  "tr": "Oro comprado con éxito.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Failed to buy gold.",
+  "tr": "No se pudo comprar oro.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "When changing to a Growth item that maximizes\nattributes of an equipped item, you will be \ncharged $         in cash as a data charge aside \nfrom the call fee. Do not terminate the game \nwhile your order is being processed. Do you \nwant to buy the item?",
+  "tr": "Al cambiar a un objeto de Crecimiento que\nmaximiza atributos de un objeto equipado,\ncobra   $         en efectivo, cargo de datos \naparte de la llamada. No cierres el juego \nmientras se procesa tu pedido. ¿Quieres \ncomprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Your equipped item is already a Growth item.",
+  "tr": "Tu objeto equipado ya es de Crecimiento.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Rare items or above can be changed to Growth \nitems. ",
+  "tr": "Solo objetos Raros o mejores pueden \npasar a ser de Crecimiento.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Cannot buy while in Boss maps.",
+  "tr": "No puedes comprar en mapas de jefe.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "When buying        points for scrolls that are \nused on different orbs to enhance an item's \nattributes, you will be charged $        in cash \nas a data charge aside from the call fee. Do \nnot terminate the game while your order is being \nprocessed. \nDo you want to buy the item?",
+  "tr": "Al comprar         puntos para pergaminos \nusados en orbes para mejorar atributos \nde objetos, pagarás en efectivo $        como \ncargo de datos aparte de la llamada. \nNo cierres el juego mientras se procesa \ntu pedido. \n¿Quieres comprar el objeto?",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Weapon are the only items that can be used for\nWeapon Growth.",
+  "tr": "Solo las armas sirven para el\nCrecimiento de arma.",
+  "max": 990,
+  "w": 49
+ },
+ {
+  "en": "Thank you for playing Immortal Dusk.\nYour 5 star rating keeps us going\nto make Immortal Dusk even better!",
+  "tr": "Gracias por jugar Immortal Dusk.\nTus 5 estrellas nos animan\na mejorar Immortal Dusk aun mas!",
+  "max": 990,
+  "w": 49
+ }
+]

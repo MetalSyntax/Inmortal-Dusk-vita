@@ -1,0 +1,782 @@
+[
+ {
+  "en": "Saren Forest 1",
+  "tr": "Bosque Saren 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 2",
+  "tr": "Bosque Saren 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 3",
+  "tr": "Bosque Saren 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 4",
+  "tr": "Bosque Saren 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 5",
+  "tr": "Bosque Saren 5",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 6",
+  "tr": "Bosque Saren 6",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 7",
+  "tr": "Bosque Saren 7",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 8",
+  "tr": "Bosque Saren 8",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 9",
+  "tr": "Bosque Saren 9",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 10",
+  "tr": "Bosque Saren 10",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 11",
+  "tr": "Bosque Saren 11",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Saren Forest 12",
+  "tr": "Bosque Saren 12",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Anas Forest 1",
+  "tr": "Bosque Anas 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Anas Forest 2",
+  "tr": "Bosque Anas 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Anas Forest 3",
+  "tr": "Bosque Anas 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Anas Forest 4",
+  "tr": "Bosque Anas 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Space of Ritual 1",
+  "tr": "Sala del Ritual 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Space of Ritual 2",
+  "tr": "Sala del Ritual 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Leed Residential Area 1",
+  "tr": "Barrio de Leed 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Leed Residential Area 2",
+  "tr": "Barrio de Leed 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Leed Hall",
+  "tr": "Salón de Leed",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eastern Aren Desert 1",
+  "tr": "Desierto Aren Este 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eastern Aren Desert 2",
+  "tr": "Desierto Aren Este 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eastern Aren Desert 3",
+  "tr": "Desierto Aren Este 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eastern Aren Desert 4",
+  "tr": "Desierto Aren Este 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eastern Aren Desert 5",
+  "tr": "Desierto Aren Este 5",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eastern Aren Desert 6",
+  "tr": "Desierto Aren Este 6",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eastern Aren Desert 7",
+  "tr": "Desierto Aren Este 7",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eastern Aren Desert 8",
+  "tr": "Desierto Aren Este 8",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Western Aren Desert 1",
+  "tr": "Desierto Aren Oeste 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Western Aren Desert 2",
+  "tr": "Desierto Aren Oeste 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Western Aren Desert 3",
+  "tr": "Desierto Aren Oeste 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Western Aren Desert 4",
+  "tr": "Desierto Aren Oeste 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Western Aren Desert 5",
+  "tr": "Desierto Aren Oeste 5",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Northern Aren Desert 1",
+  "tr": "Desierto Aren Norte 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Northern Aren Desert 2",
+  "tr": "Desierto Aren Norte 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eastern Aren Desert 9",
+  "tr": "Desierto Aren Este 9",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eastern Aren Desert 10",
+  "tr": "Desierto Aren Este 10",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Runo Residential Area 1",
+  "tr": "Barrio de Runo 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Runo Residential Area 2",
+  "tr": "Barrio de Runo 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Oasis 1",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Oasis 2",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 1",
+  "tr": "Cueva Boren 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 3",
+  "tr": "Cueva Boren 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 4",
+  "tr": "Cueva Boren 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 5",
+  "tr": "Cueva Boren 5",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 6",
+  "tr": "Cueva Boren 6",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 7",
+  "tr": "Cueva Boren 7",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 8",
+  "tr": "Cueva Boren 8",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 9",
+  "tr": "Cueva Boren 9",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 10",
+  "tr": "Cueva Boren 10",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 11",
+  "tr": "Cueva Boren 11",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 13",
+  "tr": "Cueva Boren 13",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 15",
+  "tr": "Cueva Boren 15",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 17",
+  "tr": "Cueva Boren 17",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 2",
+  "tr": "Cueva Boren 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 12",
+  "tr": "Cueva Boren 12",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 14",
+  "tr": "Cueva Boren 14",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Boren Cave 16",
+  "tr": "Cueva Boren 16",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Space of Ritual 3",
+  "tr": "Sala del Ritual 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Space of Ritual 4",
+  "tr": "Sala del Ritual 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eden Commercial District",
+  "tr": "Distrito comercial Eden",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eden Residential Area",
+  "tr": "Barrio de Eden",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Eden Port",
+  "tr": "Puerto de Eden",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Gunno Cruise 1",
+  "tr": "Crucero Gunno 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Gunno Cruise 2",
+  "tr": "Crucero Gunno 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Gunno Cruise 3",
+  "tr": "Crucero Gunno 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Gunno Cruise 4",
+  "tr": "Crucero Gunno 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Gunno Cruise 5",
+  "tr": "Crucero Gunno 5",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Gunno Cruise 6",
+  "tr": "Crucero Gunno 6",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Gunno Cruise 7",
+  "tr": "Crucero Gunno 7",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Waterway 1",
+  "tr": "Canal de Inotzen 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Waterway 2",
+  "tr": "Canal de Inotzen 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Waterway 3",
+  "tr": "Canal de Inotzen 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Waterway 4",
+  "tr": "Canal de Inotzen 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Waterway 5",
+  "tr": "Canal de Inotzen 5",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Waterway 6",
+  "tr": "Canal de Inotzen 6",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Waterway 7",
+  "tr": "Canal de Inotzen 7",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Waterway 8",
+  "tr": "Canal de Inotzen 8",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Waterway 9",
+  "tr": "Canal de Inotzen 9",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Space of Ritual 5",
+  "tr": "Sala del Ritual 5",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Space of Ritual 6",
+  "tr": "Sala del Ritual 6",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Underground Prison 1",
+  "tr": "Prisión Inotzen 1",
+  "max": 28,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Underground Prison 2",
+  "tr": "Prisión Inotzen 2",
+  "max": 28,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Underground Prison 3",
+  "tr": "Prisión Inotzen 3",
+  "max": 28,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Underground Prison 4",
+  "tr": "Prisión Inotzen 4",
+  "max": 28,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Underground Prison 5",
+  "tr": "Prisión Inotzen 5",
+  "max": 28,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Underground Prison 6",
+  "tr": "Prisión Inotzen 6",
+  "max": 28,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Underground Prison 7",
+  "tr": "Prisión Inotzen 7",
+  "max": 28,
+  "w": 30
+ },
+ {
+  "en": "Inotzen Underground Prison 8",
+  "tr": "Prisión Inotzen 8",
+  "max": 28,
+  "w": 30
+ },
+ {
+  "en": "Levraut Lab 1",
+  "tr": "Lab. Levraut 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Levraut Lab 2",
+  "tr": "Lab. Levraut 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Levraut Lab 3",
+  "tr": "Lab. Levraut 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Levraut Lab 4",
+  "tr": "Lab. Levraut 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Levraut Lab 5",
+  "tr": "Lab. Levraut 5",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 1",
+  "tr": "Bosque Polia 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 2",
+  "tr": "Bosque Polia 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 3",
+  "tr": "Bosque Polia 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 4",
+  "tr": "Bosque Polia 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 5",
+  "tr": "Bosque Polia 5",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 6",
+  "tr": "Bosque Polia 6",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 7",
+  "tr": "Bosque Polia 7",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 8",
+  "tr": "Bosque Polia 8",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 9",
+  "tr": "Bosque Polia 9",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 10",
+  "tr": "Bosque Polia 10",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Polia Forest 11",
+  "tr": "Bosque Polia 11",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Srugiel Campsite",
+  "tr": "Campamento Srugiel",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Lude Order Hall 1",
+  "tr": "Sede Orden Lude 1",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Lude Order Hall 2",
+  "tr": "Sede Orden Lude 2",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Lude Order Hall 3",
+  "tr": "Sede Orden Lude 3",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Lude Order Hall 4",
+  "tr": "Sede Orden Lude 4",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Lude Order Hall 5",
+  "tr": "Sede Orden Lude 5",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Lude Order Hall 6",
+  "tr": "Sede Orden Lude 6",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 1",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 2",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 3",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 4",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 5",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 6",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 7",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 8",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 9",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 10",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Igni Univers 11",
+  "tr": "",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Gunno Cruise 8",
+  "tr": "Crucero Gunno 8",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Gunno Cruise 9",
+  "tr": "Crucero Gunno 9",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Levraut Lab 6",
+  "tr": "Lab. Levraut 6",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Levraut Lab 7",
+  "tr": "Lab. Levraut 7",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Estern's House",
+  "tr": "Casa de Estern",
+  "max": 27,
+  "w": 30
+ },
+ {
+  "en": "Runo Mercenary Guild",
+  "tr": "Gremio mercenario Runo",
+  "max": 27,
+  "w": 30
+ }
+]

@@ -2,6 +2,9 @@
 #include "utils/glutil.h"
 #include "utils/logger.h"
 #include "audio.h"
+#include "menu.h"
+
+#include <kubridge.h>
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -100,52 +103,51 @@ static void (*Java_com_gamevil_ast_global_SkeletonLauncher_resumeC)(JNIEnv *env,
 void (*Java_com_gamevil_ast_global_SkeletonLauncher_netState)(JNIEnv *env, jobject obj, jint nState, jint err) = NULL;
 void (*Java_com_gamevil_ast_global_SkeletonLauncher_netRecv)(JNIEnv *env, jobject obj, jbyteArray buf) = NULL;
 
-/* Controls Mapping Definitions */
+/* Movement: D-pad / left stick drag around the game's virtual pad.
+ * Buttons are remappable touch points, see menu.c. */
 #define DPAD_CENTER_X 110
 #define DPAD_CENTER_Y 370
 #define DPAD_RADIUS   60
 
-#define BTN_ATTACK_X    700
-#define BTN_ATTACK_Y    380
-
-#define BTN_SKILL1_X    620
-#define BTN_SKILL1_Y    420
-
-#define BTN_SKILL2_X    620
-#define BTN_SKILL2_Y    310
-
-#define BTN_SKILL3_X    700
-#define BTN_SKILL3_Y    260
-
-#define BTN_SKILL4_X    770
-#define BTN_SKILL4_Y    310
-
-#define BTN_POTION_HP_X 420
-#define BTN_POTION_HP_Y 450
-
-#define BTN_POTION_MP_X 480
-#define BTN_POTION_MP_Y 450
-
-#define BTN_MENU_X      760
-#define BTN_MENU_Y      35
-
-typedef struct {
-    uint32_t mask;
-    int x;
-    int y;
-} ButtonMap;
-
-static ButtonMap button_mappings[] = {
-    { SCE_CTRL_CROSS,    BTN_ATTACK_X,    BTN_ATTACK_Y    },
-    { SCE_CTRL_SQUARE,   BTN_SKILL1_X,    BTN_SKILL1_Y    },
-    { SCE_CTRL_TRIANGLE, BTN_SKILL2_X,    BTN_SKILL2_Y    },
-    { SCE_CTRL_CIRCLE,   BTN_SKILL3_X,    BTN_SKILL3_Y    },
-    { SCE_CTRL_R1,       BTN_SKILL4_X,    BTN_SKILL4_Y    },
-    { SCE_CTRL_L1,       BTN_POTION_HP_X, BTN_POTION_HP_Y },
-    { SCE_CTRL_SELECT,   BTN_POTION_MP_X, BTN_POTION_MP_Y },
-    { SCE_CTRL_START,    BTN_MENU_X,      BTN_MENU_Y      },
+/* UI strings hardcoded in libaist-jni.so (md5 e6451e007505f29470d244f283f736da),
+ * swapped in place only if the expected text + NUL padding up to the slot is found. */
+static const struct { uint32_t vaddr, cap; const char *s[3]; } so_strings[] = {
+    { 0x694c4, 27, { "The item has been purchased", "Objeto comprado", "Item comprado" } },
+    { 0x6c320, 7,  { "%d Gold", "%d Oro", "%d Ouro" } },
+    { 0x6c330, 7,  { "Need.P", "Req.P", "Nec.P" } },
+    { 0x6c338, 7,  { "Own.P", "Tus.P", "Seus.P" } },
 };
-#define NUM_BUTTON_MAPPINGS (sizeof(button_mappings) / sizeof(button_mappings[0]))
+static int game_started = 0;
+
+/**
+ * @brief Switches the text language live (menu.c) or at boot: .so strings
+ *        swapped old->new, dis_str (menu labels, loaded once) reloaded. Every
+ *        other text file is re-read by the engine on each lookup through
+ *        getRes, which java.c redirects to the language dir.
+ * @note ponytail: text already copied into engine buffers (an open window)
+ *       keeps the old language until the game redraws it.
+ */
+void set_text_language(int old_lang, int new_lang) {
+    int ok = 0;
+    for (size_t i = 0; i < sizeof(so_strings) / sizeof(so_strings[0]); i++) {
+        char *p = (char *)(so_mod.text_base + so_strings[i].vaddr);
+        const char *from = so_strings[i].s[old_lang], *to = so_strings[i].s[new_lang];
+        size_t cap = so_strings[i].cap, lf = strlen(from);
+        int match = memcmp(p, from, lf + 1) == 0;
+        for (size_t k = lf + 1; match && k <= cap; k++)
+            match = p[k] == 0;
+        if (!match)
+            continue;
+        char buf[32] = {0};
+        strncpy(buf, to, cap);
+        kuKernelCpuUnrestrictedMemcpy(p, buf, cap + 1);
+        ok++;
+    }
+    void (*string_loading)(const char *) = (void *)so_symbol(&so_mod, "string_loading");
+    if (game_started && string_loading)
+        string_loading("/txt/dis_str.txt");
+    l_info("[LANG] %d -> %d (%d .so strings)", old_lang, new_lang, ok);
+}
 
 /* Framebuffer Quad Renderer */
 static GLuint fb_texture = 0;
@@ -164,12 +166,23 @@ static const GLfloat quad_texcoords[] = {
     1.0f, 1.0f
 };
 
+void apply_video_settings(int aspect_original, int filter_nearest) {
+    (void)aspect_original;
+    if (fb_texture) {
+        glBindTexture(GL_TEXTURE_2D, fb_texture);
+        GLint f = filter_nearest ? GL_NEAREST : GL_LINEAR;
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, f);
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, f);
+    }
+}
+
 static void init_renderer(void) {
     glGenTextures(1, &fb_texture);
     glBindTexture(GL_TEXTURE_2D, fb_texture);
     glTexImage2D(GL_TEXTURE_2D, 0, GL_RGB, SCREEN_W, SCREEN_H, 0, GL_RGB, GL_UNSIGNED_SHORT_5_6_5, NULL);
-    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
-    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+    GLint f = menu_filter_nearest() ? GL_NEAREST : GL_LINEAR;
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, f);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, f);
     glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
     glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
 
@@ -183,6 +196,8 @@ static void init_renderer(void) {
 static void render_screen(const void *pixels) {
     glViewport(0, 0, VITA_W, VITA_H);
     glClear(GL_COLOR_BUFFER_BIT);
+    if (menu_aspect())
+        glViewport(27, 0, 906, VITA_H);
 
     glEnable(GL_TEXTURE_2D);
     glBindTexture(GL_TEXTURE_2D, fb_texture);
@@ -199,6 +214,7 @@ static void render_screen(const void *pixels) {
     glDisableClientState(GL_TEXTURE_COORD_ARRAY);
     glDisableClientState(GL_VERTEX_ARRAY);
     glDisable(GL_TEXTURE_2D);
+    glViewport(0, 0, VITA_W, VITA_H);
 }
 
 /* Single pointer touch state coordinator */
@@ -276,6 +292,9 @@ int main(void) {
         return -1;
     }
 
+    menu_init();
+    set_text_language(0, menu_lang());
+
     // Initialize Video & Audio
     l_info("Initializing OpenGL and Audio subsystems...");
     gl_init();
@@ -296,6 +315,7 @@ int main(void) {
 
     l_info("Calling startC (800x480)...");
     Java_com_gamevil_ast_global_SkeletonLauncher_startC(env, fake_activity, SCREEN_W, SCREEN_H);
+    game_started = 1;
 
     // Allocate Pixel Framebuffer for runC
     jshortArray sBuf = (*env)->NewShortArray(env, SCREEN_W * SCREEN_H);
@@ -306,6 +326,9 @@ int main(void) {
 
     SceTouchData touch;
     SceCtrlData pad;
+    uint32_t old_buttons = 0;
+    uint32_t old_m_buttons = 0;
+    int wait_release = 0; // after the menu closes, ignore buttons until all released
 
     l_info("Entering main game loop...");
     last_log_flush_time = sceKernelGetProcessTimeWide();
@@ -316,6 +339,38 @@ int main(void) {
         // 1. Poll Inputs
         sceTouchPeek(SCE_TOUCH_PORT_FRONT, &touch, 1);
         sceCtrlPeekBufferPositive(0, &pad, 1);
+        uint32_t m_buttons = menu_read_pad(&pad);
+        uint32_t m_pressed = m_buttons & ~old_m_buttons;
+        uint32_t prev_phys = old_buttons;
+        old_m_buttons = m_buttons;
+        old_buttons = pad.buttons;
+
+        if (!menu_active() && (pad.buttons & (SCE_CTRL_START | SCE_CTRL_SELECT)) == (SCE_CTRL_START | SCE_CTRL_SELECT)) {
+            send_touch_event(env, fake_activity, 2, 0, 0);
+            menu_open(NULL);
+        }
+        if (!menu_active() &&
+            (pad.buttons & (SCE_CTRL_LTRIGGER | SCE_CTRL_RTRIGGER)) == (SCE_CTRL_LTRIGGER | SCE_CTRL_RTRIGGER) &&
+            (prev_phys & (SCE_CTRL_LTRIGGER | SCE_CTRL_RTRIGGER)) != (SCE_CTRL_LTRIGGER | SCE_CTRL_RTRIGGER)) {
+            menu_toggle_vbuttons();
+        }
+        if (menu_active()) { // game paused: no runC while the menu is up
+            if (menu_update(m_buttons, m_pressed, &touch)) wait_release = 1;
+            if (menu_active()) {
+                jshort *last = (*env)->GetShortArrayElements(env, sBuf, NULL);
+                if (last) {
+                    render_screen(last);
+                    (*env)->ReleaseShortArrayElements(env, sBuf, last, JNI_ABORT);
+                }
+                menu_render();
+                menu_mark_stable();
+                gl_swap();
+                sceKernelDelayThread(16666);
+                continue;
+            }
+        }
+        if (wait_release && !pad.buttons) wait_release = 0;
+        if (wait_release) pad.buttons = 0;
 
         int target_down = 0;
         int target_action = 0;
@@ -324,7 +379,8 @@ int main(void) {
 
         // Front Touch takes highest priority
         if (touch.reportNum > 0) {
-            int tx = (touch.report[0].x * SCREEN_W) / 1920;
+            int bar = menu_aspect() ? 54 : 0;
+            int tx = ((touch.report[0].x - bar) * SCREEN_W) / (1920 - 2 * bar);
             int ty = (touch.report[0].y * SCREEN_H) / 1088;
             if (tx < 0) tx = 0;
             if (tx >= SCREEN_W) tx = SCREEN_W - 1;
@@ -336,14 +392,14 @@ int main(void) {
             target_x = tx;
             target_y = ty;
         } else {
-            // Physical Buttons
+            // Physical Buttons (remappable, menu.c): first bound action held wins
             int button_pressed = 0;
-            for (size_t i = 0; i < NUM_BUTTON_MAPPINGS; i++) {
-                if (pad.buttons & button_mappings[i].mask) {
+            for (int i = 0; i < menu_action_count; i++) {
+                if (pad.buttons & menu_binding[i]) {
                     target_down = 1;
                     target_action = current_pointer_down ? 3 : 1;
-                    target_x = button_mappings[i].x;
-                    target_y = button_mappings[i].y;
+                    target_x = menu_actions[i].x;
+                    target_y = menu_actions[i].y;
                     button_pressed = 1;
                     break;
                 }
@@ -360,7 +416,8 @@ int main(void) {
 
                 int sx = (int)pad.lx - 128;
                 int sy = (int)pad.ly - 128;
-                if (abs(sx) > 35 || abs(sy) > 35) {
+                int dz = (menu_stick_deadzone() * 128) / 100;
+                if (menu_stick_dpad() && (abs(sx) > dz || abs(sy) > dz)) {
                     dx = (float)sx / 128.0f;
                     dy = (float)sy / 128.0f;
                 }
@@ -395,6 +452,8 @@ int main(void) {
             (*env)->ReleaseShortArrayElements(env, sBuf, pixels, JNI_ABORT);
         }
 
+        menu_render();
+        menu_mark_stable();
         gl_swap();
 
         // 4. Periodic non-blocking log buffer flush (every 3 seconds)
@@ -403,9 +462,12 @@ int main(void) {
             flush_log_buffer();
         }
 
-        // 5. Frame limiter (smooth 60 FPS)
+        // 5. Frame limiter. The engine returns its tick length (in-game Game Speed:
+        //    20/40/60/80/100 ms). AUTO = honour it below 60 ms, else 60 FPS (old
+        //    behaviour); ORIGINAL = always honour it (as on Android); 60 = fixed.
         uint64_t elapsed = sceKernelGetProcessTimeWide() - frame_start;
-        uint32_t target_us = (sleep_ms > 0 && sleep_ms < 60) ? (uint32_t)sleep_ms * 1000 : 16666;
+        int honour = sleep_ms > 0 && (menu_fps_mode == FPS_ORIGINAL ? sleep_ms <= 1000 : menu_fps_mode == FPS_AUTO && sleep_ms < 60);
+        uint32_t target_us = honour ? (uint32_t)sleep_ms * 1000 : 16666;
         if (elapsed < target_us) {
             sceKernelDelayThread(target_us - (uint32_t)elapsed);
         }

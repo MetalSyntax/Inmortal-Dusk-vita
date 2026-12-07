@@ -1,0 +1,450 @@
+[
+ {
+  "en": "Bezhat\nActive\nPerform a double-dash \nand stab enemies in your way.",
+  "tr": "Bezhat\nActiva\nHaz un doble embiste \ny apuñala a los enemigos a tu paso.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Streiten\nActive\nMake a wide swing with your Greatsword\nto attack surrounding enemies.",
+  "tr": "Streiten\nActiva\nHaz un amplio tajo con tu mandoble\npara atacar a los enemigos cercanos.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Fortis\nActive\nThrust your greatsword into the ground \nand cause an earthquake that attacks.",
+  "tr": "Fortis\nActiva\nClava tu mandoble en el suelo \ny provoca un terremoto que ataca.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Crudelis\nActive\nSummon a giant greatsword that sweeps \nacross a front area to attack.",
+  "tr": "Crudelis\nActiva\nInvoca un mandoble gigante que barre \nel area frontal para atacar.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Iskra\nActive\nSwing your sword to create a wind of \nFire that attacks enemies.",
+  "tr": "Iskra\nActiva\nBlande tu espada para crear un viento \nde Fuego que ataca a los enemigos.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Frio\nActive\nDrop a giant Ice sword from the \nsky onto enemies in a wide area.",
+  "tr": "Frío\nActiva\nDeja caer del cielo una espada de Hielo \ngigante sobre enemigos en un area amplia.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Eclaire\nActive\nSummon a Lightning ball from the \nsky onto enemies in a wide area.",
+  "tr": "Eclaire\nActiva\nInvoca una esfera de Rayo desde el \ncielo sobre enemigos en un area amplia.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Secheresse\nActive\nSummon rocks from the ground \nto attack enemies in a wide area.",
+  "tr": "Secheresse\nActiva\nInvoca rocas desde el suelo para \natacar enemigos en un area amplia.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Schwertz\nPassive\nPermanently increase the Mediocre \ndamage of Gretswords.",
+  "tr": "Schwertz\nPasiva\nAumenta permanentemente el daño base \nde los mandobles.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Defensio\nPassive\nPermanently increase Defense.",
+  "tr": "Defensio\nPasiva\nAumenta permanentemente la Defensa.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Derober\nPassive\nPermanently increase HP Absorption \nRate.",
+  "tr": "Derober\nPasiva\nAumenta permanentemente la tasa de \nabsorción de HP.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Stehr\nPassive\nPermanently increase Health.",
+  "tr": "Stehr\nPasiva\nAumenta permanentemente la Salud.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Ignis\nPassive\nIncrease your chance of causing Abnormal \nstatus effects of Fire property.",
+  "tr": "Ignis\nPasiva\nAumenta la probabilidad de causar estados \nalterados de propiedad Fuego.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Bruchia\nPassive\nIncreases the duration of Abnormal \nstatus effects of Fire property.",
+  "tr": "Bruchia\nPasiva\nAumenta la duración de los estados \nalterados de propiedad Fuego.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Hielo\nPassive\nIncrease your chance of causing Abnormal \nstatus effects of Ice property.",
+  "tr": "Hielo\nPasiva\nAumenta la probabilidad de causar estados \nalterados de propiedad Hielo.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Zelo\nPassive\nIncreases the duration of Abnormal \nstatus effects of Ice property.",
+  "tr": "Zelo\nPasiva\nAumenta la duración de los estados \nalterados de propiedad Hielo.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Licht\nPassive\nincrease your chance of causing Abnormal \nstatus effects of Lightning property.",
+  "tr": "Licht\nPasiva\nAumenta la probabilidad de causar estados \nalterados de propiedad Rayo.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Glichen\nPassive\nincreases the duration of Abnormal \nstatus effects of Lightning property.",
+  "tr": "Glichen\nPasiva\nAumenta la duración de los estados \nalterados de propiedad Rayo.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Rante\nPassive\nincrease your chance of causing Abnormal \nstatus effects of Earth property.",
+  "tr": "Rante\nPasiva\nAumenta la probabilidad de causar estados \nalterados de propiedad Tierra.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Bastida\nPassive\nincreases the duration of Abnormal \nstatus effects of Earth property.",
+  "tr": "Bastida\nPasiva\nAumenta la duración de los estados \nalterados de propiedad Tierra.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Blessure\nActive\nQuickly dash forward and penetrate \nthrough enemies causing Piercing damage.",
+  "tr": "Blessure\nActiva\nEmbiste rápido y atraviesa a los \nenemigos causando daño perforante.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Cicatrice\nActive\nSwing your swords one after the other\nto attack enemies. ",
+  "tr": "Cicatrice\nActiva\nBlande tus espadas una tras otra\npara atacar a los enemigos. ",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Ster\nActive\nUse your swords to stab \nenemies crosswise.",
+  "tr": "Ster\nActiva\nUsa tus espadas para apuñalar \na los enemigos en cruz.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Illusion\nActive\nShoot your mirror images at surrounding \nenemies in 8 directions.",
+  "tr": "Illusion\nActiva\nLanza tus reflejos contra los enemigos \ncercanos en 8 direcciones.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Eckersi\nActive\nDraw a Fire pentacle on the ground to set \na wide area and enemies within it on fire.",
+  "tr": "Eckersi\nActiva\nTraza un pentaculo de Fuego que incendia \nun area amplia y a los enemigos en ella.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Tempestas\nActive\nSummon a water twister that sweeps a wide \narea attacking enemies.",
+  "tr": "Tempestas\nActiva\nInvoca un torbellino de agua que barre \nun area amplia atacando enemigos.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Schmertz\nActive\nSummon a Lightning wave that spins and \nbreaks the ground, attacking enemies. ",
+  "tr": "Schmertz\nActiva\nInvoca una onda de Rayo que gira y \nrompe el suelo, atacando enemigos. ",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Averse\nActive\nCleave the earth and summon Fireballs \nfrom the ground and the sky to attack.",
+  "tr": "Averse\nActiva\nParte la tierra e invoca bolas de Fuego \ndel suelo y del cielo para atacar.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Lamina\nPassive\nPermanently increase the Mediocre \ndamage of Dual Wields.",
+  "tr": "Lamina\nPasiva\nAumenta permanentemente el daño base \ncon dos espadas.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Persa\nPassive\nPermanently increase Critical Damage.",
+  "tr": "Persa\nPasiva\nAumenta permanentemente el Daño critico.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Brice\nPassive\nPermanently increase natural HP \nRecovery.",
+  "tr": "Brice\nPasiva\nAumenta permanentemente la recuperación \nnatural de HP.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Zeit\nPassive\nPermanently reduce the cooldown \ntime of skills.",
+  "tr": "Zeit\nPasiva\nReduce permanentemente la recarga \nde las habilidades.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Ignis\nPassive\nPermanently increase your chance of causing \nAbnormal status effects of Fire property.",
+  "tr": "Ignis\nPasiva\nAumenta siempre la probabilidad de causar \nestados alterados de propiedad Fuego.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Bruchia\nPassive\nPermanently increase the duration of \nAbnormal status effects of Fire property.",
+  "tr": "Bruchia\nPasiva\nAumenta permanentemente la duración de \nestados alterados de propiedad Fuego.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Hielo\nPassive\nPermanently increase your chance of causing \nAbnormal status effects of Ice property.",
+  "tr": "Hielo\nPasiva\nAumenta siempre la probabilidad de causar \nestados alterados de propiedad Hielo.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Zelo\nPassive\nPermanently increase the duration of \nAbnormal status effects of Ice property.",
+  "tr": "Zelo\nPasiva\nAumenta permanentemente la duración de \nestados alterados de propiedad Hielo.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Licht\nPassive\nPermanently increase your chance of causing \nAbnormal status effects of Lightning property.",
+  "tr": "Licht\nPasiva\nAumenta siempre la probabilidad de causar \nestados alterados de propiedad Rayo.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Glichen\nPassive\nPermanently increase the duration of \nAbnormal status effects of Lightning property.",
+  "tr": "Glichen\nPasiva\nAumenta permanentemente la duración de \nestados alterados de propiedad Rayo.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Rante\nPassive\nPermanently increase your chance of causing \nAbnormal status effects of Earth property.",
+  "tr": "Rante\nPasiva\nAumenta siempre la probabilidad de causar \nestados alterados de propiedad Tierra.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Bastida\nPassive\nPermanently increase the duration of \nAbnormal status effects of Earth property.",
+  "tr": "Bastida\nPasiva\nAumenta permanentemente la duración de \nestados alterados de propiedad Tierra.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Schmerz\nActive\nInfuse a whip with your energy to harden \nand use it like a rapier to stab enemies.",
+  "tr": "Schmerz\nActiva\nInfunde tu energía al latigo para endurecerlo \ny úsalo como estoque contra los enemigos.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Bollard\nActive\nBrandish your whip in straight and circling \nmotions to multi-attack enemies.",
+  "tr": "Bollard\nActiva\nAgita tu latigo en linea recta y en circulos \npara golpear varias veces a los enemigos.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Vastare\nActive\nPull your whips backward, and then quickly \nthrash forward to attack enemies.",
+  "tr": "Vastare\nActiva\nEcha tus latigos hacia atrás y azota \nrápido hacia adelante para atacar.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Detroit\nActive\nWidely whip enemies in this skill's \nrange.",
+  "tr": "Detroit\nActiva\nAzota ampliamente a los enemigos en el \nalcance de esta habilidad.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Crates\nActive\nSummon a Fire sphere  that attacks \nmultiple enemies crosswise.",
+  "tr": "Crates\nActiva\nInvoca una esfera de Fuego que ataca \na varios enemigos en cruz.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Geist\nActive\nSummon an Ice dragon \nthat breathes ice at enemies in a \nwide area.",
+  "tr": "Geist\nActiva\nInvoca un dragon de Hielo \nque exhala hielo sobre enemigos en un \narea amplia.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Tonikrus\nActive\nSummon multiple Lightning columns that \nspread to a wide area attacking enemies.",
+  "tr": "Tonikrus\nActiva\nInvoca varias columnas de Rayo que se \nextienden por un area amplia atacando.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Rudnik\nActive\nSummon a rocky hand from the sky \nthat crushes down on enemies.",
+  "tr": "Rudnik\nActiva\nInvoca una mano de roca desde el cielo \nque aplasta a los enemigos.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Flagelle\nPassive\nPermanently increase the Mediocre \ndamage of Whips.",
+  "tr": "Flagelle\nPasiva\nAumenta permanentemente el daño base \nde los latigos.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Vaina\nPassive\nPermanently increase Accumulative \nDamage.",
+  "tr": "Vaina\nPasiva\nAumenta permanentemente el Daño \nacumulativo.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Zeit\nPassive\nPermanently decrease the cooldown time \nof skills.",
+  "tr": "Zeit\nPasiva\nReduce permanentemente la recarga \nde las habilidades.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Ferirre\nPassive\nPermanently increase Hit Rate.",
+  "tr": "Ferirre\nPasiva\nAumenta permanentemente la Precisión.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Cercle\nActive\nSummon a wall \nthat blocks enemy attacks for this \nskill's duration.",
+  "tr": "Cercle\nActiva\nInvoca un muro \nque bloquea ataques enemigos mientras \ndura la habilidad.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Aire\nActive\nSummon a wind razor \nthat cuts through enemies in its \nrange.",
+  "tr": "Aire\nActiva\nInvoca una cuchilla de viento \nque corta a los enemigos en su \nalcance.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Nuves\nActive\nCreate poison clouds in all four directions, \nand then spread them to attack.",
+  "tr": "Nuves\nActiva\nCrea nubes toxicas en las cuatro direcciones \ny luego las expande para atacar.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Vesdena\nActive\nSummon stone spikes in a consecutive \nmanner to attack.",
+  "tr": "Vesdena\nActiva\nInvoca puas de piedra de forma \nconsecutiva para atacar.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Adverso\nActive\nDrop a burning meteorite from the sky\nonto enemies in a wide area.",
+  "tr": "Adverso\nActiva\nDeja caer un meteorito ardiente del cielo\nsobre enemigos en un area amplia.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Styria\nActive\nSummon ice spikes from the ground \nto attack enemies in a wide area.",
+  "tr": "Styria\nActiva\nInvoca puas de hielo desde el suelo \npara atacar enemigos en un area amplia.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Vertex\nActive\nSpread Lightning bolts in all four directions \nto Electrocute and explode enemies.",
+  "tr": "Vertex\nActiva\nLanza rayos en las cuatro direcciones \npara electrocutar y hacer estallar enemigos.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Marcus\nActive\nSummon a giant hammer in the air to hammer \ndown enemies in a wide area multiple times.",
+  "tr": "Marcus\nActiva\nInvoca un martillo gigante en el aire que \ngolpea varias veces en un area amplia.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Magia\nPassive\nPermanently increase the Mediocre damage \nof Globes.",
+  "tr": "Magia\nPasiva\nAumenta permanentemente el daño base \nde los guantes.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Sanare\nPassive\nPermanently increase the additional damage \nof Skills.",
+  "tr": "Sanare\nPasiva\nAumenta permanentemente el daño adicional \nde las habilidades.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Medicina\nPassive\nPermanently reduce the SP consumption of \nskills.",
+  "tr": "Medicina\nPasiva\nReduce permanentemente el consumo de SP \nde las habilidades.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ },
+ {
+  "en": "Esprit\nPassive\nPermanently increase Spirit.",
+  "tr": "Esprit\nPasiva\nAumenta permanentemente el Espíritu.",
+  "max": 990,
+  "w": 46,
+  "w1": 27
+ }
+]

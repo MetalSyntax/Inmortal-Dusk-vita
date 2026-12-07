@@ -1,0 +1,50 @@
+[
+ {
+  "en": "Meister\nBuff\nTemporarily increase Attack Strength.",
+  "tr": "Meister\nBonus\nAumenta por um tempo a Força de ataque.",
+  "max": 990,
+  "w": 41
+ },
+ {
+  "en": "Revelio\nBuff\nTemporarily increase the Attack Strength \nof skills.",
+  "tr": "Revelio\nBonus\nAumenta por um tempo a Força de ataque \ndas habilidades.",
+  "max": 990,
+  "w": 41
+ },
+ {
+  "en": "Freude\nBuff\nTemporarily increase Evasion.",
+  "tr": "Freude\nBonus\nAumenta temporariamente a Esquiva.",
+  "max": 990,
+  "w": 41
+ },
+ {
+  "en": "Respect\nBuff\nTemporarily increase Hit Rate.",
+  "tr": "Respect\nBonus\nAumenta temporariamente a Precisao.",
+  "max": 990,
+  "w": 41
+ },
+ {
+  "en": "Ehergeiz\nBuff\nTemporarily increase Defense.",
+  "tr": "Ehergeiz\nBonus\nAumenta temporariamente a Defesa.",
+  "max": 990,
+  "w": 41
+ },
+ {
+  "en": "Ehrlich\nBuff\nTemporarily increase Accumulative \nDamage.",
+  "tr": "Ehrlich\nBonus\nAumenta temporariamente o Dano \nacumulado.",
+  "max": 990,
+  "w": 41
+ },
+ {
+  "en": "Clemens\nBuff\nTemporarily increase Critical Damage.",
+  "tr": "Clemens\nBonus\nAumenta temporariamente o Dano critico.",
+  "max": 990,
+  "w": 41
+ },
+ {
+  "en": "Vitesse\nBuff\nTemporarily reduce the SP consumption \nof skills.",
+  "tr": "Vitesse\nBonus\nReduz temporariamente o consumo de SP \ndas habilidades.",
+  "max": 990,
+  "w": 41
+ }
+]

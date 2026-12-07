@@ -1,0 +1,302 @@
+[
+ {
+  "en": "Mush",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Mush2",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Mush3",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Mush4",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Caper",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Caper2",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Caper3",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Caper4",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Serpent",
+  "tr": "Serpente",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Serpent2",
+  "tr": "Serpente2",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Serpent3",
+  "tr": "Serpente3",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Serpent4",
+  "tr": "Serpente4",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Trent",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Swim",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Golem",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Golem2",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Golem3",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Mimic",
+  "tr": "Mimico",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Shaper",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Shaper2",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Shaper3",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Slave",
+  "tr": "Escravo",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Radius",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Kelber",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Mummy",
+  "tr": "Mumia",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Mummy2",
+  "tr": "Mumia2",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Mummy3",
+  "tr": "Mumia3",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Specter",
+  "tr": "Espectro",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Specter2",
+  "tr": "Espectro2",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Specter3",
+  "tr": "Espectro3",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Slime",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Slime2",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "F. Fairy",
+  "tr": "Fada F.",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "W.Fairy",
+  "tr": "Fada A.",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "E.Fairy",
+  "tr": "Fada T.",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Knight",
+  "tr": "Cavaleiro",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Magician",
+  "tr": "Mago",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Knight2",
+  "tr": "Cavaleiro2",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Knight3",
+  "tr": "Cavaleiro3",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Knight4",
+  "tr": "Cavaleiro4",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Magician2",
+  "tr": "Mago2",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Snail",
+  "tr": "Caracol",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Swing",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Ogre",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Kay",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Kraken",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Crime",
+  "tr": "Crime",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Amor",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Ventus",
+  "tr": "",
+  "max": 27,
+  "w": 11
+ },
+ {
+  "en": "Agent",
+  "tr": "Agente",
+  "max": 27,
+  "w": 11
+ }
+]

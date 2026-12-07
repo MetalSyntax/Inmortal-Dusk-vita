@@ -1,0 +1,530 @@
+[
+ {
+  "en": "Graduation Test 1\n10 EXP\n5 GOLD\n\n\nTest objective: Collect 5 Fresh Mushroom \nJuices from Mushes in the Saren Forest1.",
+  "tr": "Teste de formatura 1\n10 EXP\n5 OURO\n\n\nObjetivo: colete 5 sucos de cogumelo \ndos Mush na Floresta Saren 1.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Test Report 1\n10 EXP\n5 GOLD\n2 H Potion\n\nReturn to the Academy in Leed with Bhit\nand report to Mr. Riturdo.",
+  "tr": "Relatório do teste 1\n10 EXP\n5 OURO\n2 Poção H\n\nVolte a Academia de Leed com Bhit\ne informe o Sr. Riturdo.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Graduation Test 2\n30 EXP\n25 GOLD\n7 Passero (J)\n \nHunt Mush4 in the Saren Forest 4 to \ncollect 5Arse, a poisonous ingredient",
+  "tr": "Teste de formatura 2\n30 EXP\n25 OURO\n7 Passero (J)\n \nCace Mush4 na Floresta Saren 4 para \ncoletar 5 Ars, um ingrediente venenoso",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Graduation Test 3\n55 EXP\n40 GOLD\n7 Gorgon (S)\n\nTest objective: Hunt 10 Serpent2 in the \nSaren Forest 6.  ",
+  "tr": "Teste de formatura 3\n55 EXP\n40 OURO\n7 Gorgon (S)\n\nObjetivo: cace 10 Serpente2 na \nFloresta Saren 6.  ",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Graduation Test 4\n60 EXP\n45 GOLD\n\nHunt Ogres in the deepest part of the \nSaren Forest.",
+  "tr": "Teste de formatura 4\n60 EXP\n45 OURO\n\nCace ogros na parte mais funda da \nFloresta Saren.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Speru Desert\n100 EXP\n75 GOLD\n\n\nYou have been moved to the Speru Desert \nby a mysterious force. Find a oasis.",
+  "tr": "Deserto Speru\n100 EXP\n75 OURO\n\n\nUma força misteriosa levou você ao \nDeserto Speru. Encontre um oásis.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "To the Oasis \n55 EXP\n40 GOLD\n\n\nYou need information to go back to Leed. \nMove to a next oasis.",
+  "tr": "Ao oásis \n55 EXP\n40 OURO\n\n\nVocê precisa de informações para voltar \na Leed. Vá ao próximo oásis.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Replica Badge 1 \n65 EXP\n50 GOLD\n13 Nakafe (H)\n\nCollect Scrap Irons in the Eastern Aren \nDesert 3.",
+  "tr": "Insígnia réplica 1 \n65 EXP\n50 OURO\n13 Nakafe (H)\n\nColete sucata no Deserto Aren \nLeste 3.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Replica Badge 2\n75 EXP\n60 GOLD\n13 Dazzini (G)\n\nCollect Sticky Mucuses in the Eastern \nAren Desert 4.",
+  "tr": "Insígnia réplica 2\n75 EXP\n60 OURO\n13 Dazzini (G)\n\nColete muco pegajoso no Deserto \nAren Leste 4.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Replica Badge 3\n85 EXP\n65 GOLD\n\n\nCollect Red Golem Horns in the Eastern \nAren Desert 5.",
+  "tr": "Insígnia réplica 3\n85 EXP\n65 OURO\n\n\nColete chifres de golem vermelho no \nDeserto Aren Leste 5.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "To Runo\n45 EXP\n30 GOLD\n\n\nYour Replica Mercenary Badge is ready. \nMove to the nearest Runo.",
+  "tr": "Rumo a Runo\n45 EXP\n30 OURO\n\n\nSua insígnia réplica esta pronta. \nVá a Runo, a vila mais próxima.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Silent Runo\n45 EXP\n30 GOLD\n\n\nThe village is strangely quiet.\nInvestigate what happened.",
+  "tr": "Runo silenciosa\n45 EXP\n30 OURO\n\n\nA vila esta estranhamente quieta.\nInvestigue o que houve.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Mercenary Test\n50 EXP\n30 GOLD\n\n\nGo to the northeastern Mercenary Guild \nand take the mercenary test.",
+  "tr": "Teste mercenário\n50 EXP\n30 OURO\n\n\nVá a Guilda mercenária a nordeste \ne faça o teste mercenário.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Mercenary Test 2\n95 EXP\n75 GOLD\n1 Rt Scroll\nHunt Golem3 in the Eastern Aren Desert8, \nand then bring 5Scourels as proof",
+  "tr": "Teste mercenário 2\n95 EXP\n75 OURO\n1 Perg. retorno\nCace Golem3 no Deserto Aren Leste 8 \ne traga 5 Scourel como prova",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Mercenary Experience 1\n80 EXP\n70 GOLD\n21 Nanur (H)\n\nHunt 15 Shaper3 on the trade route in \nthe Western Are Desert.",
+  "tr": "Experiência merc. 1\n80 EXP\n70 OURO\n21 Nanur (H)\n\nCace 15 Shaper3 na rota comercial do \nDeserto Aren Oeste.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Mercenary Experience 2\n80 EXP\n70 GOLD\n21 Gehet (G)\n\nThe peace of Runo is threatened. Hunt \n10 Golem2 in the Western Aren Desert.",
+  "tr": "Experiência merc. 2\n80 EXP\n70 OURO\n21 Gehet (G)\n\nA paz de Runo esta ameaçada. Cace \n10 Golem2 no Deserto Aren Oeste.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Mercenary Experience 3\n85 EXP\n75 GOLD\n21 Lateno (S)\n\nHunt Shaper2 in the Western Aren \nDesert 3 and collect 10 Efoses.",
+  "tr": "Experiência merc. 3\n85 EXP\n75 OURO\n21 Lateno (S)\n\nCace Shaper2 no Deserto Aren Oeste \n3 e colete 10 Efos.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Mercenary Experience 4\n120 EXP\n100 GOLD\n21 Depa (J)\n\nGo to the Western Aren Desert 3 and \ncollect 15 Rineas.",
+  "tr": "Experiência merc. 4\n120 EXP\n100 OURO\n21 Depa (J)\n\nVá ao Deserto Aren Oeste 3 e \ncolete 15 Rinea.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Mercenary Experience 5\n125 EXP\n105 GOLD\n\n\nEnter deep inside the Western Aren \nDesert 2 and install the Bomb.",
+  "tr": "Experiência merc. 5\n125 EXP\n105 OURO\n\n\nEntre no fundo do Deserto Aren \nOeste 2 e instale a bomba.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Hushed Silence\n55 EXP\n40 GOLD\n\n\nI heard Harold left something to \nBlacksmith. Let's go pick it up.",
+  "tr": "Silêncio total\n55 EXP\n40 OURO\n\n\nDizem que Harold deixou algo com o \nferreiro. Vamos buscar.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Monster Invasion\n20 EXP\n10 GOLD\n\n\nSomething just shook the ground of Runo. \nGo to the Mercenary Guild.",
+  "tr": "Invasão de monstros\n20 EXP\n10 OURO\n\n\nAlgo acabou de sacudir o chão de Runo. \nVá a Guilda mercenária.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Monster Invasion 2\n20 EXP\n10 GOLD\n\n\nSeeley hastily left to take care of the \nmonsters. Follow Seeley.",
+  "tr": "Invasão de monstros 2\n20 EXP\n10 OURO\n\n\nSeeley saiu as pressas para enfrentar os \nmonstros. Siga Seeley.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Search of the Cave\n80 EXP\n55 GOLD\n\nMove to the cave in which the ringleader \nof the monsters is hiding out.",
+  "tr": "Busca na caverna\n80 EXP\n55 OURO\n\nVá a caverna onde o líder dos monstros \nesta escondido.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Cave Investigation\n110 EXP\n80 GOLD\n\n\nArrived at the cave. Let's investigate.",
+  "tr": "Investigar a caverna\n110 EXP\n80 OURO\n\n\nVocê chegou a caverna. Vamos investigar.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "The Chosen\n60 EXP\n35 GOLD\n\n\nXeranos wants to know if you're the \nchosen. Hunt 5 monsters around him.",
+  "tr": "O escolhido\n60 EXP\n35 OURO\n\n\nXeranos quer saber se você e o \nescolhido. Cace 5 monstros perto dele.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "The Chosen 2\n60 EXP\n35 GOLD\n\n\nIerre wants to know if you're the chosen. \nHunt 5 monsters around her.",
+  "tr": "O escolhido 2\n60 EXP\n35 OURO\n\n\nIerre quer saber se você e o escolhido. \nCace 5 monstros perto dela.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "The Chosen 3\n60 EXP\n35 GOLD\n\n\nUrojen wants to know if you're the \nchosen. Hunt 5 monsters around her.",
+  "tr": "O escolhido 3\n60 EXP\n35 OURO\n\n\nUrojen quer saber se você e o \nescolhido. Cace 5 monstros perto dela.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "The Chosen 4\n60 EXP\n35 GOLD\n\n\nKendrick wants to know if you're the \nchosen. Hunt 5 monsters around her.",
+  "tr": "O escolhido 4\n60 EXP\n35 OURO\n\n\nKendrick quer saber se você e o \nescolhido. Cace 5 monstros perto dele.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "New Power\n25 EXP\n10 GOLD\n\n\nYou have attained a new power. Select \none among the 4 types.",
+  "tr": "Novo poder\n25 EXP\n10 OURO\n\n\nVocê obteve um novo poder. Escolha \num dos 4 tipos.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "The Encounter\n500 EXP\n250 GOLD\n\n\nFinally you have found the mastermind of \nthe Runo invasion. defeat him.",
+  "tr": "O encontro\n500 EXP\n250 OURO\n\n\nEnfim você achou o mentor da \ninvasão de Runo. Derrote-o.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Back to Runo\n60 EXP\n45 GOLD\n\n\nYou have used your new power to \neliminate. Return to Runo.",
+  "tr": "De volta a Runo\n60 EXP\n45 OURO\n\n\nVocê usou seu novo poder para \nvencer. Volte a Runo.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Kay's Secret\n70 EXP\n55 GOLD\n\n\nIt's time to move to the Eastern \nContinent through Eden. Go to Eden.",
+  "tr": "O segredo de Kay\n70 EXP\n55 OURO\n\n\nE hora de ir ao Continente Leste \npassando por Eden. Vá a Eden.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "To the Port\n45 EXP\n20 GOLD\n\n\nMove to the port and check if you can \nget on the ship to the Eastern Continent",
+  "tr": "Ao porto\n45 EXP\n20 OURO\n\n\nVá ao porto e veja se pode \nembarcar no navio ao Continente Leste",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Seeley's Proposition\n130 EXP\n95 GOLD\n2 E Scrolls\n\nBring 15 Jumbled Scrap Irons in the \nNorthern Aren Desert.",
+  "tr": "A proposta de Seeley\n130 EXP\n95 OURO\n2 Perg. Eden\n\nTraga 15 sucatas misturadas do \nDeserto Aren Norte.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Eastern Continent\n115 EXP\n80 GOLD\n\n\nThe engineers are unable to come through\nRotten Mummies in the Boren Cave 16.",
+  "tr": "Continente Leste\n115 EXP\n80 OURO\n\n\nOs engenheiros não conseguem passar pelas\nmúmias podres da Caverna Boren 16.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Eastern Continent 2\n55 EXP\n25 GOLD\n\n\nAsk around the village for information \nabout Lunes.",
+  "tr": "Continente Leste 2\n55 EXP\n25 OURO\n\n\nPergunte na vila por informações \nsobre o Lunes.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Eastern Continent 3\n95 EXP\n60 GOLD\n\n\nFind Paul's lost Ring in the Northern \nAren Desert.",
+  "tr": "Continente Leste 3\n95 EXP\n60 OURO\n\n\nAche o anel perdido de Paul no \nDeserto Aren Norte.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Eastern Continent 4\n65 EXP\n50 GOLD\n\n\nObtain Lunes from Paul, and then give \nit to the captain.",
+  "tr": "Continente Leste 4\n65 EXP\n50 OURO\n\n\nPegue o Lunes com Paul e depois \nentregue ao capitão.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Eastern Continent 5\n85 EXP\n65 GOLD\n\n\nvisit Engine Engineer Estern in Runo.",
+  "tr": "Continente Leste 5\n85 EXP\n65 OURO\n\n\nVisite o engenheiro Estern em Runo.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "about Ertan\n70 EXP\n55 GOLD\n\n\nask around the village for information \nabout Ertan, which is required to Engine",
+  "tr": "sobre o Ertan\n70 EXP\n55 OURO\n\n\nPergunte na vila por informações \nsobre o Ertan, necessário para o motor",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Ertan\n140 EXP\n100 GOLD\n1 Brave Orb\n\ncollect 13 Ertans in the Boren Cave 14, \nand then deliver them to Estern.",
+  "tr": "Ertan\n140 EXP\n100 OURO\n1 Orbe de bravura\n\nColete 13 Ertan na Caverna Boren 14 \ne entregue-os a Estern.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Engine\n100 EXP\n75 GOLD\n\n\ndeliver Estern's Engine to the captain.",
+  "tr": "Motor\n100 EXP\n75 OURO\n\n\nEntregue o motor de Estern ao capitão.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Seeley\n75 EXP\n50 GOLD\n\n\nThe ship was attacked and Seeley left \nalone to save the people. Find Seeley.",
+  "tr": "Seeley\n75 EXP\n50 OURO\n\n\nO navio foi atacado e Seeley foi sozinha \nsalvar o povo. Encontre Seeley.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Seeley 2\n75 EXP\n50 GOLD\n\n\nThe ship was attacked. You have found \nSeeley's Necklace. She's still missing.",
+  "tr": "Seeley 2\n75 EXP\n50 OURO\n\n\nO navio foi atacado. Você achou o colar \nde Seeley. Ela ainda esta desaparecida.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Seeley 3\n700 EXP\n350 GOLD\n\n\nYou have found Seeley's Shoes. The only \nplace left unsearched is the deck.",
+  "tr": "Seeley 3\n700 EXP\n350 OURO\n\n\nVocê achou as botas de Seeley. O único \nlugar não revistado e o convés.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "My Home Leed\n100 EXP\n70 GOLD\n\n\nSurvived the Kraken's attack. Finally \nyou can go back to your hometown Leed.",
+  "tr": "Meu lar, Leed\n100 EXP\n70 OURO\n\n\nVocê sobreviveu ao ataque do Kraken. \nEnfim pode voltar a sua cidade, Leed.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Steiner 1\n100 EXP\n80 GOLD\n\n\nIt's time to gather information about \nSteiner. Ask around the village.",
+  "tr": "Steiner 1\n100 EXP\n80 OURO\n\n\nE hora de buscar informações sobre \nSteiner. Pergunte na vila.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Steiner 2\n105 EXP\n65 GOLD\n\n\nItem Merchant said recently the sales of \nitems had increased. Talk to someone else",
+  "tr": "Steiner 2\n105 EXP\n65 OURO\n\n\nO vendedor disse que as vendas subiram \nhá pouco. Fale com outra pessoa",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Steiner 3\n105 EXP\n70 GOLD\n\n\nA lady mentioned her son is working at \nthe prison. Talk to someone else.",
+  "tr": "Steiner 3\n105 EXP\n70 OURO\n\n\nUma senhora disse que o filho trabalha na \nprisão. Fale com outra pessoa.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Steiner 4\n105 EXP\n75 GOLD\n\n\nThe kid needs Basium to get rid of the \niron bars blocking his playhouse. ",
+  "tr": "Steiner 4\n105 EXP\n75 OURO\n\n\nO menino precisa de Basium para tirar as \ngrades que bloqueiam sua casinha. ",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Basium\n105 EXP\n100 GOLD\n\n\nYou have arrived in Leed. Ask Lani \nabout Basium.",
+  "tr": "Basium\n105 EXP\n100 OURO\n\n\nVocê chegou a Leed. Pergunte a Lani \nsobre o Basium.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Basium 2\n150 EXP\n105 GOLD\n2 H Potion\n\nCollect 15 Foliums from Serpent3\nin the Saren Forest 10.",
+  "tr": "Basium 2\n150 EXP\n105 OURO\n2 Poção H\n\nColete 15 Folium das Serpente3\nna Floresta Saren 10.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Basium 3\n165 EXP\n120 GOLD\n2 S Potion\n\nCollect Bona from Trents in the Saren \nForest 11.",
+  "tr": "Basium 3\n165 EXP\n120 OURO\n2 Poção S\n\nColete Bona dos Trent na Floresta \nSaren 11.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Basium 4\n75 EXP\n40 GOLD\n\n\nLani has asked you for a favor: collect \nIron Piece from the Leed Blacksmith.",
+  "tr": "Basium 4\n75 EXP\n40 OURO\n\n\nLani pediu um favor: pegue a \npeça de ferro com o ferreiro de Leed.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Basium 5\n75 EXP\n40 GOLD\n\n\nLani has asked you for a favor: deliver \nthe Leed Blacksmith's Iron Piece to him.",
+  "tr": "Basium 5\n75 EXP\n40 OURO\n\n\nLani pediu um favor: entregue a \npeça de ferro do ferreiro de Leed.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Basium 6\n80 EXP\n45 GOLD\n\n\nGive Unsmelted Bassium to Item Merchant \nfor its processing.",
+  "tr": "Basium 6\n80 EXP\n45 OURO\n\n\nDe o Basium bruto ao vendedor \nde itens para processa-lo.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Basium 7\n90 EXP\n55 GOLD\n\n\nYou have arrived in Leed. Finally Basium \nis ready. Use Basium on the kid Lani.",
+  "tr": "Basium 7\n90 EXP\n55 OURO\n\n\nVocê chegou a Leed. Enfim o Basium \nesta pronto. Use-o no menino Lani.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Waterway\n180 EXP\n95 GOLD\n\n\nthere's no way the prison is in here. \nFind the exit.",
+  "tr": "Canal\n180 EXP\n95 OURO\n\n\nA prisão não pode estar aqui. \nEncontre a saída.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Where's the Prison?\n190 EXP\n110 GOLD\n\n\nYou have found a forest enveloped in \nthick mist. Find the prison.",
+  "tr": "Onde fica a prisão?\n190 EXP\n110 OURO\n\n\nVocê achou uma floresta coberta de \nneblina densa. Encontre a prisão.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Entering the Prison\n170 EXP\n100 GOLD\n\n\nThe Knights have left the gate. Enter \nthe prison quickly before they return.",
+  "tr": "Entrar na prisão\n170 EXP\n100 OURO\n\n\nOs cavaleiros deixaram o portão. Entre \nrápido na prisão antes que voltem.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Steiner 1\n200 EXP\n120 GOLD\n\n\nThere must be Steiner locked in one of \nthe cells. Find him.",
+  "tr": "Steiner 1\n200 EXP\n120 OURO\n\n\nSteiner deve estar preso numa das \ncelas. Encontre-o.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Steiner 2\n210 EXP\n125 GOLD\n\n\nThis must be the cell Steiner is in. \nFind a key to unlock the door.",
+  "tr": "Steiner 2\n210 EXP\n125 OURO\n\n\nEsta deve ser a cela de Steiner. \nAche uma chave para abrir a porta.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Steiner 3\n175 EXP\n105 GOLD\n\n\nSteiner is in this prison. Use the key to \nopen the locked cell that you have found",
+  "tr": "Steiner 3\n175 EXP\n105 OURO\n\n\nSteiner esta nesta prisão. Use a chave \npara abrir a cela trancada que achou",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Escaping the Prison\n200 EXP\n130 GOLD\n\n\nToo much time has been wasted. Escape \nthe prison before the Knights catch you.",
+  "tr": "Fuga da prisão\n200 EXP\n130 OURO\n\n\nMuito tempo foi perdido. Fuja da \nprisão antes que os cavaleiros o peguem.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "To the Waterway\n1200 EXP\n600 GOLD\n\n\nYou have entered the fetid waterway \nagain. Find the exit.",
+  "tr": "Rumo ao canal\n1200 EXP\n600 OURO\n\n\nVocê entrou de novo no canal \nfetido. Encontre a saída.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "To the Lab\n280 EXP\n150 GOLD\n\n\nYou have learned that the laboratory is \nlocated in the desert. Move to the Lab.",
+  "tr": "Rumo ao lab.\n280 EXP\n150 OURO\n\n\nVocê soube que o laboratório fica \nno deserto. Vá ao laboratório.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Aesti's Study\n300 EXP\n170 GOLD\n\n\nentered the laboratory and learned Aesti\nhas a study in the lab. Find Study.",
+  "tr": "O estudo de Aesti\n300 EXP\n170 OURO\n\n\nVocê entrou no lab. e soube que Aesti\ntem um estudo la. Encontre-o.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "To the Campsite 2\n330 EXP\n185 GOLD\n3 H Potion\n\nYou must meet Liuen for the 3rd phase of \nthe project. Go to the Campsite.",
+  "tr": "Ao acampamento 2\n330 EXP\n185 OURO\n3 Poção H\n\nVocê deve ver Liuen para a 3a fase do \nprojeto. Vá ao acampamento.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Bridge 1\n450 EXP\n210 GOLD\n3 S Potion\n\nFind 15 F.Fairy Stone Portias to \nbuild a teleporting device.",
+  "tr": "Ponte 1\n450 EXP\n210 OURO\n3 Poção S\n\nAche 15 pedras de Fada F. Portia para \nfazer um teletransportador.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Bridge 2\n480 EXP\n220 GOLD\n3 M Potion\n\nFind 15 W.Fairy Stone Neros to build \na teleporting device.",
+  "tr": "Ponte 2\n480 EXP\n220 OURO\n3 Poção M\n\nAche 15 pedras de Fada A. Nero para \nfazer um teletransportador.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Bridge 3\n510 EXP\n250 GOLD\n\n\nFind 15 E.Fairy Stone Terra to build \na teleporting device.",
+  "tr": "Ponte 3\n510 EXP\n250 OURO\n\n\nAche 15 pedras de Fada T. Terra para \nfazer um teletransportador.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Bridge 4\n550 EXP\n280 GOLD\n\n\nThe bridge is disconnected. Find 10 \nClavas to build a teleporting device.",
+  "tr": "Ponte 4\n550 EXP\n280 OURO\n\n\nA ponte esta cortada. Ache 10 \nClava para fazer um teletransportador.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "To the Campsite 2\n360 EXP\n190 GOLD\n\n\nToo much time has been wasted. Move to \nthe Srugiel Campsite where Liuen is.",
+  "tr": "Ao acampamento 2\n360 EXP\n190 OURO\n\n\nMuito tempo foi perdido. Vá ao \nAcampamento Srugiel, onde esta Liuen.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "in the Campsite\n300 EXP\n140 GOLD\n\n\nSomething is going on in the campsite. \nAsk around to find out more.",
+  "tr": "no acampamento\n300 EXP\n140 OURO\n\n\nAlgo acontece no acampamento. \nPergunte para saber mais.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Disarming the Shield\n150 EXP\n100 GOLD\n\n\nA group of men raided the Campsite and \ntook Lieun with them. Find those men.",
+  "tr": "Desativar o escudo\n150 EXP\n100 OURO\n\n\nUns homens invadiram o acampamento e \nlevaram Lieun. Encontre-os.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "The Lude Knights\n400 EXP\n210 GOLD\n\n\nYou have just heard a scream coming from \nthe forest. Rescue him.",
+  "tr": "Os Cavaleiros Lude\n400 EXP\n210 OURO\n\n\nVocê ouviu um grito vindo da \nfloresta. Resgate-o.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Meeting Liuen\n430 EXP\n240 GOLD\n\n\nThe maid told you where Lieun is. \nGo to him as quickly as possible.",
+  "tr": "Ver Liuen\n430 EXP\n240 OURO\n\n\nA criada disse onde Lieun esta. \nVá até ele o quanto antes.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Space of Ritual 1\n110 EXP\n75 GOLD\n\n\nhave regained your consciousness in the \nSaren Forest. Find the exit.",
+  "tr": "Sala do Ritual 1\n110 EXP\n75 OURO\n\n\nVocê recuperou a consciência na \nFloresta Saren. Encontre a saída.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Space of Ritual 2\n1600 EXP\n450 GOLD\n\n\nYou had met your devoted friend Bhit. He \nhas given you a test.  Pass the test.",
+  "tr": "Sala do Ritual 2\n1600 EXP\n450 OURO\n\n\nVocê encontrou seu fiel amigo Bhit. Ele \nlhe deu um teste.  Passe no teste.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Space of Ritual 3\n120 EXP\n80 GOLD\n\n\nYou have been moved to the Boren Cave \nafter passing Bhit's test.Find the exit.",
+  "tr": "Sala do Ritual 3\n120 EXP\n80 OURO\n\n\nApos o teste de Bhit você foi levado a \nCaverna Boren. Encontre a saída.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Space of Ritual 4\n1800 EXP\n550 GOLD\n\n\nShe wants you to take her test like Bhit \ndid. Pass the test.",
+  "tr": "Sala do Ritual 4\n1800 EXP\n550 OURO\n\n\nEla quer que você faça o teste dela como \nBhit fez. Passe no teste.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Space of Ritual 5\n130 EXP\n85 GOLD\n\n\nYou have been moved to the Waterway \nafter taking her test. Find the exit.",
+  "tr": "Sala do Ritual 5\n130 EXP\n85 OURO\n\n\nApos o teste dela você foi levado ao \ncanal. Encontre a saída.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Space of Ritual 6\n2000 EXP\n650 GOLD\n\n\nYou have rejoined Steiner who told you \nabout Solair in you. Pass the test.",
+  "tr": "Sala do Ritual 6\n2000 EXP\n650 OURO\n\n\nVocê reencontrou Steiner, que falou \ndo Solair em você. Passe no teste.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Lude Order Hall\n120 EXP\n80 GOLD\n\n\nYou have to go to the Lude Order Hall in \nLeed to reach the Agents. Enter the hall.",
+  "tr": "Sede Ordem Lude\n120 EXP\n80 OURO\n\n\nVá a sede da Ordem Lude em Leed \npara chegar aos Agentes. Entre.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Amor\n2500 EXP\n1000 GOLD\n\n\nAmor, the servant of the Agents, has \nrevealed his true colors. Eliminate him. ",
+  "tr": "Amor\n2500 EXP\n1000 OURO\n\n\nAmor, servo dos Agentes, mostrou \nsua verdadeira face. Elimine-o. ",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Aesti's Whereabouts\n500 EXP\n310 GOLD\n\n\nAesti, who was believed to be killed 20 \nyears ago, turns out to be alive. Find.",
+  "tr": "Paradeiro de Aesti\n500 EXP\n310 OURO\n\n\nAesti, que julgavam morta há 20 \nanos, esta viva. Encontre-a.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "Ventus\n3500 EXP\n1500 GOLD\n\n\nAesti, who had provided us with Solar \nfor 20 years, passed away. Be forward.",
+  "tr": "Ventus\n3500 EXP\n1500 OURO\n\n\nAesti, que nos deu o Solar por 20 \nanos, faleceu. Siga em frente.",
+  "max": 990,
+  "w": 42
+ },
+ {
+  "en": "The Agent\n5000 EXP\n3000 GOLD\n\n\nYou have defeated your old friend Ventus\nNow the only ones left are the Agent.",
+  "tr": "O Agente\n5000 EXP\n3000 OURO\n\n\nVocê derrotou seu velho amigo Ventus.\nSo resta o Agente.",
+  "max": 990,
+  "w": 42
+ }
+]

@@ -1,0 +1,707 @@
+[
+ {
+  "en": "Equipping Level",
+  "max": 28,
+  "tr": "Nivel requerido"
+ },
+ {
+  "en": "Set Effects",
+  "max": 28,
+  "tr": "Efectos de set"
+ },
+ {
+  "en": "None",
+  "max": 28,
+  "tr": "Ninguno"
+ },
+ {
+  "en": "Increase",
+  "max": 28,
+  "tr": "Aumento"
+ },
+ {
+  "en": "Mediocre",
+  "max": 28,
+  "tr": "Comun"
+ },
+ {
+  "en": "Rare",
+  "max": 28,
+  "tr": "Raro"
+ },
+ {
+  "en": "Magic",
+  "max": 28,
+  "tr": "Magico"
+ },
+ {
+  "en": "Epic",
+  "max": 28,
+  "tr": "Epico"
+ },
+ {
+  "en": "Legend",
+  "max": 28,
+  "tr": "Leyenda"
+ },
+ {
+  "en": "Sword",
+  "max": 28,
+  "tr": "Espada"
+ },
+ {
+  "en": "Dagger",
+  "max": 28,
+  "tr": "Daga"
+ },
+ {
+  "en": "Whip",
+  "max": 28,
+  "tr": "Latigo"
+ },
+ {
+  "en": "Jewel",
+  "max": 28,
+  "tr": "Joya"
+ },
+ {
+  "en": "Helmet",
+  "max": 28,
+  "tr": "Casco"
+ },
+ {
+  "en": "Armor",
+  "max": 28,
+  "tr": "Armadura"
+ },
+ {
+  "en": "gloves",
+  "max": 28,
+  "tr": "guantes"
+ },
+ {
+  "en": "Shoes",
+  "max": 28,
+  "tr": "Botas"
+ },
+ {
+  "en": "Necklace",
+  "max": 28,
+  "tr": "Collar"
+ },
+ {
+  "en": "Ring",
+  "max": 28,
+  "tr": "Anillo"
+ },
+ {
+  "en": "Potion",
+  "max": 28,
+  "tr": "Poción"
+ },
+ {
+  "en": "Teleport Scroll",
+  "max": 28,
+  "tr": "Perg. teletransporte"
+ },
+ {
+  "en": "Resurrection",
+  "max": 28,
+  "tr": "Resurrección"
+ },
+ {
+  "en": "Skill / Stat",
+  "max": 28,
+  "tr": "Habilidad / Atrib."
+ },
+ {
+  "en": "Artifact Box",
+  "max": 28,
+  "tr": "Caja de artefacto"
+ },
+ {
+  "en": "Inventory Expansion",
+  "max": 28,
+  "tr": "Ampliar inventario"
+ },
+ {
+  "en": "Pure Orb",
+  "max": 28,
+  "tr": "Orbe puro"
+ },
+ {
+  "en": "Combined Orb",
+  "max": 28,
+  "tr": "Orbe combinado"
+ },
+ {
+  "en": "Quest",
+  "max": 28,
+  "tr": "Misión"
+ },
+ {
+  "en": "Save Hotkeys",
+  "max": 28,
+  "tr": "Guardar atajos"
+ },
+ {
+  "en": "Setting",
+  "max": 28,
+  "tr": "Ajustes"
+ },
+ {
+  "en": "BGM",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "SFX",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Volume",
+  "max": 28,
+  "tr": "Volumen"
+ },
+ {
+  "en": "Vibration",
+  "max": 28,
+  "tr": "Vibración"
+ },
+ {
+  "en": "Game Speed",
+  "max": 28,
+  "tr": "Velocidad"
+ },
+ {
+  "en": "Data Management",
+  "max": 28,
+  "tr": "Gestion de datos"
+ },
+ {
+  "en": "Touch UI Settings",
+  "max": 28,
+  "tr": "Ajustes tactiles"
+ },
+ {
+  "en": "ON",
+  "max": 28,
+  "tr": "SI"
+ },
+ {
+  "en": "OFF",
+  "max": 28,
+  "tr": "NO"
+ },
+ {
+  "en": "help",
+  "max": 28,
+  "tr": "ayuda"
+ },
+ {
+  "en": "Level  ",
+  "max": 28,
+  "tr": "Nivel  "
+ },
+ {
+  "en": "Level   after Growth",
+  "max": 28,
+  "tr": "Nivel   tras Crecer"
+ },
+ {
+  "en": "Level   after Class Change",
+  "max": 28,
+  "tr": "Nivel   tras Clase"
+ },
+ {
+  "en": "Available after Growth",
+  "max": 28,
+  "tr": "Tras crecimiento"
+ },
+ {
+  "en": "Available after Class Change",
+  "max": 28,
+  "tr": "Tras cambio de clase"
+ },
+ {
+  "en": "Unique",
+  "max": 28,
+  "tr": "Único"
+ },
+ {
+  "en": "Life Orb",
+  "max": 28,
+  "tr": "Orbe de vida"
+ },
+ {
+  "en": "Mana Orb",
+  "max": 28,
+  "tr": "Orbe de mana"
+ },
+ {
+  "en": "Bravery Orb",
+  "max": 28,
+  "tr": "Orbe de valor"
+ },
+ {
+  "en": "Protection Orb",
+  "max": 28,
+  "tr": "Orbe de protección"
+ },
+ {
+  "en": "Raging Orb",
+  "max": 28,
+  "tr": "Orbe de furia"
+ },
+ {
+  "en": "Fatal Orb",
+  "max": 28,
+  "tr": "Orbe fatal"
+ },
+ {
+  "en": "Required Orbs",
+  "max": 28,
+  "tr": "Orbes requeridos"
+ },
+ {
+  "en": "Equip 1",
+  "max": 28,
+  "tr": "Equipo 1"
+ },
+ {
+  "en": "Equip 2",
+  "max": 28,
+  "tr": "Equipo 2"
+ },
+ {
+  "en": "Equip 3",
+  "max": 28,
+  "tr": "Equipo 3"
+ },
+ {
+  "en": "Cost",
+  "max": 28,
+  "tr": "Costo"
+ },
+ {
+  "en": "1% Increase",
+  "max": 28,
+  "tr": "1% de aumento"
+ },
+ {
+  "en": "3% Increase",
+  "max": 28,
+  "tr": "3% de aumento"
+ },
+ {
+  "en": "5% Increase",
+  "max": 28,
+  "tr": "5% de aumento"
+ },
+ {
+  "en": "2% Increase",
+  "max": 28,
+  "tr": "2% de aumento"
+ },
+ {
+  "en": "6% Increase",
+  "max": 28,
+  "tr": "6% de aumento"
+ },
+ {
+  "en": "10% Increase",
+  "max": 28,
+  "tr": "10% de aumento"
+ },
+ {
+  "en": "Refine",
+  "max": 28,
+  "tr": "Refinar"
+ },
+ {
+  "en": "Talk",
+  "max": 28,
+  "tr": "Hablar"
+ },
+ {
+  "en": "Exit",
+  "max": 28,
+  "tr": "Salir"
+ },
+ {
+  "en": "Purchase",
+  "max": 28,
+  "tr": "Comprar"
+ },
+ {
+  "en": "Save",
+  "max": 28,
+  "tr": "Guardar"
+ },
+ {
+  "en": "Inventory full",
+  "max": 28,
+  "tr": "Inventario lleno"
+ },
+ {
+  "en": "Apply",
+  "max": 28,
+  "tr": "Aplicar"
+ },
+ {
+  "en": "Reset",
+  "max": 28,
+  "tr": "Reiniciar"
+ },
+ {
+  "en": "Landskne",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Berserk",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Verzweiflut",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Rotplus",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Todblitz",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Erderus",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Placidus",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Knox",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Sicarii",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Caligo Tempus",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Ineffabilis",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Evanesco",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Schwaltz Pischeller",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Schtzregen Schlaf",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Albtraum",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Platzregen",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Filetztum",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Schmertz",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Thesaurus",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Aeternus",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Diabolus",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Sacrificium",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Ordo",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Creador",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "No Socket",
+  "max": 28,
+  "tr": "Sin ranura"
+ },
+ {
+  "en": "Data saved",
+  "max": 28,
+  "tr": "Datos guardados"
+ },
+ {
+  "en": "KNETP",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "Ver 1.0.0",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "  Phone ",
+  "max": 28,
+  "tr": "  Telefono "
+ },
+ {
+  "en": "  E-mail",
+  "max": 28,
+  "tr": "  E-mail"
+ },
+ {
+  "en": "game@knetp.com",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": " Home-page",
+  "max": 28,
+  "tr": " Pagina web"
+ },
+ {
+  "en": "www.knetp.com",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "#: Call",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "gifts.",
+  "max": 28,
+  "tr": "regalos."
+ },
+ {
+  "en": "Your Gift Box is empty.",
+  "max": 28,
+  "tr": "No tienes regalos."
+ },
+ {
+  "en": "Send",
+  "max": 28,
+  "tr": "Enviar"
+ },
+ {
+  "en": "Search",
+  "max": 28,
+  "tr": "Buscar"
+ },
+ {
+  "en": "Enter Dungeon",
+  "max": 28,
+  "tr": "Entrar mazmorra"
+ },
+ {
+  "en": "Single Purchase",
+  "max": 28,
+  "tr": "Compra única"
+ },
+ {
+  "en": "Bundle Purchase",
+  "max": 28,
+  "tr": "Compra en lote"
+ },
+ {
+  "en": "Enchant",
+  "max": 28,
+  "tr": "Encantar"
+ },
+ {
+  "en": "Value",
+  "max": 28,
+  "tr": "Valor"
+ },
+ {
+  "en": "Grow",
+  "max": 28,
+  "tr": "Crecer"
+ },
+ {
+  "en": "Max Damage",
+  "max": 28,
+  "tr": "Daño maximo"
+ },
+ {
+  "en": "Monster Kills",
+  "max": 28,
+  "tr": "Monstruos vencidos"
+ },
+ {
+  "en": "Max Refines",
+  "max": 28,
+  "tr": "Refinados max."
+ },
+ {
+  "en": "ACE.D Clear",
+  "max": 28,
+  "tr": "ACE.D superada"
+ },
+ {
+  "en": "ABY.D Clear",
+  "max": 28,
+  "tr": "ABY.D superada"
+ },
+ {
+  "en": "Event",
+  "max": 28,
+  "tr": "Evento"
+ },
+ {
+  "en": "Price",
+  "max": 28,
+  "tr": "Precio"
+ },
+ {
+  "en": "Available Funds",
+  "max": 28,
+  "tr": "Fondos disponibles"
+ },
+ {
+  "en": "* Skip All",
+  "max": 28,
+  "tr": "* Saltar todo"
+ },
+ {
+  "en": "Select",
+  "max": 28,
+  "tr": "Elegir"
+ },
+ {
+  "en": "Portal Stone",
+  "max": 28,
+  "tr": "Piedra portal"
+ },
+ {
+  "en": "Skip All",
+  "max": 28,
+  "tr": "Saltar todo"
+ },
+ {
+  "en": "MENU1",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "MENU2",
+  "max": 28,
+  "tr": ""
+ },
+ {
+  "en": "OWN",
+  "max": 28,
+  "tr": "TUYO"
+ },
+ {
+  "en": "Cancel",
+  "max": 28,
+  "tr": "Cancelar"
+ },
+ {
+  "en": "Tips",
+  "max": 28,
+  "tr": "Consejos"
+ },
+ {
+  "en": "(*) Single Purchase",
+  "max": 28,
+  "tr": "(*) Compra única"
+ },
+ {
+  "en": "(*) Bundle Purchase",
+  "max": 28,
+  "tr": "(*) Compra en lote"
+ },
+ {
+  "en": "Boss Map Not Use",
+  "max": 28,
+  "tr": "No usable en jefe"
+ },
+ {
+  "en": "Item Refine",
+  "max": 28,
+  "tr": "Refinar objeto"
+ },
+ {
+  "en": "Inven Item",
+  "max": 28,
+  "tr": "Obj. inventario"
+ },
+ {
+  "en": "Orb Scrool",
+  "max": 28,
+  "tr": "Perg. de orbe"
+ },
+ {
+  "en": "Dungeon Ticket",
+  "max": 28,
+  "tr": "Boleto mazmorra"
+ },
+ {
+  "en": "Set Item",
+  "max": 28,
+  "tr": "Objeto de set"
+ },
+ {
+  "en": "It's not learn Skill",
+  "max": 28,
+  "tr": "Habilidad no aprendida"
+ }
+]

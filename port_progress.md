@@ -94,6 +94,37 @@
   3. **Compilación**:
      * `immortal_dusk.vpk` y `immortal_dusk.elf` generados con soporte completo de controles físicos y táctiles.
 
+### Fase 6: Menú de opciones + traducción ES/PT (Implementada, falta prueba en consola)
+* **Fecha:** 2026-11-13
+* **Formato de texto verificado en `libaist-jni.so`** (no supuesto):
+  * `MC_knlGetResourceID` convierte `/txt/X` en `txte/X` cuando `language_chk != 0` (inglés) y lo pide a `getRes` → `jni_getRes` (java.c).
+  * `getText` / `Item_Name_Parsing` releen el archivo completo en cada consulta: entrada = `#<id>\r\n<cuerpo>` hasta el siguiente `#` (no puede haber `#` en el texto); `\r` = salto forzado en `text_parsing`. Los diálogos llevan una línea `9 dígitos + hablante` que se conserva.
+  * `string_loading("/txt/dis_str.txt")` carga 1 sola vez las primeras 190 líneas en `char[50]` (etiquetas de menú); las líneas 89 y 127 se copian además a `notice_str` con `memcpy(..,30)`.
+  * Buffers fijos: nombres `char[30]`, nombres de misión `char[20]`, `item_contents[200]`, `Str_Talk[1000]`. Fuente ASCII + EUC-KR → acentos plegados a ASCII.
+* **Loader:**
+  1. `source/java.c`: si hay idioma activo, `txte/X` se sirve desde `assets/txte_spa|txte_por/X`; si no existe, inglés.
+  2. `source/menu.c` (nuevo): menú Start+Select con el juego pausado, dibujado con la fuente 8x8 de debugScreen (x2) sobre el último frame oscurecido. Remapeo de las 8 acciones (cruz, cuadrado, triángulo, círculo, L1, R1, Select, Start), modo de FPS (`AUTO` = comportamiento anterior, `ORIGINAL` = respeta el *Game Speed* del juego como Android, `60` fijo), idioma ENGLISH/ESPANOL/PORTUGUES en vivo. Persistencia en `ux0:data/immortaldusk/controls.txt`.
+  3. `source/main.c`: botones leídos de `menu_binding`; `set_text_language()` cambia 4 textos fijos del .so (`The item has been purchased`, `%d Gold`, `Need.P`, `Own.P`) solo si el texto original + relleno NUL coinciden (md5 e6451e00...) y recarga `dis_str` con `string_loading`.
+  4. `CMakeLists.txt`: + `source/menu.c`; se quitó `source/reimpl/egl.c` porque el `libvitaGL.a` actual del SDK ya trae EGL (definiciones duplicadas al enlazar). El .so no importa EGL/GL.
+* **Traducción:** `scripts/txt_lang.py` (`export/build/test/zip`), plantillas en `immortaldusk_translation/es|pt/`. Traducidas 1616/2212 cadenas únicas por idioma (UI, dis_str, objetos, descripciones, habilidades, misiones/objetivos, ayuda, consejos, NPCs, narración `event_explain`). Quedan en inglés: nombres propios, los popups de compra con `$`/huecos para números, y el diálogo de historia (`game_event_str`, `m_quest_str`, `s_quest_str`).
+* **Paquete:** `build/immortaldusk_vita_traduccion_ES_PT.zip` (copiar `immortaldusk/` a `ux0:data/`).
+* **Pendiente en consola:** abrir/cerrar menú, remapeo, cambio de idioma en vivo, que ningún texto traducido desborde cajas, y los 4 textos del .so.
+
+### Fase 7: Diálogo completo ES/PT + fuente con acentos (Implementada, falta prueba en consola)
+* **Fecha:** 2026-11-14
+* **Diálogo:** traducidos `game_event_str` (1658 cadenas únicas), `m_quest_str` (764) y `s_quest_str` (474) en ES y PT. Los diálogos se ajustan solos (`text_parsing`) y caben en `Str_Talk[1000]`. Se conserva la línea `9 dígitos + hablante`.
+* **Popups de compra con `$` / huecos:** traducidos los 22. Una herramienta auxiliar alinea cada `$` y cada hueco de espacios en la misma columna que el inglés. La fuente es de ancho fijo de 12 px (los números se dibujan encima de esos huecos). Las líneas de fecha `Y M D H M` se dejan igual y solo cambia el texto final.
+* **Fuente con acentos** (`source/accent_font.c`):
+  * Todo el texto pasa por `DrawStringLen` (ASCII → `xFont_ASCiiDraw`, avance 12 px; pares ≥0x80 → `xFont_HangulDraw`, avance 18 px).
+  * Los acentos se codifican como `0xC9A1+i`, la fila definida por el usuario de KS X 1001: nunca la usa el coreano y el camino Hangul original no dibuja nada con ella.
+  * `DrawStringLen` y `StrWidth` se reemplazan (`hook_thumb`) por copias en C fieles al desensamblado. Para esos códigos dibujan, con el `drawFontImage` del propio juego (mismo color y alpha), una hoja de 30 glifos que se arma en tiempo de ejecución desde `m_ifont` (imagen 380x128: minúsculas en y=90, mayúsculas en y=74, signos en y=110): la letra base del juego más un trazo de acento de 2 px. ¿ y ¡ son el ? y el ! rotados 180°. Avance de 12 px, igual que ASCII.
+  * Guarda: solo se instala si los primeros bytes de ambas funciones coinciden. Si no, `java.c` pliega los códigos a la letra base ASCII al servir los archivos traducidos (fallback automático).
+  * `scripts/txt_lang.py`: `ACCENTS` (mismo orden que `acc_base` en C). Lo que no está en la tabla se pliega a ASCII. Límites en bytes (un acento = 2 bytes).
+* **Reacentuado** de las traducciones anteriores (que estaban en ASCII): mapa palabra sin acento → con acento, sacado del diálogo nuevo, más sufijos `-ción/-sión` y `-ção/-ções`. Se excluyeron las palabras ambiguas (esta/está, e/é, mas/más...) y se corrigieron a mano los falsos positivos (`Costo`, `Espada Nego`, `restaura`, `combina`...).
+* **Resultado:** 4532/5108 (ES) y 4534/5108 (PT) cadenas únicas. Lo que sigue en inglés son nombres propios (438 nombres de objetos, NPCs, monstruos, nombres de habilidades), `MENU1/2`, datos de contacto de KNETP/Gamevil y la ayuda de contacto (`help` #91).
+* **Ruta real de datos:** el loader usa `ux0:data/immortaldusk/` (CMake `DATA_PATH`, `java.c` `ASSETS_PATH`, `main.c`). `.psvita-toolkit.json` dice `inmortaldusk` (sin la "m"), pero eso solo afecta al toolkit, no al juego.
+* **Pendiente en consola:** que los acentos se vean y queden bien alineados (minúsculas y mayúsculas), ¿/¡, que los diálogos largos paginen bien y que los popups `$` dejen los números en su hueco.
+
 ---
 
 ## Estado de Entrega & Pruebas en Hardware Real

@@ -1,0 +1,512 @@
+[
+ {
+  "en": "Graduation 1",
+  "tr": "Formatura 1",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Test Report 1",
+  "tr": "Relatório 1",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Graduation 2",
+  "tr": "Formatura 2",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Graduation 3",
+  "tr": "Formatura 3",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Graduation 4",
+  "tr": "Formatura 4",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Speru Desert",
+  "tr": "Deserto Speru",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "To the Oasis ",
+  "tr": "Ao oásis ",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Badge 1 ",
+  "tr": "Insígnia 1 ",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Badge 2",
+  "tr": "Insígnia 2",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Badge 3",
+  "tr": "Insígnia 3",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "To Runo",
+  "tr": "Rumo a Runo",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Silent Runo",
+  "tr": "Runo silenciosa",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Mercenary Test",
+  "tr": "Teste mercenário",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Mercenary Test 2",
+  "tr": "Teste merc. 2",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Mercenary 1",
+  "tr": "Mercenário 1",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Mercenary 2",
+  "tr": "Mercenário 2",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Mercenary 3",
+  "tr": "Mercenário 3",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Mercenary 4",
+  "tr": "Mercenário 4",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Mercenary 5",
+  "tr": "Mercenário 5",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Hushed Silence",
+  "tr": "Silêncio total",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Invasion",
+  "tr": "Invasão",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Invasion 2",
+  "tr": "Invasão 2",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Cave Search ",
+  "tr": "Busca na caverna ",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Investigation",
+  "tr": "Investigação",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "The Chosen",
+  "tr": "O escolhido",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "The Chosen 2",
+  "tr": "O escolhido 2",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "The Chosen 3",
+  "tr": "O escolhido 3",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "The Chosen 4",
+  "tr": "O escolhido 4",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "New Power",
+  "tr": "Novo poder",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "The Encounter",
+  "tr": "O encontro",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Back to Runo",
+  "tr": "De volta a Runo",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Kay's Secret",
+  "tr": "Segredo de Kay",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "To the Port",
+  "tr": "Ao porto",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Proposition",
+  "tr": "Proposta",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "East Continent",
+  "tr": "Continente Leste",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "East Continent 2",
+  "tr": "Cont. Leste 2",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "East Continent 3",
+  "tr": "Cont. Leste 3",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "East Continent 4",
+  "tr": "Cont. Leste 4",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "East Continent 5",
+  "tr": "Cont. Leste 5",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "about Ertan",
+  "tr": "sobre Ertan",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Ertan",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "the Engine",
+  "tr": "o motor",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Seeley",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Seeley 2",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Seeley 3",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "My Home Leed",
+  "tr": "Meu lar, Leed",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Steiner 1",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Steiner 2",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Steiner 3",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Steiner 4",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Basium",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Basium 2",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Basium 3",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Basium 4",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Basium 5",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Basium 6",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Basium 7",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Escape Waterway",
+  "tr": "Fuga do canal",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Prison 1",
+  "tr": "Prisão 1",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Prison 2",
+  "tr": "Prisão 2",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Escape Prison",
+  "tr": "Fuga da prisão",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "To the Waterway",
+  "tr": "Rumo ao canal",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "To the Lab",
+  "tr": "Rumo ao lab.",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Aesti's Study",
+  "tr": "Estudo de Aesti",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "the Campsite",
+  "tr": "o acampamento",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Bridge 1",
+  "tr": "Ponte 1",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Bridge 2",
+  "tr": "Ponte 2",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Bridge 3",
+  "tr": "Ponte 3",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Bridge 4",
+  "tr": "Ponte 4",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "the Campsite 2 ",
+  "tr": "o acampamento 2 ",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "in the Campsite",
+  "tr": "no acampamento",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "the Shield",
+  "tr": "o escudo",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Lude Knights",
+  "tr": "Cavaleiros Lude",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Meeting Liuen",
+  "tr": "Ver Liuen",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Ritual 1",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Ritual 2",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Ritual 3",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Ritual 4",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Ritual 5",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Ritual 6",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Lude Order Hall",
+  "tr": "Sede Ordem Lude",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Amor",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Whereabouts",
+  "tr": "Paradeiro",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "Ventus",
+  "tr": "",
+  "max": 17,
+  "w": 18
+ },
+ {
+  "en": "The Agent",
+  "tr": "O agente",
+  "max": 17,
+  "w": 18
+ }
+]

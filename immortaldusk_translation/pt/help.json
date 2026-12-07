@@ -1,0 +1,554 @@
+[
+ {
+  "en": "[Class 1/8]\nLandsknet boasts excellent \nAttack Strength. Placidus can \nattack at the speed of light. \nPischeller inflicts damage over \na wide area. Thesaurus is \nspecialized in powerful skill \nattacks. ",
+  "tr": "[Classe 1/8]\nLandsknet tem excelente\nForça de ataque. Placidus\nataca na velocidade da luz.\nPischeller causa dano numa\nárea ampla. Thesaurus e\nespecialista em poderosos\nataques de habilidade.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Class 2/8]\nLandsknet uses Greatswords\nfor their enhanced Attack \nStrength. Possessing high \nAttack Strength and Defense, \nhe can singlehandedly bring \ndown multiple enemies in a \nbreeze. ",
+  "tr": "[Classe 2/8]\nLandsknet usa espadonas\npara ter mais Força de\nataque. Com muita Força\nde ataque e Defesa, ele\nderruba sozinho varios\ninimigos com\nfacilidade.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Class 3/8]\nPlacidus is a dual wielder\nknown for his fast Attack \nSpeed. He quickly approaches\nand finishes monsters before \nthey know what hit them.",
+  "tr": "[Classe 3/8]\nPlacidus usa duas armas e e\nfamoso pela alta velocidade\nde ataque. Ele se aproxima\nrápido e acaba com os\nmonstros antes que reajam.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Class 4/8]\nSchwaltz Pischeller uses \nWhips to inflict damage \nover a wide area. His \nwhip grapples and thrashes \nenemies in fluid-like \nmovements, keeping them far \naway from their master.",
+  "tr": "[Classe 4/8]\nSchwaltz Pischeller usa\nchicotes para causar dano\nnuma área ampla. Seu\nchicote prende e golpeia\nos inimigos com movimentos\nfluidos, mantendo-os longe\ndo seu mestre.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Class 5/8]\nThesaurus harnesses the magic \npower of Globes for powerful \nskill attacks. He can wipe \nout an horde of monsters with \na single strike, employing \npowerful magic flowing from his \nglobe.",
+  "tr": "[Classe 5/8]\nThesaurus domina o poder\nmagico das luvas para\npoderosos ataques de\nhabilidade. Ele varre\numa horda de monstros\nnum golpe com a magia\nque flui de sua luva.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Class 6/8]\nGrow your character and\nadvance to a new job.\n\nThe Growth and Job Change \noptions activate automatically\naccording to the main quests \nyou have performed.",
+  "tr": "[Classe 6/8]\nFaça seu personagem evoluir e\navance para uma nova classe.\n\nAs opções de Evolução e\nTroca de classe ativam\nsozinhas conforme as missões\nprincipais concluidas.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Class 7/8]\nDuring Growth, your class \nname changes as 2 passive \nand 1 active skills are \nunlocked.\n\nYou cannot change your class\nupon Growth.",
+  "tr": "[Classe 7/8]\nAo Evoluir, o nome da\nclasse muda e 2\nhabilidades passivas e 1\nativa são desbloqueadas.\n\nVocê não pode trocar\nde classe ao Evoluir.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Class 8/8]\nThe Job Change option \nactivates after you have Grown \nand performed the prerequisite \nquest. You can advance to a \nnew job of Fire,Water,Lightning, \nor Earth property.",
+  "tr": "[Classe 8/8]\nA Troca de classe ativa\napos Evoluir e concluir\na missão exigida. Você\npode avançar para uma\nclasse de Fogo, Água,\nRaio ou Terra.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 1/13]\nYou will be given 4 Stat Points\neach time you increase your \nLevel.\n\nYou can use the Stat Points to\nincrease External Stats to your \nliking.",
+  "tr": "[Status 1/13]\nVocê ganha 4\npontos de atributo\na cada nível.\n\nUse-os para aumentar\nos atributos externos\ncomo quiser.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 2/13]\nStat Points can be used to \nincrease 4 different External \nStats.\nSTR (Strength) \nDEX (Dexterity)\nCON (Health)\nSPI (Spirit)",
+  "tr": "[Status 2/13]\nOs pontos servem\npara aumentar 4\natributos externos.\nSTR (Força) DEX\n(Destreza) CON\n(Vida) SPI\n(Espírito)",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 3/13]\nSTR: Affects Landskne's Attack \nStrength, and increases the \nCritical damage of all classes.\nDEX: Affects the Attack Strength \nof Placidus and Pischeller,\nand increases the Critical Rate \nof all classes.",
+  "tr": "[Status 3/13]\nSTR: afeta a Força de ataque\nde Landskne e aumenta o Dano\ncritico de todas as classes.\nDEX: afeta a Força de ataque\nde Placidus e Pischeller e\naumenta a Taxa critica de\ntodas as classes.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 4/13]\nCON: Increases the Defense \nand Max HP of all classes.\n\nSPI: Affects Thesaurus's Attack \nStrength, and increases the \nSkill Damage of all classes.",
+  "tr": "[Status 4/13]\nCON: aumenta a Defesa e o HP\nmax. de todas as classes.\n\nSPI: afeta a Força de ataque de\nThesaurus e aumenta o Dano de\nhabilidade de todas as classes.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 5/13]\nInternal Stats are affected by \nyour External Stats, item refine \nstatus, and Orbs.\n14 different Internal Stats are \navailable, and their initial \nsettings vary depending on your \nclass.",
+  "tr": "[Status 5/13]\nOs atributos internos\ndependem dos externos,\ndo refino e dos orbes.\nHá 14 atributos\ninternos e os valores\niniciais variam\nconforme a classe.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 6/13]\nATK (Attack), DEF (Defense),\nCRI (Critical R), CRD (Critical D)\nSKI (Skill D), MIS (Evasion)\nHIT (Hit), DED (Defense Pierce)\nACD (Accumulative), RBS (Absorption)\nCTI (Cooldown Time), REC (Recovery)\nCON (SP Consumption), SPO (Fatal Strike)",
+  "tr": "[Status 6/13]\nATK (Ataque), DEF (Defesa), CRI\n(Taxa crit), CRD (Dano crit) SKI\n(Dano habil.), MIS (Esquiva) HIT\n(Precisao), DED (Perf. def.) ACD\n(Acumulado), RBS (Absorção) CTI\n(Recarga), REC (Recuperação) CON\n(Consumo SP), SPO (Golpe fatal)",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 7/13]\nAttack Strength affects your \ndamage on monsters and the \nAttack Strength of your skills.\n\nDefense affects your damage \nreceipt.",
+  "tr": "[Status 7/13]\nA Força de ataque afeta\nseu dano nos monstros e\no das habilidades.\n\nA Defesa afeta o dano\nque você recebe.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 8/13]\nCritical Rate affects your \nchance of achieving a Critical \nAttack during combat.\n\nCritical Damage affects your\nCritical damage during combat.",
+  "tr": "[Status 8/13]\nA Taxa critica afeta sua\nchance de dar um golpe\ncritico em combate.\n\nO Dano critico afeta o\ndano dos seus criticos.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 9/13]\nSkill Damage affects the damage \nof your skills on monsters.\n\nEvasion affects your chance of \nevading an enemy attack.",
+  "tr": "[Status 9/13]\nO Dano de habilidade afeta o\ndano das suas habilidades.\n\nA Esquiva afeta sua\nchance de evitar ataques.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 10/13]\nHit Rate affects your chance of \nhitting a monster successfully.\n\nDefense Pierce affects your \nchance of inflicting Defense\n-piercing damage on monsters.",
+  "tr": "[Status 10/13]\nA Precisao afeta sua\nchance de acertar.\n\nA Perf. de def.\nafeta sua chance de\nignorar a Defesa.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 11/13]\nAccumulative Damage affects the \nbonus damage of Combo attacks.\n\nAbsorption Rate affects your \nchance of absorbing damage \nfrom enemy attacks. ",
+  "tr": "[Status 11/13]\nO Dano acumulado afeta o\ndano extra dos combos.\n\nA Absorção afeta sua\nchance de absorver o dano\ndos ataques inimigos.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 12/13]\nCooldown Time affects \nthe downtime of your skills.\n\nRecovery Rate affects your \nnatural HP recovery.",
+  "tr": "[Status 12/13]\nA Recarga afeta o tempo de\nespera das habilidades.\n\nA Recuperação afeta a\nregeneração natural de HP.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Status 13/13]\nSP Consumption affects the SP \nconsumption of your skills.\nFatal Strike affects your \nchance of causing Instant \nDeath to an enemy.\n (Boss monsters not included)",
+  "tr": "[Status 13/13]\nO Consumo de SP afeta o\nSP gasto pelas\nhabilidades. O Golpe\nfatal afeta sua chance de\ncausar morte instantanea.\n(Exceto chefes)",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Skills 1/4]\nYou will receive 1 Skill Point\neach time you increase your \nLevel. You can use the Skill \nPoint to improve or learn \nskills. Additional Skill \nPoints are available to buy \nat the Cash Shop.",
+  "tr": "[Habilidades 1/4]\nVocê ganha 1 ponto de\nhabilidade a cada\nnível. Use-o para\nmelhorar ou aprender\nhabilidades. Pontos\nextras podem ser\ncomprados na loja paga.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Skills 2/4]\nActive requires manual activation. \nPassive automatically activates \nand is always in effect. \nBuff requires manual \nactivation and provides a \nlasting effect.",
+  "tr": "[Habilidades 2/4]\nAs ativas são usadas\nmanualmente. As passivas\nativam sozinhas e sempre\ntem efeito. As de bonus\nsão usadas manualmente e\ndão um efeito duradouro.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Skills 3/4]\nEach class has a total of 5 \nActive and 6 Passive skills.\nBuff skills are a total of 8 \nand available for all classes.",
+  "tr": "[Habilidades 3/4]\nCada classe tem 5 habilidades\nativas e 6 passivas. Há 8\nhabilidades de bonus para\ntodas as classes.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Skills 4/4]\nSkills have a Character Level \nrequirement; to use them, you \nmust reach a certain Level and \nspend Skill Points. Learned \nskills can be saved in Quick \nSlots and used with hotkeys. \n    (Passive not included)",
+  "tr": "[Habilidades 4/4]\nAs habilidades exigem um\nnível de personagem; para\nusa-las, atinja certo\nnível e gaste pontos. As\naprendidas podem ir para\nos atalhos. (Exceto\npassivas)",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Detail 1/6]\n7 different types of Equipment \nitem is available to use in \ngame, and each type provides\ndifferent options.\n- Equipment Types -\nWeapon, Helmet, Armor, Gloves, \nShoes Ring, and Necklace",
+  "tr": "[Detalhe do equip. 1/6]\nHá 7 tipos de\nequipamento no jogo e\ncada um da opções\ndiferentes. - Tipos de\nequipamento - Arma,\nelmo, armadura, luvas,\nbotas, anel e colar",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Detail 2/6]\nOption per Equipment Type\n\nWeapon: Attack Strength, \nHelmet: Max HP Armor: Defense, \nGloves: Max SP \nShoes/Necklace: Skill Damage\nRing: Critical Damage",
+  "tr": "[Detalhe do equip. 2/6]\nOpção por tipo de equipamento\n\nArma: Força de ataque \nElmo: HP max. Armadura: Defesa\nLuvas: SP max. \nBotas/Colar: Dano de habilidade\nAnel: Dano critico",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Detail 3/6]\nWeapon, Helmet, Armor, Gloves, \nShoes can be refined up to 15 \nBasic Levels using Forging \nStone. (To refine higher, use \nAbyss Dungeon.) Ring and \nNecklace cannot be refined.",
+  "tr": "[Detalhe do equip. 3/6]\nArma, elmo, armadura, luvas\ne botas podem ser refinados\naté o nível 15 com pedras de\nforja. (Para ir além, use a\nMasmorra Abismo.) Anel e\ncolar não são refinados.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Detail 4/6]\nEquipment are graded into \nMediocre / Rare / Magic / \nEpic / Legend / Unique.\nItems of 5 grades except Unique\nare available in Single game \nmode, while Unique is available\nonly in the Network dungeons.",
+  "tr": "[Detalhe do equip. 4/6]\nOs graus do equipamento\nsão Comum / Raro /\nMagico / Epico / Lenda /\nÚnico. Os 5 graus exceto\nÚnico saem no modo\nindividual; os Únicos so\nnas masmorras de rede.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Detail 5/6]\nWeapon Color per Grade\nMediocre: Gray\nRare: Green\nMagic: Blue\nEpic: Yellow\nLegend: Orange\nUnique: Red",
+  "tr": "[Detalhe do equip. 5/6]\nCor da arma por grau\nComum: cinza\nRaro: verde\nMagico: azul\nEpico: amarelo\nLenda: laranja\nÚnico: vermelho",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Detail 6/6]\nOptions per Grade\nMediocre:1 Basic.op, no bonus.op\nRare:1 Basic.op, no bonus.op\nMagic:1 Basic.op, 1 bonus.op\nEpic:1 Basic.op, 2 bonus.op\nLegend:1 Basic.op, 2 bonus.op",
+  "tr": "[Detalhe do equip. 6/6]\nOpções por grau\nComum: 1 basica, sem bonus\nRaro: 1 basica, sem bonus\nMagico: 1 basica, 1 bonus\nEpico: 1 basica, 2 bonus\nLenda: 1 basica, 2 bonus",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Refine 1/5]\nWeapons, helmets, armor, \ngloves, and shoes can be \nrefined through Blacksmith. \nUpgrading equipment requires \nForging Stoneand money. ",
+  "tr": "[Refino 1/5]\nArmas, elmos, armaduras,\nluvas e botas são refinados\ncom o ferreiro. Melhorar o\nequipamento exige pedras de\nforja e dinheiro.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Refine 2/5]\nEquipment items can be refined\nup to 15 Basic Levels. You can \nextend the Refine cap by \nplaying in our Network \ndungeons.\nRefine effects vary by the \ngrades of items.",
+  "tr": "[Refino 2/5]\nO equipamento pode ser\nrefinado até o nível\n15. Você pode ampliar o\nlimite jogando nas\nmasmorras de rede. Os\nefeitos do refino\nvariam conforme o grau.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Refine 3/5]\n2 types of Forging Stones are \navailable. Mediocre Forging \nStone randomly drops from \nmonsters.\nSuperior Forging Stone is \navailable to purchase at the \nK Shop.",
+  "tr": "[Refino 3/5]\nHá 2 tipos de\npedras de forja. A\ncomum cai ao acaso\ndos monstros. A\nsuperior e\ncomprada na loja\nK.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Refine 4/5]\nYour refine success chance is \naffected by the type of F.Stone \nyou use When failing on refine \nusing M.Forging Stone, the target \nequipment becomes destroyed. But \nwith S.Forging Stone, equipment \nnever gets destroyed.",
+  "tr": "[Refino 4/5]\nO tipo de pedra afeta\na chance de sucesso.\nSe falhar com pedra\ncomum, o equipamento\ne destruído. Com\npedra superior, ele\nnunca e destruído.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Equipment Refine 5/5]\nEquipment items have a number \nof sockets depending on their \ngrades, and you can add more \nsockets by spending money.\nRare/Magic: 1\nEpic: 2\nLegend: 3",
+  "tr": "[Refino 5/5]\nO equipamento tem\nencaixes conforme\no grau, e você\npode adicionar\nmais pagando.\nRaro/Magico: 1\nEpico: 2 Lenda: 3",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Growth Items 1/3]\nSome Weapon items have a low \nchance of Growth.\n\nSuch weapons grow only while \nequipped to characters.",
+  "tr": "[Itens de Evolução 1/3]\nAlgumas armas tem uma\npequena chance de Evoluir.\n\nEssas armas so evoluem\nenquanto equipadas.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Growth Items 2/3]\nGrowth items obtain EXP each \ntime you finish a monster. \nYou can use the EXP to increase \ntheir Level. The initial Level \ncap is 10, but you can extend it\nup to 99 by playing in the Grow \nzone found in dungeons.",
+  "tr": "[Itens de Evolução 2/3]\nItens de Evolução ganham\nEXP a cada monstro\nabatido e sobem de nível\ncom ela. O limite\ninicial e 10, mas pode\nchegar a 99 na zona\nEvoluir das masmorras.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Growth Items 3/3]\nGrowth items are graded Rare \nor higher, and they receive a \ndifferent amount of stats \ndepending on their grades, upon \nGrowing. When refined to Level \n99, Growth weapons receive \nbonus stats.",
+  "tr": "[Itens de Evolução 3/3]\nItens de Evolução são de\ngrau Raro ou maior e\nrecebem atributos\ndiferentes conforme o\ngrau ao Evoluir. No nível\n99, as armas de Evolução\nrecebem atributos extras.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Orbs 1/10]\nA total of 21 Orbs are \navailable in game.\n\nOrbs possess unique \nabilities and can be \nquipped to equipment \nsockets for use.",
+  "tr": "[Orbes 1/10]\nHá 21 orbes\nno jogo.\n\nOs orbes tem habilidades\nunicas e são equipados\nnos encaixes do\nequipamento.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Orbs 2/10]\nOrbs are classified into \nMediocre and Compounded.\n\nMediocre Orbs are complete \norbs consisting of 6 kinds,\nand they randomly drop from \nmonsters.",
+  "tr": "[Orbes 2/10]\nOs orbes são comuns\nou combinados.\n\nOs comuns são 6\norbes completos\ne caem ao acaso\ndos monstros.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Orbs 3/10]\nCompounded Orbs are Mediocre \nOrbs put together.\n\nA total of 15 Compounded Orbs\nis available to create using \n2 Mediocre Orbs.",
+  "tr": "[Orbes 3/10]\nOrbes combinados são\norbes comuns unidos.\n\nVocê pode criar 15\norbes combinados\nusando 2 orbes comuns.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Orbs 4/10]\nCompounded Orbs require a \nComposition Scroll to be \ncreated. Composition Scrolls \nare available to obtain with \nTechnique Points that are \nrewarded for monster hunting.",
+  "tr": "[Orbes 4/10]\nPara criar orbes\ncombinados você precisa\nde um pergaminho de\ncomposição. Ele e obtido\ncom pontos de tecnica,\nganhos cacando monstros.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Orbs 5/10]\n     (Increases)\nLife: Max HP.\nMana: Max SP.\nBravery: Attack Strength.\nProtection: Defense.\nRaging: Critical Damage.\nFatal: Skill Damage.",
+  "tr": "[Orbes 5/10]\n     (Aumenta)\nVida: HP max.\nMana: SP max.\nBravura: Força de ataque.\nProteção: Defesa.\nFúria: Dano critico.\nFatal: Dano de habilidade.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Orbs 6/10]\n     (Increases)                                   \nCritical: Critical Rate.\nEvasion: Evasion Rate.\nAccuracy: Hit Rate.\nPiercing: Damage Pierce.\nMultiplying: Accumulative Damage.\nAbsorptive: Absorption Rate.",
+  "tr": "[Orbes 6/10]\n(Aumenta) Critico: Taxa\ncritica. Esquiva: Esquiva.\nPrecisao: Precisao.\nPerfurante: Perf. de def.\nMultiplicador: Dano\nacumul. Absorvente:\nAbsorção.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Orbs 7/10]\n     (Increases)   \nHealing: Recovery.\nAlternative: Abnormal Status \nchance.\nGold: gold drop rate.\nLucky: item drop rate.\nTechnique: Tech Points.",
+  "tr": "[Orbes 7/10]\n     (Aumenta)   \nCura: Recuperação.\nAlternativo: chance de efeito \nanormal.\nOuro: drop de ouro.\nSorte: drop de itens.\nTecnica: pontos de tecnica.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Orbs 8/10]\nKnowledg: Reduces SP \nConsumption.\nTime: Reduces Cooldown Time.\nLasting: Extends the duration \nof Buffs.\nExperience: Increases EXP \nreward.",
+  "tr": "[Orbes 8/10]\nSaber: reduz o consumo \nde SP.\nTempo: reduz a recarga.\nDuração: prolonga os \nbonus.\nExperiência: aumenta a \nEXP obtida.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Orbs 9/10]\nSocket Orbs to add their\nspecial abilities\nto your equipment.\n\nWhen equipping an Orb, you \ncan select its quality to \nHigh, Average, or Low.",
+  "tr": "[Orbes 9/10]\nEncaixe orbes para dar\nsuas habilidades\nespeciais ao equipamento.\n\nAo equipar um orbe, você\nescolhe a qualidade:\nAlta, Media ou Baixa.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Orbs 10/10]\nWhen equipping an Orb, you can \nselect its quality to High,\nAverage, or Low. The higher the \nquality is, the more potent the \nOrb's effect is, but at greater \nrisk of failure.",
+  "tr": "[Orbes 10/10]\nAo equipar um orbe, você\nescolhe a qualidade:\nAlta, Media ou Baixa.\nQuanto maior a qualidade,\nmais forte o efeito, mas\nmaior o risco de falha.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Monsters 1/4]\nMonsters are classified into \nMediocre, Elite, and Boss.\n\nThey are mostly leveled from \nLevel 1 to 99, but some in Ace \nand Abyss are over 99.",
+  "tr": "[Monstros 1/4]\nOs monstros são comuns,\nelite e chefes.\n\nQuase todos vão do nível\n1 ao 99, mas alguns em As\ne Abismo passam de 99.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Monsters 2/4]\nMediocre monsters are most \ncommon.\n\n42 different types are \navailable, and they drop a \nvariety of items.",
+  "tr": "[Monstros 2/4]\nOs monstros comuns são\nos mais frequentes.\n\nHá 42 tipos e\neles deixam\nitens variados.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Monsters 3/4]\nElite monsters are at least \ntwice stronger than the \nMediocre.\n\nWhile small in number, Elite \nmonsters drop Equipment items\nby 100%.",
+  "tr": "[Monstros 3/4]\nOs elite são pelo\nmenos duas vezes mais\nfortes que os comuns.\n\nEmbora poucos, os elite\ndeixam equipamento em\n100% das vezes.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Monsters 4/4]\nBoss monsters appear only in \ntheir unique maps and are the \nmost powerful. They drop \nhigh-grade Equipment items. \nOnce you finish their \nrequisite quests.",
+  "tr": "[Monstros 4/4]\nOs chefes so aparecem\nem seus mapas e são os\nmais poderosos. Deixam\nequipamento de alto\ngrau depois que você\nconclui suas missões.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abnormal Status 1/4]\nSkills create a chance of \ncausing Abnormal Status to \nmonsters.\n\n9 different Abnormal Statuses \nexist, and each skill causes \na preset Abnormal Status.",
+  "tr": "[Efeito anormal 1/4]\nAs habilidades podem\ncausar efeitos\nanormais nos monstros.\n\nHá 9 efeitos anormais\ne cada habilidade\ncausa um fixo.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abnormal Status 2/4]\nAbnormal Status Type\n\nStun, Contagion, Blind, \nPoison, Slow, Burn,\nFreeze, Electrocution, \nPetrifaction",
+  "tr": "[Efeito anormal 2/4]\nTipos de efeito anormal\n\nAtordoar, contagio, cegueira, \nveneno, lentidao, queimadura,\ncongelar, eletrocução, \npetrificação",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abnormal Status 3/4]\nStun: Immobilizes.\nContagion: Spreads to \nsurrounding monsters.\nBlind: Decreases Hit Rate.\nPoison: Decreases HP.\nSlow: Decreases Movement \nSpeed.",
+  "tr": "[Efeito anormal 3/4]\nAtordoar: imobiliza.\nContagio: espalha para \nmonstros próximos.\nCegueira: reduz a Precisao.\nVeneno: reduz o HP.\nLentidao: reduz a velocidade \nde movimento.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abnormal Status 4/4]\nBurn: Decreases HP.\nFreeze: Decreases HP.\nElectrocution: Immobilizes.\nPetrifaction: Immobilizes.",
+  "tr": "[Efeito anormal 4/4]\nQueimadura: reduz o HP.\nCongelar: reduz o HP.\nEletrocução: imobiliza.\nPetrificação: imobiliza.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Quest 1/3]\nQuests are classified into\nMain and Sub.\n\nMain quests are mandatory\nand must be accomplished to\nproceed with the game.",
+  "tr": "[Missão 1/3]\nAs missões são principais\ne secundarias.\n\nAs principais são\nobrigatorias para\navançar no jogo.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Quest 2/3]\nA total of 88 different Main \nquests exist, and they require\ndifferent conditions to \naccomplish. Gold and EXP are \nusually rewarded for the \naccomplishment, and some \ngive items as well.",
+  "tr": "[Missão 2/3]\nHá 88 missões\nprincipais com\ncondições\ndiferentes.\nCostumam dar ouro\ne EXP, e algumas\ntambém dão itens.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Quest 3/3]\nSub quests are optional.\n\nThey can be abandoned after \nthe acceptance, and usually \ncome with better rewards \nthan the Main ones do.",
+  "tr": "[Missão 3/3]\nAs secundarias são opcionais.\n\nPodem ser abandonadas\napos aceitas e costumam\ndar premios melhores\nque as principais.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Travel 1/2]\nEvery village has a portal \nin the center. Save your point \nat the portal. Then you can \nreturn to your save point \nanytime, from anywhere using \nTeleport Scroll.",
+  "tr": "[Viagens 1/2]\nCada vila tem um portal\nno centro. Salve seu\nponto nele e volte\nquando quiser, de\nqualquer lugar, com um\npergaminho de teleporte.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Travel 2/2]\nYou can use Return/Teleport \nScroll under most \ncircumstances, (Unable to use \non certain quests)\nUnable to use before a boss \nmap which you cannot save.",
+  "tr": "[Viagens 2/2]\nVocê pode usar pergaminhos\nde retorno ou teleporte\nquase sempre (exceto em\ncertas missões). Não podem\nser usados antes de um mapa\nde chefe sem salvamento.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Network Play]\nTo connect to the network, go \nto Menu > System and touch the \nNetwork menu. The network \nservices include Gift / \nRanking / Trading Post /\nCash Shop / Network Dungeon.",
+  "tr": "[Jogo em rede]\nPara se conectar a rede,\nvá em Menu > Sistema e\ntoque em Rede. Os servicos\nde rede incluem Presentes\n/ Ranking / Mercado / Loja\n/ Masmorra de rede.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Gift 1/3]\nConnect to the network\nand exchange gifts with \nyour friends.\n(Items with the Gift option \nonly)",
+  "tr": "[Presentes 1/3]\nConecte-se a rede\ne troque presentes\ncom seus amigos.\n(So itens com\nopção de presente)",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Gift 2/3]\nTo send a gift, you have \nto know the ID of the \nrecipient.\n\nEnter an ID and touch Send\nbutton to send a gift to the \nuser.",
+  "tr": "[Presentes 2/3]\nPara enviar um presente\nvocê precisa saber o ID\ndo destinatario.\n\nDigite um ID e toque\nem Enviar para\nmandar o presente.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Gift 3/3]\nUpon connecting to the \nnetwork, a message appears \nin the bottom Notice section\ninforming you of a possible \nnew gift.",
+  "tr": "[Presentes 3/3]\nAo se conectar a\nrede, uma mensagem\naparece na seção de\navisos abaixo se\nhouver presente novo.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[K Shop]\nK Shop offers special items\nthat are not available to \nbuy with game money.\nK items require a certain \namount of K, which can be \nobtained through various \nways.",
+  "tr": "[Loja K]\nA loja K oferece\nitens especiais que\nnão são comprados\ncom dinheiro do\njogo. Eles custam\nK, obtido de várias\nformas.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Ranking 1/2]\n6 Types of ranking are \navailable: \n5 Regular Rankings and \n1 Event Ranking. ",
+  "tr": "[Ranking 1/2]\nHá 6 tipos\nde ranking:\n5 normais e\n1 de evento.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Ranking 2/2]\nRanking Type\nMax Damage\nTotal Kills\nMax Refines\nAce Dungeon Clear Count\nAbyss Dungeon Clear Count\nEvent Ranking",
+  "tr": "[Ranking 2/2]\nTipo de ranking\nDano máximo\nAbates totais\nRefino máximo\nMasmorra As concluída\nMasmorra Abismo concluída\nRanking de evento",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Trading Post 1/3]\nTrade items with the others\nat the Trading Post.\n\nRegister your items or\nbuy from the others as many \nas you want.",
+  "tr": "[Mercado 1/3]\nTroque itens com outros\njogadores no Mercado.\n\nRegistre seus itens\nou compre dos outros\nquanto quiser.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Trading Post 2/3]\nGold is used to trade items at \nthe Trading Post, and sellers \ncan price their items at their \nown discretion.\n\nBuyers can buy items as many as \ntheir amount of gold allows.",
+  "tr": "[Mercado 2/3]\nNo Mercado usa-se\nouro e os vendedores\ndefinem o preco que\nquiserem.\n\nOs compradores compram\nquanto o ouro permitir.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Trading Post 3/3]\nOne ID can register up to\n18 items.\n\nSome items cannot be traded\nat the Trading Post.",
+  "tr": "[Mercado 3/3]\nCada ID pode registrar\naté 18 itens.\n\nAlguns itens não podem\nser vendidos no Mercado.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Ace Dungeon 1/3]\nAce is a high-leveled dungeon \ninfested by formidable monsters. \nYou can enter the dungeon free \nof charge for 1 time, between 8 \np.m. and 9 p.m. daily. Entering \nit in any other time requires an \nAdmission Ticket.",
+  "tr": "[Masmorra As 1/3]\nAs e uma masmorra de\nalto nível cheia de\nmonstros temiveis. Você\npode entrar grátis 1 vez\npor dia entre 8 p.m. e 9\np.m. Em outro horario e\npreciso um ingresso.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Ace Dungeon 2/3]\nAce Admission Ticket is \navailable to buy at the K \nShop. \nUpon entering the dungeon, you \nwill be given a limited time to \ndefeat the boss.",
+  "tr": "[Masmorra As 2/3]\nO ingresso da Masmorra\nAs e comprado na loja\nK. Ao entrar, você\nterá um tempo limitado\npara derrotar o chefe.\n ",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Network Dungeon 3/3]\nThe Boss monster of the Network \nDungeons drops an Epic or \nhigher-graded Equipment item.\nIt also has a low chance of \ndropping a Unique Equipment \nitem.\nTest your luck!",
+  "tr": "[Masmorra de rede 3/3]\nO chefe das masmorras\nde rede deixa\nequipamento de grau\nEpico ou maior. Também\npode deixar, com baixa\nchance, equipamento\nÚnico. Teste sua sorte!",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Death Dungeon 1/2]\nDeath Dungeon\nis more difficult than Ace \nDungeon.\nIt opens only during certain \nhours on certain days,\nand is accessible only once \na day.",
+  "tr": "[Masmorra Morte 1/2]\nA Masmorra Morte e\nmais difícil que a\nMasmorra As. So\nabre em certos\nhorarios de certos\ndias e permite uma\nentrada por dia.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Death Dungeon 2/2]\nIf you'd like to know more \ninformation on the Death \nDungeon \n(Opening days and hours), \nplease visit our Notice \nBoard in the network.",
+  "tr": "[Masmorra Morte 2/2]\nPara saber mais\nsobre a Masmorra\nMorte (dias e\nhorarios), visite\no quadro de\navisos na rede.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abyss Dungeon 1/7]\nThe objective of Abyss \nDungeon is to obtain Clear \nPoints. To accomplish that, \nyou must register your \nEquipment items and clear \nthe rounds.",
+  "tr": "[Masmorra Abismo 1/7]\nO objetivo da Masmorra\nAbismo e obter pontos\nde vitoria. Para isso,\nregistre seu\nequipamento e conclua\nas rodadas.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abyss Dungeon 2/7]\nYou can enter Abyss free of \ncharge for 1 time, \nbetween 9 p.m. and 10 p.m. \ndaily. Entering it in any \nother time requires an \nAdmission Ticket.",
+  "tr": "[Masmorra Abismo 2/7]\nVocê pode entrar\ngrátis no Abismo 1\nvez por dia, entre 9\np.m. e 10 p.m. Em\noutro horario e\npreciso um ingresso.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abyss Dungeon 3/7]\nEach time you clear a round, \nyou will receive points as \nmany as your initial amount.\nAbyss Dungeon consists of\n3 zones.\nEach zone gives a different \nreward.",
+  "tr": "[Masmorra Abismo 3/7]\nCada rodada concluída\nda tantos pontos\nquanto sua quantia\ninicial. A Masmorra\nAbismo tem 3 zonas e\ncada uma da um prêmio\ndiferente.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abyss Dungeon 4/7]\nWhen you die in Abyss Dungeon,\nyour registered Equipment items\nwill be destroyed permanently, \nunless you resurrect and\nrestore the items immediately\nusing the Restoration system.",
+  "tr": "[Masmorra Abismo 4/7]\nSe você morrer na Masmorra\nAbismo, o equipamento\nregistrado e destruído para\nsempre, a menos que reviva\ne o restaure na hora com o\nsistema de restauração.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abyss Dungeon 5/7]\n[Enchant Zone]\nThe Enchant Zone rewards you \nby extending the Max Refine \ncap by 1 for your registered \nEquipment.\nThe cap, however, cannot be \nextended past 99.",
+  "tr": "[Masmorra Abismo 5/7]\n[Zona Encanto] A Zona\nEncanto recompensa\nampliando em 1 o refino\nmáximo do equipamento\nregistrado. Mas o\nlimite não passa de 99.\n ",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abyss Dungeon 6/7]\n[Value Zone]\nThe Value Zone rewards you \nwith 1 free refine chance.\nWhen succeeding the refine, \nthe target item receives a \nhigher amount of options than \nusual.",
+  "tr": "[Masmorra Abismo 6/7]\n[Zona Valor] A\nZona Valor da 1\nrefino grátis. Se\ntiver sucesso, o\nitem recebe mais\nopções que o\nnormal.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Abyss Dungeon 7/7]\n[Grow Zone]\nIn the Grow Zone, you can \nregister only Growth items.\nWhen cleared, the zone \nextends the level cap of \nyour registered Growth \nitems by certain levels.",
+  "tr": "[Masmorra Abismo 7/7]\n[Zona Evoluir] Na Zona\nEvoluir so podem ser\nregistrados itens de\nEvolução. Ao concluir,\nela amplia o limite de\nnível dos itens de\nEvolução registrados.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Game Controls 1/1]\nMove: Touch the joystick.\nMediocre Attack: Touch OK.\nSkill Attack: Touch Skill Slot.\nUse Potion: Touch Potion Slot.\nCall Menu: Touch your Level\nQuick Save: Touch Save.\nWorld Map: Touch mini map.",
+  "tr": "[Controles 1/1]\nMover: toque no joystick.\nAtaque normal: toque em OK.\nHabilidade: toque no slot.\nPoção: toque no slot.\nMenu: toque no seu nível\nSalvar rápido: toque em Save.\nMapa: toque no minimapa.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Secret Chamber 1/4]\nThe Secret Chamber is an item \nfield inside Ace Dungeon.\nIn order to access the chamber.\t\t",
+  "tr": "[Camara Secreta 1/4]\nA Camara Secreta e uma área\nde itens dentro da Masmorra\nAs. Para entrar na camara.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Secret Chamber 2/4]\nThe Secret Chamber becomes \naccessible when you defeat \nAce Dungeon boss 5 times and \nsatisfy one other condition.\nGrowth and other various \nitems are available to \nobtain from the chamber.",
+  "tr": "[Camara Secreta 2/4]\nA Camara Secreta fica\nacessivel ao derrotar\n5 vezes o chefe da\nMasmorra As e cumprir\noutra condição. Nela\nhá itens de Evolução\ne muitos outros.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Secret Chamber 3/4]\nTo enter the Secret Chamber, \nyou must defeat Ace Dungeon boss \n5 times and obtain the Admission \nTicket from the dungeon's normal \nmonsters. Users with the \nAdmission Ticket can enter the \nSecret Chamber immediately.",
+  "tr": "[Camara Secreta 3/4]\nPara entrar na Camara\nSecreta, derrote 5\nvezes o chefe da\nMasmorra As e obtenha o\ningresso dos monstros\nnormais. Com o ingresso\nvocê entra na hora.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Secret Chamber 4/4]\nThe Secret Chamber resets once a \nday, refilling itself with a pile \nof precious items.",
+  "tr": "[Camara Secreta 4/4]\nA Camara Secreta e\nreiniciada uma vez por dia e\nse enche de itens valiosos.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Connecting to the Network 1/1]\nTouch the NET button on \nscreen to instantly connect \nto the network.",
+  "tr": "[Conectar a rede 1/1]\nToque no botão NET na\ntela para se conectar\na rede na hora.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Multitasking]\nFor devices with the \nmultitasking capacity, this \napplication may not pause \nduring a call or when \npressing the Multitasking \nkey.",
+  "tr": "[Multitarefa]\nEm aparelhos com\nmultitarefa, o\naplicativo pode não\npausar durante uma\nchamada ou ao apertar a\ntecla de multitarefa.",
+  "max": 990,
+  "w": 51
+ },
+ {
+  "en": "[Game Q & A]\n        Immortal Dusk\n        Version 1.0.2\n         \n         Gamevil Inc\n       www.gamevil.com\n            E-Mail\n      contact@gamevilusa.com",
+  "tr": "",
+  "max": 990,
+  "w": 51
+ }
+]

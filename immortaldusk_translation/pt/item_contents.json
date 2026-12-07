@@ -1,0 +1,1280 @@
+[
+ {
+  "en": "This small red potion\ninstantly restores 1000 HP.",
+  "tr": "Esta poção vermelha pequena\nrestaura na hora 1000 HP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This medium-sized red potion\ninstantly restores 2000 HP.",
+  "tr": "Esta poção vermelha media\nrestaura na hora 2000 HP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This big red potion\ninstantly restores 5000 HP.",
+  "tr": "Esta poção vermelha grande\nrestaura na hora 5000 HP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This jumbo red potion\ninstantly restores 2000 HP.",
+  "tr": "Esta poção vermelha jumbo\nrestaura na hora 2000 HP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This deluxe red potion\ninstantly restores 4000 HP.",
+  "tr": "Esta poção vermelha deluxe\nrestaura na hora 4000 HP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This small blue potion\ninstantly restores 150 SP.",
+  "tr": "Esta poção azul pequena\nrestaura na hora 150 SP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This medium-sized blue potion\ninstantly restores 300 SP.",
+  "tr": "Esta poção azul media\nrestaura na hora 300 SP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This big blue potion\ninstantly restores 600 SP.",
+  "tr": "Esta poção azul grande\nrestaura na hora 600 SP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This jumbo blue potion\ninstantly restores 2000 SP.",
+  "tr": "Esta poção azul jumbo\nrestaura na hora 2000 SP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This deluxe blue potion\ninstantly restores 4000 SP.",
+  "tr": "Esta poção azul deluxe\nrestaura na hora 4000 SP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This small purple potion\ninstantly restores 1000 HP and 150 SP.",
+  "tr": "Esta poção roxa pequena\nrestaura na hora 1000 HP e 150 SP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This medium-sized purple potion\ninstantly restores 2000 HP and 300 SP.",
+  "tr": "Esta poção roxa media\nrestaura na hora 2000 HP e 300 SP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This big purple potion\ninstantly restores 5000 HP and 600 SP.",
+  "tr": "Esta poção roxa grande\nrestaura na hora 5000 HP e 600 SP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This jumbo purple potion\ninstantly restores 2000 HP and SP.",
+  "tr": "Esta poção roxa jumbo\nrestaura na hora 2000 HP e SP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This deluxe purple potion\ninstantly restores 4000 HP and SP.",
+  "tr": "Esta poção roxa deluxe\nrestaura na hora 4000 HP e SP.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This blessed potion resets the\ncooldown time of all skills in use.",
+  "tr": "Esta poção abencoada zera a\nrecarga de todas as habilidades em uso.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Attack Strength by 10%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta a Força de ataque em 10%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Defense by 10%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta a Defesa em 10%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Critical Rate by 5%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta a Taxa critica em 5%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Critical Damage by 10%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta o Dano critico em 10%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Skill Damage by 10%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta o Dano de habilidade em 10%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Evasion Rate by 5%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta a Esquiva em 5%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Hit Rate by 10%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta a Precisao em 10%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Damage Pierce by 3%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta a Perfuração de def. em 3%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Accumulative Damage by 5%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta o Dano acumulado em 5%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases HP Absorption Rate by 30%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta a absorção de HP em 30%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Reduces your cooldown time by 5%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Reduz a recarga em 5%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases HP Recovery by 15.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta a recuperação de HP em 15.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Reduces SP consumption by 5%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Reduz o consumo de SP em 5%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Fatal Strike by 2%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta o Golpe fatal em 2%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Max HP by 20%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta o HP max. em 20%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Max SP by 20%.\n- Efeect Cancel <Death, Disconnection> -",
+  "tr": "Aumenta o SP max. em 20%.\n- Cancela com <Morte, Desconexao> -",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "it immediately sends you back to your\nsave point.",
+  "tr": "Leva você na hora ao seu\nponto de salvamento.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "it immediately teleports you to Leed.",
+  "tr": "Teleporta você na hora para Leed.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "it immediately teleports you to Runo.",
+  "tr": "Teleporta você na hora para Runo.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "it immediately teleports you to Eden.",
+  "tr": "Teleporta você na hora para Eden.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "it immediately teleports you to the\nCampsite.",
+  "tr": "Teleporta você na hora para o\nacampamento.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Letter engraved blue scroll. \nResurrection without penalty.",
+  "tr": "Pergaminho azul com letras gravadas. \nRevive sem penalidade.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Letter engraved scroll. \nCan change property.",
+  "tr": "Pergaminho com letras gravadas. \nPermite trocar a propriedade.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to enchant equipment or\ncreate an orb/socket from anywhere, anytime.",
+  "tr": "Encanta equipamento ou cria orbe/encaixe\nem qualquer lugar, a qualquer hora.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A stone with certain engraved pattern. \nResets the character's stats.",
+  "tr": "Pedra com um padrão gravado. \nRedefine os atributos do personagem.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A stone with certain engraved pattern. \nResets the character's skills.",
+  "tr": "Pedra com um padrão gravado. \nRedefine as habilidades do personagem.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A stone with certain engraved pattern. \nIncreases the character skill points 7.",
+  "tr": "Pedra com um padrão gravado. \nDa 7 pontos de habilidade ao personagem.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A stone that has a mysterious crest engraved\non it; it increases Technique Points by 10.",
+  "tr": "Pedra com um brasao misterioso gravado;\naumenta os Pontos de tecnica em 10.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Random equipment above Rare level is \nprovided (Based on character level)",
+  "tr": "Da um equipamento aleatorio Raro ou \nmelhor (conforme o nível do personagem)",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Random equipment above Magic level is \nprovided (Based on character level)",
+  "tr": "Da um equipamento aleatorio Magico ou \nmelhor (conforme o nível do personagem)",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Random equipment above Epic level is \nprovided (Based on character level)",
+  "tr": "Da um equipamento aleatorio Epico ou \nmelhor (conforme o nível do personagem)",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Random growth weapon above Rare level \nis provided (Based on character level)",
+  "tr": "Da uma arma de Evolução Rara ou melhor \n(conforme o nível do personagem)",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This leather travel bag adds 18 slots \nto your inventory.",
+  "tr": "Esta bolsa de viagem de couro adiciona \n18 espacos ao seu inventario.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A mysterious stone radiating red light. \nCan upgrade an equipment at low chance.",
+  "tr": "Pedra misteriosa de luz vermelha. \nMelhora um equipamento com baixa chance.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A mysterious stone radiating blue light. \nCan upgrade an equipment at high chance.",
+  "tr": "Pedra misteriosa de luz azul. \nMelhora um equipamento com alta chance.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases\nMax HP by 1%.",
+  "tr": "Aumenta o HP max.\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases\nMax HP by 3%.",
+  "tr": "Aumenta o HP max.\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases\nMax HP by 5%.",
+  "tr": "Aumenta o HP max.\nem 5%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases\nMax SP by 1%.",
+  "tr": "Aumenta o SP max.\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases\nMax SP by 3%.",
+  "tr": "Aumenta o SP max.\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases\nMax SP by 5%.",
+  "tr": "Aumenta o SP max.\nem 5%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Attack\nStrength by 1%.",
+  "tr": "Aumenta a Força de ataque\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Attack\nStrength by 3%.",
+  "tr": "Aumenta a Força de ataque\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Attack\nStrength by 5%.",
+  "tr": "Aumenta a Força de ataque\nem 5%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases\nDefense by 1%.",
+  "tr": "Aumenta a Defesa\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases\nDefense by 3%.",
+  "tr": "Aumenta a Defesa\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases\nDefense by 5%.",
+  "tr": "Aumenta a Defesa\nem 5%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Critical\nDamage by 1%. ",
+  "tr": "Aumenta o Dano critico\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Critical\nDamage by 3%. ",
+  "tr": "Aumenta o Dano critico\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Critical\nDamage by 5%. ",
+  "tr": "Aumenta o Dano critico\nem 5%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Skill\nDamage by 1%. ",
+  "tr": "Aumenta o Dano de habilidade\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Skill\nDamage by 3%. ",
+  "tr": "Aumenta o Dano de habilidade\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Skill\nDamage by 5%. ",
+  "tr": "Aumenta o Dano de habilidade\nem 5%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Critical \nRate by 1%. ",
+  "tr": "Aumenta a Taxa critica\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Critical\nRate by 2%. ",
+  "tr": "Aumenta a Taxa critica\nem 2%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Critical\nRate by 3%. ",
+  "tr": "Aumenta a Taxa critica\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Evasion\nRate by 1%. ",
+  "tr": "Aumenta a Esquiva\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Evasion\nRate by 2%. ",
+  "tr": "Aumenta a Esquiva\nem 2%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Evasion\nRate by 3%. ",
+  "tr": "Aumenta a Esquiva\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Hit\nRate by 1%. ",
+  "tr": "Aumenta a Precisao\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Hit\nRate by 2%. ",
+  "tr": "Aumenta a Precisao\nem 2%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Hit\nRate by 3%. ",
+  "tr": "Aumenta a Precisao\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Defense\nPierce by 1%. ",
+  "tr": "Aumenta a Perfuração de def.\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Defense\nPierce by 2%. ",
+  "tr": "Aumenta a Perfuração de def.\nem 2%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Defense\nPierce by 3%. ",
+  "tr": "Aumenta a Perfuração de def.\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Accumulative\nDamage by 1%. ",
+  "tr": "Aumenta o Dano acumulado\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Accumulative\nDamage by 2%. ",
+  "tr": "Aumenta o Dano acumulado\nem 2%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Accumulative\nDamage by 3%. ",
+  "tr": "Aumenta o Dano acumulado\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases HP Absorption\nRate by 1%. ",
+  "tr": "Aumenta a absorção de HP\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases HP Absorption\nRate by 2%. ",
+  "tr": "Aumenta a absorção de HP\nem 2%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases HP Absorption\nRate by 3%. ",
+  "tr": "Aumenta a absorção de HP\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This gem reduces your cooldown time\nby 1.",
+  "tr": "Esta gema reduz sua recarga\nem 1.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This gem reduces your cooldown time\nby 2.",
+  "tr": "Esta gema reduz sua recarga\nem 2.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This gem reduces your cooldown time\nby 3.",
+  "tr": "Esta gema reduz sua recarga\nem 3.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases HP\nRecovery by 1. ",
+  "tr": "Aumenta a recuperação de HP\nem 1.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases HP\nRecovery by 2. ",
+  "tr": "Aumenta a recuperação de HP\nem 2.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases HP\nRecovery by 3.",
+  "tr": "Aumenta a recuperação de HP\nem 3.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This gem reduces SP\nconsumption by 1.",
+  "tr": "Esta gema reduz o consumo\nde SP em 1.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This gem reduces SP\nconsumption by 2.",
+  "tr": "Esta gema reduz o consumo\nde SP em 2.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This gem reduces SP\nconsumption by 3.",
+  "tr": "Esta gema reduz o consumo\nde SP em 3.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This gem increases Abnormal\nStatus Rate by 1%.",
+  "tr": "Esta gema aumenta a chance de\nefeito anormal em 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This gem increases Abnormal\nStatus Rate by 2%.",
+  "tr": "Esta gema aumenta a chance de\nefeito anormal em 2%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This gem increases Abnormal\nStatus Rate by 3%.",
+  "tr": "Esta gema aumenta a chance de\nefeito anormal em 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases gold drop\nrate by 1%.",
+  "tr": "Aumenta o drop de ouro\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases gold drop\nrate by 3%.",
+  "tr": "Aumenta o drop de ouro\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases gold drop\nrate by 5%.",
+  "tr": "Aumenta o drop de ouro\nem 5%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Equipment\ndrop rate by 3%.",
+  "tr": "Aumenta o drop de equipamento\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Equipment\ndrop rate by 6%.",
+  "tr": "Aumenta o drop de equipamento\nem 6%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Equipment\ndrop rate by 10%.",
+  "tr": "Aumenta o drop de equipamento\nem 10%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Technique\nPoints by 1%.",
+  "tr": "Aumenta os Pontos de tecnica\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Technique\nPoints by 3%.",
+  "tr": "Aumenta os Pontos de tecnica\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases Technique\nPoints by 5%.",
+  "tr": "Aumenta os Pontos de tecnica\nem 5%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases the Buff\nduration by 1%.",
+  "tr": "Aumenta a duração de bonus\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases the Buff\nduration by 3%.",
+  "tr": "Aumenta a duração de bonus\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases the Buff\nduration by 5%.",
+  "tr": "Aumenta a duração de bonus\nem 5%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases EXP\nreward by 1%.",
+  "tr": "Aumenta a EXP obtida\nem 1%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases EXP\nreward by 2%.",
+  "tr": "Aumenta a EXP obtida\nem 2%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Increases EXP\nreward by 3%.",
+  "tr": "Aumenta a EXP obtida\nem 3%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This purple liquid has a sour taste\nand is widely used as a food seasoning.",
+  "tr": "Este liquido roxo de sabor azedo e\nmuito usado como tempero.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "green-colored poison is so lethal that it\ncan cause death instantly when ingested.",
+  "tr": "Este veneno verde e tão letal que\npode matar na hora se ingerido.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This rare, expensive material\nis used chiefly to construct armor.",
+  "tr": "Este material raro e caro\ne usado sobretudo em armaduras.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A piece of rusty iron\nthat is commonly found in the desert.",
+  "tr": "Um pedaco de ferro enferrujado\ncomum no deserto.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Highly viscous liquid\nthat is used to glue things.",
+  "tr": "Liquido muito viscoso\nusado para colar coisas.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This red horn, severed from a Golem's\nshoulder, boasts high solidity.",
+  "tr": "Este chifre vermelho, cortado do ombro de\num golem, e muito resistente.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "stone from a dead Golem; having lost\nlife as soon as it is dropped.",
+  "tr": "Pedra de um golem morto; perde\na vida assim que cai.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A white, thick chalkboard that is used\nto make Bomb. ",
+  "tr": "Um quadro branco e grosso usado\npara fazer bombas. ",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This black powder is extremely flammable,\nwhich makes it the material to make Bomb.",
+  "tr": "Este po preto e muito inflamavel,\npor isso serve para fazer bombas.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This high-powered bomb causes a whirlwind\nupon exploding.",
+  "tr": "Esta bomba potente cria um redemoinho\nao explodir.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Herald left this fabric pouch to the\nAccessory Merchant for safekeeping.",
+  "tr": "O Arauto deixou esta bolsa de pano com o\nvendedor de acessorios para guardar.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This jumbled scrap iron\nis used widely for making inferior items.",
+  "tr": "Esta sucata misturada e usada\npara fazer itens de baixa qualidade.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This gleaming green powder is believed\nto have a magic power.",
+  "tr": "Acredita-se que este po verde brilhante\ntenha poder magico.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A discolored ring that someone must have\nlost in the desert a long time ago.",
+  "tr": "Um anel desbotado que alguém\nperdeu no deserto há muito tempo.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This highly complex device\nis used to mobilize a giant object.",
+  "tr": "Este dispositivo muito complexo\nserve para mover um objeto gigante.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Gleaming blue powder that is found only\nsomewhere in the desert.",
+  "tr": "Po azul brilhante encontrado so\nem algum lugar do deserto.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Seeley's necklace. Its brooch contains\na picture of young Seeley",
+  "tr": "O colar de Seeley. O broche guarda\numa foto de Seeley jovem",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Seeley's boots. Durable and comfortable,\nthey are built for long, extended trips.",
+  "tr": "As botas de Seeley. Duraveis e confortaveis,\nfeitas para viagens longas.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A sharp monster tooth that is pulverized\nand added to make Basium.",
+  "tr": "Dente afiado de monstro que e moido\ne adicionado para fazer Basium.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A log that is commonly found in the\nSilent Woods. ",
+  "tr": "Um tronco comum na\nFloresta Silenciosa. ",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "high solidity iron is the only metal that\ncan contain the highly acidic Basium within.",
+  "tr": "Ferro muito resistente: o único metal que\npode conter o ácido Basium.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Unsmelted Basium that has no use for\nanything yet.",
+  "tr": "Basium bruto que ainda não serve\npara nada.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A key that is used to lock or unlock\na underground prison cell.",
+  "tr": "Uma chave para abrir ou trancar\numa cela da prisão subterranea.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This crystal of Fire Fairy is used to\nmake a teleporting device.",
+  "tr": "Este cristal de Fada do Fogo serve\npara fazer um teletransportador.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This crystal of Ice Fairy is used to\nmake a teleporting device.",
+  "tr": "Este cristal de Fada do Gelo serve\npara fazer um teletransportador.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This crystal of Earth Fairy is used to\nmake a teleporting device.",
+  "tr": "Este cristal de Fada da Terra serve\npara fazer um teletransportador.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This mystic leaf from the Fairy Grove\nis sustained with the power of Solar.",
+  "tr": "Folha mistica do Bosque das Fadas,\nnutrida com o poder do Sol.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Smelted Basium is so acidic that it can\nmelt even the strong metal in the blink.",
+  "tr": "O Basium fundido e tão ácido que\nderrete metal forte num instante.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "mercenary badge is forged, but it looks\nalmost as authentic as the real one.",
+  "tr": "Esta insígnia mercenária e falsa, mas\nparece quase tão autentica quanto a real.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this authentic mercenary badge to\nenter a village or to identify yourself.",
+  "tr": "Use esta insígnia autentica para\nentrar numa vila ou se identificar.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This yellow liquid has a sweet\ntaste and is used as a food seasoning.",
+  "tr": "Este liquido amarelo de sabor doce\ne usado como tempero.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This blue liquid is believed to provide\nenhanced health and Mana.",
+  "tr": "Acredita-se que este liquido azul\nmelhore a saúde e a mana.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This bark of the Saren Forest Tree\nis tougher than that of any other trees.",
+  "tr": "Esta casca de arvore da Floresta Saren\ne mais dura que a de qualquer outra.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This green liquid has a salty taste\nand is used as a food seasoning.",
+  "tr": "Este liquido verde de sabor salgado\ne usado como tempero.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This ink-colored liquid is used to draw\npentacles write spells on scrolls.",
+  "tr": "Este liquido cor de tinta e usado para\ndesenhar pentaculos e escrever feitiços.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This branch of the Saren Forest Tree is\nused widely for medicinal purposes.",
+  "tr": "Este galho de arvore da Floresta Saren\ne muito usado como remedio.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Hard as steel, this substance is used to\nbuild a fortress to ward off monsters.",
+  "tr": "Duro como aço, e usado para\nconstruir fortalezas contra monstros.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A shiny red bead. It is used widely for\nmaking upscale weapons, armor.",
+  "tr": "Uma conta vermelha brilhante. Muito usada\nem armas e armaduras de luxo.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A shiny blue bead. It is used widely for\nmaking upscale weapons, armor.",
+  "tr": "Uma conta azul brilhante. Muito usada\nem armas e armaduras de luxo.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "In the Saren Forest are two kinds of this\nmushroom: poisonous and edible.",
+  "tr": "Na Floresta Saren há dois tipos deste\ncogumelo: venenoso e comestível.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Recycled iron that is used to construct\ninferior weapons, armor, and accessories.",
+  "tr": "Ferro reciclado usado para fazer\narmas, armaduras e acessorios simples.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This mystic blue gem is believed to be\nthe heart of Golems.",
+  "tr": "Acredita-se que esta gema azul mistica\nseja o coração dos golems.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "nourishing fruit that is rumored to absorbed\nthe power of the Boren Cave as it ripens.",
+  "tr": "Fruta nutritiva que, dizem, absorve\no poder da Caverna Boren ao amadurecer.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A stone with a dim red light; it transforms\ninto a high quality gem when polished.",
+  "tr": "Pedra de luz vermelha fraca; vira\numa gema de qualidade ao ser polida.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A stone with a dim silver light; it trans\nforms into a high quality gem when polished.",
+  "tr": "Pedra de luz prateada fraca; vira\numa gema de qualidade ao ser polida.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A stone with a dim golden light; it trans\nforms into a high quality gem when polished.",
+  "tr": "Pedra de luz dourada fraca; vira\numa gema de qualidade ao ser polida.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This bone dropped from Skeleton is powdered\nand used chiefly for relieving coughs.  ",
+  "tr": "Osso de esqueleto que e moido\ne usado sobretudo contra tosse.  ",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This giant Bat eyeball is a popular medicinal\ningredient used mainly for reducing fever.",
+  "tr": "Este olho de morcego gigante e um\nremedio popular para baixar a febre.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A prettily wrapped box that contains\nsomething within.",
+  "tr": "Uma caixa bem embrulhada que\ncontém algo dentro.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This tear-smudged envelope\ncontains someone's heartfelt letter.",
+  "tr": "Este envelope manchado de lagrimas\nguarda uma carta sincera.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A jeweled necklace with a brooch that is\nengraved with a name and a heart shape.",
+  "tr": "Um colar com joias e um broche\ngravado com um nome e um coração.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This cookbook has been damaged severely when\nthe ship, where it was carried on, sank.",
+  "tr": "Este livro de receitas ficou danificado\nquando o navio que o levava afundou.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This monster skin is so tough, it hardly tears\nwhen stretched to extreme lengths. ",
+  "tr": "Esta pele de monstro e tão dura que quase\nnão rasga ao ser esticada ao máximo. ",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This rotting monster meat with a stomach\n-wrenching odor is fed to animals.",
+  "tr": "Esta carne de monstro podre de cheiro\nhorrível serve para alimentar animais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "The strongest metal that is currently availa\nble; it is used to construct weapons, armor.",
+  "tr": "O metal mais forte disponivel hoje;\nusado para fazer armas e armaduras.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This Golem core displays a special power\nwhen smelted; seal it to create an Orb.",
+  "tr": "Este núcleo de golem revela um poder\nao ser fundido; sele-o para criar um orbe.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A magically created stone that turns back\ntime for a specific object.",
+  "tr": "Pedra criada com magia que faz\no tempo de um objeto voltar.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This core of Fire Fairy is used to endow a\nspecial ability to handmade accessories.",
+  "tr": "Este núcleo de Fada do Fogo da uma\nhabilidade especial a acessorios artesanais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This core of Ice fairy is used to endow a\nspecial ability to handmade accessories.",
+  "tr": "Este núcleo de Fada do Gelo da uma\nhabilidade especial a acessorios artesanais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "This core of Earth Fairy is used to endow\na special ability to handmade accessories.",
+  "tr": "Este núcleo de Fada da Terra da uma\nhabilidade especial a acessorios artesanais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A mysterious flower that is indigenous to the\nFairy Grove. ",
+  "tr": "Uma flor misteriosa nativa do\nBosque das Fadas. ",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "A gold coin that is used to buy and sell\nitems.",
+  "tr": "Uma moeda de ouro para comprar e vender\nitens.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Blue energy that is dropped from monsters;\nuse to obtain Orb Composition Scroll.",
+  "tr": "Energia azul que os monstros deixam;\nserve para o pergaminho de composição.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Life and\nMana Orbs into Critical Orb.",
+  "tr": "Combina orbes de vida e mana\nem um orbe de critico.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Life and\nBravery Orbs into Evasion Orb.",
+  "tr": "Combina orbes de vida e bravura\nem um orbe de esquiva.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Life and\nProtection Orbs into Accuracy Orb.",
+  "tr": "Combina orbes de vida e proteção\nem um orbe de precisao.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Life and\nRaging Orbs into Piercing Orb.",
+  "tr": "Combina orbes de vida e fúria\nem um orbe de perfurante.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Life and\nFatal Orbs into Multiplying Orb.",
+  "tr": "Combina orbes de vida e fatal\nem um orbe de multiplicador.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Mana and\nBravery Orbs into Absorptive Orb.",
+  "tr": "Combina orbes de mana e bravura\nem um orbe de absorvente.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Mana and\nProtection Orbs into Time Orb.",
+  "tr": "Combina orbes de mana e proteção\nem um orbe de tempo.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Mana and\nRaging Orbs into Healing Orb.",
+  "tr": "Combina orbes de mana e fúria\nem um orbe de cura.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Mana and\nFatal Orbs into Knowledge Orb.",
+  "tr": "Combina orbes de mana e fatal\nem um orbe de saber.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Bravery and\nProtection Orbs into Alternative Orb.",
+  "tr": "Combina orbes de bravura e proteção\nem um orbe de alternativo.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Bravery and\nRaging Orbs into Gold Orb.",
+  "tr": "Combina orbes de bravura e fúria\nem um orbe de ouro.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Bravery and\nFatal Orbs into Lucky Orb.",
+  "tr": "Combina orbes de bravura e fatal\nem um orbe de sorte.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Protection\nand Raging Orbs into Technique Orb.",
+  "tr": "Combina orbes de proteção e fúria\nem um orbe de tecnica.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Protection\nand Fatal Orbs into Lasting Orb.",
+  "tr": "Combina orbes de proteção e fatal\nem um orbe de duração.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Use this scroll to compound Raging and\nFatal Orbs into Experience Orb.",
+  "tr": "Combina orbes de fúria e fatal\nem um orbe de experiência.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Generates K, a currency\nthat is used to buy special items.",
+  "tr": "Gera K, uma moeda\npara comprar itens especiais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Ace Dungeon for 1 time,\nNo other ability included.",
+  "tr": "Permite entrar 1 vez na Masmorra As.\nSem outros efeitos.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Ace Dungeon for 1 time,\nand increases item drop rate by 10%.",
+  "tr": "Permite entrar 1 vez na Masmorra As\ne aumenta o drop de itens em 10%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Ace Dungeon for 1 time,\nand increases Attack Strength by 10%.",
+  "tr": "Permite entrar 1 vez na Masmorra As\ne aumenta a Força de ataque em 10%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Ace Dungeon for 1 time,\nand increases Defense by 10%.",
+  "tr": "Permite entrar 1 vez na Masmorra As\ne aumenta a Defesa em 10%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Ace Dungeon for 1 time,\nand increases Max HP by 20%.",
+  "tr": "Permite entrar 1 vez na Masmorra As\ne aumenta o HP max. em 20%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Ace Dungeon for 1 day,\nas many times as you want.",
+  "tr": "Permite entrar na Masmorra As por 1 dia,\nquantas vezes quiser.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Able to use the Ace Dungeon free \nfor 1 day. Drop rate +10%.",
+  "tr": "Use grátis a Masmorra As por \n1 dia(s). Drop de itens +10%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Able to use the Ace Dungeon free \nfor 3 day. Drop rate +10%.",
+  "tr": "Use grátis a Masmorra As por \n3 dia(s). Drop de itens +10%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Able to use the Ace Dungeon free \nfor 7 day. Drop rate +10%.",
+  "tr": "Use grátis a Masmorra As por \n7 dia(s). Drop de itens +10%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Able to use the Ace Dungeon free \nfor 10 day. Drop rate +10%.",
+  "tr": "Use grátis a Masmorra As por \n10 dia(s). Drop de itens +10%.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Abyss Dungeon for 1 time\nNo other ability included.",
+  "tr": "Permite entrar 1 vez na Masmorra Abismo\nSem outros efeitos.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Abyss Dungeon for 1 time\nand adds 3 Starting Points.",
+  "tr": "Permite entrar 1 vez na Masmorra Abismo\ne da 3 pontos iniciais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Abyss Dungeon for 1 time\nand adds 6 Starting Points.",
+  "tr": "Permite entrar 1 vez na Masmorra Abismo\ne da 6 pontos iniciais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Abyss Dungeon for 1 time\nand adds 9 Starting Points.",
+  "tr": "Permite entrar 1 vez na Masmorra Abismo\ne da 9 pontos iniciais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Abyss Dungeon for 1 time\nand adds 12 Starting Points.",
+  "tr": "Permite entrar 1 vez na Masmorra Abismo\ne da 12 pontos iniciais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Abyss Dungeon for 1 time\nand adds 24 Starting Points.",
+  "tr": "Permite entrar 1 vez na Masmorra Abismo\ne da 24 pontos iniciais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Allows to enter Abyss Dungeon for 1 time\nand adds 36 Starting Points.",
+  "tr": "Permite entrar 1 vez na Masmorra Abismo\ne da 36 pontos iniciais.",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Contains a set of a Rare weapon, helmet,\narmor, shoes, and gloves. (Level 13)",
+  "tr": "Conjunto de arma, elmo, armadura, botas\ne luvas Raros. (Nível 13)",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Contains a set of a Epic weapon, helmet,\narmor, shoes, and gloves. (Level 42)",
+  "tr": "Conjunto de arma, elmo, armadura, botas\ne luvas Epicos. (Nível 42)",
+  "max": 190,
+  "w": 46
+ },
+ {
+  "en": "Contains a set of an Epic weapon, helmet\n, armor, shoes, and gloves. (Level 66)",
+  "tr": "Conjunto de arma, elmo, armadura, botas\ne luvas Epicos. (Nível 66)",
+  "max": 190,
+  "w": 46
+ }
+]

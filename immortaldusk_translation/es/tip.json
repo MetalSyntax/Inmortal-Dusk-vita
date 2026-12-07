@@ -1,0 +1,482 @@
+[
+ {
+  "en": "[TIP 1]\nAdd your potions to hotkeys \nfor convenient use. \n\nOnce you do, you can use \npotions simply by touching \ntheir icons on screen.",
+  "tr": "[CONSEJO 1]\nPon tus pociones en los atajos\npara usarlas con comodidad.\n\nAsí podras usar las\npociones con solo\ntocar sus iconos.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 2]\nAdd your Active and Buff \nskills to hotkeys for \nconvenient use.\n\nOnce you do, you can use \nskills simply by touching \nicons in game.",
+  "tr": "[CONSEJO 2]\nPon tus habilidades\nactivas y de mejora\nen los atajos.\n\nAsí podras usarlas\ncon solo tocar sus\niconos en el juego.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 3]\n4 Stat Points are given\neach time you increase your \nLevel.\nYou can use the points to \ndevelop Strength, Dexterity, \nHealth, and Spirit in the \nSTATUS window.",
+  "tr": "[CONSEJO 3]\nRecibes 4 puntos de\natributo cada vez\nque subes de nivel.\nUsalos para mejorar\nFuerza, Destreza,\nSalud y Espíritu en\nla ventana ESTADO.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 4]\n1 Skill Point is given each \ntime you increase your Level.\n\nYou can use the point to learn \nor improve Active, Passive, \nor Buff skills in the SKILL \nwindow.",
+  "tr": "[CONSEJO 4]\nRecibes 1 punto de habilidad\ncada vez que subes de nivel.\n\nÚsalo para aprender o\nmejorar habilidades activas,\npasivas o de mejora en la\nventana HABILIDAD.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 5]\nThe following Internal Stats \nincrease automatically and \nregardless of your class.\nCritical Damage (STR)\nCritical Rate (DEX)\nDefense, Max HP (CON)\nSkill Damage, Max SP (SPI)",
+  "tr": "[CONSEJO 5]\nEstos atributos internos \nsuben solos sin importar \ntu clase.\nDaño critico (STR)\nProb. de critico (DEX)\nDefensa, HP max. (CON)\nDaño hábil., SP max. (SPI)",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 6]\nGo to Menu > System > Options\nto turn on/off the BGM and \nSFX or the vibration. You can \nalso adjust the game speed.",
+  "tr": "[CONSEJO 6]\nVe a Menú > Sistema > Opciones\npara activar o quitar BGM, SFX\no vibración. También puedes\najustar la velocidad del juego.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 7]\nSkills have a total of 15 \nlevels. Use Skill Points to\nincrease the level of your \nskills. Additional Skill Points \nare available to purchase at \nthe K Shop.",
+  "tr": "[CONSEJO 7]\nLas habilidades tienen\n15 niveles. Usa puntos\nde habilidad para\nsubirlas. Puedes\ncomprar puntos extra\nen la tienda K.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 8]\nUse UI-EDIT in the main or\nOptions menu to customize\nthe game UI.\nAll the hotkeys as well as\nthe character move button can \nbe moved to anywhere you want.",
+  "tr": "[CONSEJO 8]\nUsa UI-EDIT en el menú\nprincipal u Opciones para\npersonalizar la interfaz.\nPuedes mover todos los\natajos y el botón de\nmovimiento a donde quieras.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 9]\nTouch the mini map\nto open the World map.\n\nAn exclamation point appears \non maps when they have \navailable Main quests for you.",
+  "tr": "[CONSEJO 9]\nToca el minimapa para\nabrir el mapa del mundo.\n\nAparece un signo de exclamación\nen los mapas con misiones\nprincipales disponibles.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 10]\nDifferent stats affect the \nAttack Strength of the \ncharacter classes.\nSTR - Landskne.\nDEX - Placidus, Pischeller.\nSPI - Thesarus.",
+  "tr": "[CONSEJO 10]\nCada atributo afecta la \nFuerza de ataque de cada \nclase.\nSTR - Landskne.\nDEX - Placidus, Pischeller.\nSPI - Thesarus.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 11]\nWhen changing your job, 1 \nActive and 2 Passive skills \nare rewarded along with 2 \ndifferent patterns of normal \nattack.",
+  "tr": "[CONSEJO 11]\nAl cambiar de clase\nrecibes 1 habilidad activa\ny 2 pasivas, además de 2\nnuevos patrones de ataque\nnormal.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 12]\nUse the Hammer icon on screen \nto refine at your convenience. \nWith this option you can refine \nitems from anywhere, anytime, \nwithout having to go through \nthe Blacksmith NPC, and free \nof charge.",
+  "tr": "[CONSEJO 12]\nUsa el icono del\nmartillo para refinar\ncuando quieras. Así\npuedes refinar objetos\nen cualquier lugar y\nmomento, sin ir al\nherrero y gratis.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 13]\nUse the Resurrection item when \nyour game is over. You will \nresurrect in a temporary \nInvincible status without \nlosing EXP or gold. Also the \ncooldown time of all skills \nresets for immediate use.",
+  "tr": "[CONSEJO 13]\nUsa el objeto de\nResurrección cuando\npierdas. Reviviras\ninvencible por un rato sin\nperder EXP ni oro. Además,\nla recarga de todas tus\nhabilidades se reinicia.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 14]\nEmpty sockets are for equipping \nOrbs, and 3 types of equipment \nare available.\nOrbs add special abilities to\nEquipment, when equipped \nsuccessfully. And they are \ndestroyed when failed.",
+  "tr": "[CONSEJO 14]\nLas ranuras vacías sirven\npara equipar orbes; hay 3\ntipos de equipo disponibles.\nLos orbes dan habilidades\nespeciales al equipo si se\nequipan con éxito, y se\ndestruyen si fallan.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 15]\nUsing compounding Orbs requires \nthe composition scrolls, but \nyou can use the K Shop to \ndirectly purchase Compounded \nOrbs.",
+  "tr": "[CONSEJO 15]\nCombinar orbes requiere\npergaminos de\ncomposición, pero puedes\ncomprar orbes combinados\ndirecto en la tienda K.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 16]\nUse Technique Points to obtain \nan Orb Composition Scroll.\nYou can compound 2 Pure Orbs\ninto a Compounded one.\n\nEach Compounded Orb requires \na different pair of Pure Orbs.",
+  "tr": "[CONSEJO 16]\nUsa puntos de tecnica para\nobtener un pergamino de\ncomposición. Puedes combinar 2\norbes puros en uno combinado.\n\nCada orbe combinado requiere un\npar distinto de orbes puros.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 17]\nMonsters have a chance of \ngiving you Technique Points.\n\nTechnique Points can be used \nat the ORB MIX menu to obtain \nOrb Composition Scrolls. ",
+  "tr": "[CONSEJO 17]\nLos monstruos pueden\ndarte puntos de tecnica.\n\nUsalos en el menú ORB MIX\npara obtener pergaminos\nde composición.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 18]\nOrbs provide a different set \nof abilities. \n\nYou can equip/unequip Orbs\nthrough the Blacksmith in \ntown to Equipment with\nempty sockets.",
+  "tr": "[CONSEJO 18]\nCada orbe da\nhabilidades distintas.\n\nPuedes equipar o quitar\norbes con el herrero\ndel pueblo en equipo\ncon ranuras vacías.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 19]\nOrbs do not have levels, but \ntheir quality can be selected \namong High, Average, and Low\nbefore equipped to items. ",
+  "tr": "[CONSEJO 19]\nLos orbes no tienen nivel,\npero puedes elegir su\ncalidad entre Alta, Media y\nBaja antes de equiparlos.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 20]\nBoss monsters do not drop \nitems when they are defeated \nfor the first time.",
+  "tr": "[CONSEJO 20]\nLos jefes no sueltan\nobjetos la primera\nvez que los derrotas.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 21]\nGo to Menu > System > Options \nto save your data to our \nserver.\nIt comes handy when you have \nto reinstall the game under \nvarious circumstances.",
+  "tr": "[CONSEJO 21]\nVe a Menú > Sistema >\nOpciones para guardar tus\ndatos en nuestro\nservidor. Es útil si\ndebes reinstalar el juego\npor cualquier motivo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 22]\nUse Property Change Scroll\nto change your Property\nfrom anywhere, anytime.\n\nProperty Change Scroll is \navailable to use only after \nchanging to a new job.",
+  "tr": "[CONSEJO 22]\nUsa el pergamino de cambio\nde propiedad en cualquier\nlugar y momento.\n\nSolo puedes\nusarlo después de\ncambiar de clase.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 23]\nGrowth items drop in Single \nmode at a very low rate. \nTheir drop rate increases in \nBoss mode, but only slightly. \nThey drop most frequently \nin the Network Dungeons\nlike Ace and Abyss.",
+  "tr": "[CONSEJO 23]\nLos objetos de Crecimiento\ncaen muy poco en modo\nindividual. En modo jefe\ncaen un poco mas. Caen con\nmas frecuencia en las\nmazmorras de red como As y\nAbismo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 24]\nWhen you obtain a Growth item,\nits EXP bar activates on the \nbottom right of your screen\nand starts filling as you gain \nEXP from monster hunting.",
+  "tr": "[CONSEJO 24]\nAl obtener un objeto de\nCrecimiento, su barra de\nEXP aparece abajo a la\nderecha y se llena al ganar\nEXP cazando monstruos.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 25]\nThe EXP gauge on the bottom \nright side of your screen\nis for Growth items;\nit appears only when you are \nequipped with one.",
+  "tr": "[CONSEJO 25]\nLa barra de EXP de abajo\na la derecha es para\nobjetos de Crecimiento;\nsolo aparece si tienes\nuno equipado.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 26]\nWeapons and 4 types of Armor \nitems have a basic option, \nand those at Magic or higher \ngrade also have bonus options \nthat are randomly determined.",
+  "tr": "[CONSEJO 26]\nLas armas y 4 tipos de\narmadura tienen una opción\nbasica, y los de grado\nMagico o mayor tienen\nopciones extra al azar.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 27]\nEquipment basic option: \nWeapons - Attack,  helmets - HP, \nArmor - Defense, Gloves - SP, \nShoes - Skill Damage\nBonus options: Attack Strength, \nHP, Defense, SP, Skill Damage, \nCritical Damage ",
+  "tr": "[CONSEJO 27]\nOpción basica del equipo: \nArmas - Ataque, cascos - HP, \nArmadura - Defensa, Guantes - SP,\nBotas - Daño de habilidad\nOpciones extra: Fuerza de ataque,\nHP, Defensa, SP, Daño habilidad,\nDaño critico ",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 28]\nYou can decide whether or not\nto perform Sub quests.\n\nSub quests provide various \nrewards including Forging \nStones and Equipment\nat various grades.",
+  "tr": "[CONSEJO 28]\nTu decides si haces\nmisiones secundarias.\n\nLas misiones secundarias\ndan premios como piedras\nde forja y equipo de\nvarios grados.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 29]\nMost quest descriptions \ninclude the information about\nthe quest maps.\n\nYou can use the information \nto locate your quest place\nin the World map.",
+  "tr": "[CONSEJO 29]\nCasi todas las\nmisiones indican en\nque mapas se hacen.\n\nUsa esa información\npara ubicar el lugar\nen el mapa del mundo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 30]\nSub quests can be abandoned at \nany point of time, but their \nquest items are deleted at the \nsame time.\nAbandoned Sub quests can be \naccepted again when you change \nyour mind.",
+  "tr": "[CONSEJO 30]\nPuedes abandonar\nmisiones secundarias en\ncualquier momento, pero\nsus objetos de misión\nse borran. Puedes\nvolver a aceptarlas si\ncambias de opinión.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 31]\nGo to Main Menu > System > \nNETWORK to connect to the \nnetwork.\n\nIn the network, you can enjoy\na variety of events anytime.",
+  "tr": "[CONSEJO 31]\nVe a Menú principal\n> Sistema > RED para\nconectarte a la red.\n\nEn la red puedes disfrutar\nde muchos eventos.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 32]\nUse the Menu button to quickly \naccess the K Shop.",
+  "tr": "[CONSEJO 32]\nUsa el botón Menú para\nir rápido a la tienda K.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 33]\nK is a Cash currency\nrequired to buy\nCash items.\n\nSome Cash items may require\nreal money for purchase.",
+  "tr": "[CONSEJO 33]\nK es la moneda\npremium para comprar\nobjetos de pago.\n\nAlgunos pueden\nrequerir dinero real.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 34]\nUse links in the Event \nto receive free K \n     (Cash currency). \n\nEnjoy!",
+  "tr": "[CONSEJO 34]\nUsa los enlaces del evento \npara recibir K gratis \n     (moneda premium). \n\nDisfrutalo!",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 35]\nUsers that attempt to modify \nthe game program are subject \nto character data removal \nwithout a warning.",
+  "tr": "[CONSEJO 35]\nQuien intente modificar\nel programa del juego\npuede perder sus datos\nde personaje sin aviso.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 36]\nSpecial Potions from K Shop\ntakes effect until exiting \nthe game.",
+  "tr": "[CONSEJO 36]\nLas pociones especiales\nde la tienda K duran\nhasta salir del juego.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 37]\nWhen failing on refine using \nMediocre Forging Stone, the \ntarget equipment is destroyed.\nBut with Superior Forging Stone,\nequipment never gets destroyed \nupon fail.",
+  "tr": "[CONSEJO 37]\nSi falla un refinado con\npiedra de forja comun, el\nequipo se destruye. Con\npiedra de forja superior,\nel equipo nunca se\ndestruye al fallar.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 38]\nEquipment becomes more radiant\nas refind success rate increases.\nA special bonus option is added \nto an item at Refine Level 7, \nand then 15. The bonus option \ntype and figure  \nare determined randomly.",
+  "tr": "[CONSEJO 38]\nEl equipo brilla mas a\nmedida que sube su refinado.\nSe agrega una opción extra\nespecial en el nivel de\nrefinado 7 y luego en el 15.\nEl tipo y valor de la opción\nse deciden al azar.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 39]\nMediocre Refine is available \nonly up to Refine Level 15. \nTo refine further, you have to \nuse Superior Forging Stones \nthat safeguard\nEquipment from destruction.",
+  "tr": "[CONSEJO 39]\nEl refinado comun solo\nllega hasta el nivel 15.\nPara seguir, debes usar\npiedras de forja\nsuperiores que protegen el\nequipo de la destrucción.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 40]\nSkill Potions from K Shop\nrestore SP as well as\nreset the cooldown time\nof the corresponding skills.",
+  "tr": "[CONSEJO 40]\nLas pociones de habilidad\nde la tienda K restauran\nSP y reinician la recarga\nde las habilidades.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 41]\nBuy K Shop items in a bundle\nand save your K. \n\nSome items may be purchasable\nin singles or bundles only.)",
+  "tr": "[CONSEJO 41]\nCompra objetos de la tienda\nK en lote y ahorra K.\n\nAlgunos objetos solo se\nvenden sueltos o en lote.)",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 42]\nActive skills have a chance of \ncausing an Abnormal Status \neffect. \n\nChoose skills according to your \ncombat situation to maximize\ntheir Abnormal Status effects.",
+  "tr": "[CONSEJO 42]\nLas habilidades\nactivas pueden causar\nestados alterados.\n\nElige tus habilidades según\nel combate para aprovechar\nsus estados alterados.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 43]\nAbnormal Status is composed \nof Stun, Contagion, Blind, \nPoison, Slow, Burn, Freeze, \nElectrocution, and Petrifaction.",
+  "tr": "[CONSEJO 43]\nEstados alterados: aturdir,\ncontagio, ceguera, veneno,\nlentitud, quemadura, congelar,\nelectrocución y petrificación.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 44]\nActive skills, not your normal \nattack, have a chance of \ncausing an Abnormal Status \neffect to their targets.\nTo increase their chance,\nyou must increase the level \nof Passive skills.",
+  "tr": "[CONSEJO 44]\nLas habilidades activas, no\nel ataque normal, pueden\ncausar estados alterados a\nsus objetivos. Para\naumentar la probabilidad,\nsube el nivel de las\nhabilidades pasivas.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 45]\nItem Merchant: Sells and buys \ngeneral items.\nEquipment Merchant: Sells and \nbuys Mediocre Equipment items.\nStorekeeper: Enables to access \nyour account storage.\nBlacksmith: Refine, equip Orbs ",
+  "tr": "[CONSEJO 45]\nVend. objetos: compra y vende\nobjetos generales.\nVend. equipo: compra y vende\nequipo comun.\nTendero: da acceso a tu\nalmacen de cuenta.\nHerrero: refina, equipa orbes",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 46]\nEvery village has a portal \nstone. Save your point to\nthe portal stone to return \nanytime using a teleport \nscroll.\n(Cannot teleport during \ncertain quests.)",
+  "tr": "[CONSEJO 46]\nCada pueblo tiene una piedra\nportal. Guarda tu punto en\nella para volver cuando\nquieras con un pergamino de\nteletransporte. (No funciona\nen ciertas misiones.)\n ",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 47]\nUpon entering a Boss room, a \npop-up window appears alerting \nyou of the important battle as \nyour point is saved \nautomatically.",
+  "tr": "[CONSEJO 47]\nAl entrar a la sala\nde un jefe aparece un\naviso de la batalla\nimportante y tu punto\nse guarda solo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 48]\nElite monsters radiate light\nfor easy recognition and they \nare superior to the normal.\n\nElite monsters drop an \nEquipment item at a 100% rate.",
+  "tr": "[CONSEJO 48]\nLos monstruos elite brillan\npara reconocerlos y son mas\nfuertes que los normales.\n\nLos elite sueltan\nequipo al 100%.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 49]\nMediocre Artifact: Rare,Magic\nSuperior Artifact: Magic,Epic\nSupreme Artifact: Epic, Legend\nSpecial Artifact: Growth Weapon\nArtifact Box generate a random \nEquipment item at a grade \ndescribed above.",
+  "tr": "[CONSEJO 49]\nArt. comun: Raro, Magico\nArt. superior: Magico,\nEpico Art. supremo: Epico,\nLeyenda Art. especial: Arma\nCrecimiento La caja de\nartefacto da un equipo al\nazar del grado indicado.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 50]\nBags can be purchased up to 3 \nfor each character.\n\nEach bag has a set of 18 slots,\nallowing a character to have\nup to 72 inventory slots.\n(Account storage not included)",
+  "tr": "[CONSEJO 50]\nCada personaje puede\ncomprar hasta 3 bolsas.\n\nCada bolsa tiene 18\nespacios, hasta 72\nespacios de inventario.\n(Sin contar el almacen)",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 51]\nYou can restore items that are\ndestroyed while being refined \nwith Mediocre Forging Stone.\n\nRestoring an item, however, \ncosts a certain amount of gold.",
+  "tr": "[CONSEJO 51]\nPuedes restaurar objetos\ndestruidos al refinar con\npiedra de forja comun.\n\nPero restaurar un objeto\ncuesta algo de oro.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 52]\nYour account storage can be \nshared by all your 3 characters.\n\nIn the beginning, however, only \na limited number of slots is \navailable and you can unlock \nthe rest by making payments.",
+  "tr": "[CONSEJO 52]\nTus 3 personajes comparten\nel almacen de cuenta.\n\nAl principio solo\nhay pocas ranuras y\npuedes desbloquear\nel resto pagando.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 53]\nTypes of Ranking\n1. Max Damage\n2. Kills (Single/Network)\n3. Refine\n4. ACE.D\n5. ABY.D\n6. Event",
+  "tr": "[CONSEJO 53]\nTipos de ranking\n1. Daño maximo\n2. Bajas (Individual/Red)\n3. Refinado\n4. ACE.D\n5. ABY.D\n6. Evento",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 54]\nEvents are always available\nto reward highest rankers \nwith various prizes.\n\nChallenge to your highest \nscore today.",
+  "tr": "[CONSEJO 54]\nSiempre hay eventos\ncon premios para los\nmejores del ranking.\n\nSupera tu mejor\npuntaje hoy.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 55]\nGold, K, Quest, and Cash \nitems cannot be traded or \ngifted.\n(Mediocre and Equipment \nitems not included)",
+  "tr": "[CONSEJO 55]\nEl oro, K, objetos de\nmisión y de pago no se\npueden intercambiar ni\nregalar. (Salvo objetos\ncomunes y equipo)",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 56]\nOnly the following types of \nitem can be registered to \nthe Trading Post:\nMediocre Potion, Mediocre \nForging Stone, Return Scroll, \nPure Orb, and Equipment.",
+  "tr": "[CONSEJO 56]\nSolo estos objetos se\npueden registrar en el\nMercado: poción comun,\npiedra de forja comun,\npergamino de regreso,\norbe puro y equipo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 57]\nUp to 18 items per account\ncan be registered to the \nTrading Post at a time.\nRegistered items expire \nafter a set period.\nYou can delete registered \nitems anytime in MY INFO.",
+  "tr": "[CONSEJO 57]\nPuedes registrar hasta\n18 objetos por cuenta\nen el Mercado a la vez.\nLos objetos registrados\nvencen tras un tiempo.\nPuedes borrarlos cuando\nquieras en MY INFO.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 58]\nAce Dungeon is a network \ndungeon that contains countless \nitems hidden everywhere.\n\nExplore the dungeon today and \ndiscover amazing items that are \nnot available in anywhere else.",
+  "tr": "[CONSEJO 58]\nLa Mazmorra As es una\nmazmorra de red con\nincontables objetos ocultos.\n\nExplorala hoy y descubre\nobjetos asombrosos que no\nhay en ningún otro lugar.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 59]\nAce Dungeon requires an \nadmission ticket to enter, \nand the ticket is available \nto buy with K.",
+  "tr": "[CONSEJO 59]\nPara entrar a la\nMazmorra As\nnecesitas un boleto,\nque se compra con K.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 60]\nSome Ace Dungeon admission \ntickets come with bonuses.\n\nThose tickets increase your \nitem drop rate, Attack \nStrength, Defense, or HP at \nan additional charge.",
+  "tr": "[CONSEJO 60]\nAlgunos boletos de la\nMazmorra As traen bonos.\n\nAumentan la caida de\nobjetos, la Fuerza de\nataque, la Defensa o el\nHP con un costo extra.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 61]\nAce Dungeon has a secret \nchamber filled with riches \nand treasures. Defeat Ace Dungeon \nboss 5 times and enter in \nfirst-come, first-served basis or \nwith an admission ticket. You may \nobtain mysterious items.",
+  "tr": "[CONSEJO 61]\nLa Mazmorra As tiene una\ncamara secreta llena de\nriquezas y tesoros. Vence\nal jefe 5 veces y entra\npor orden de llegada o con\nboleto. Puedes obtener\nobjetos misteriosos.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 62]\nThe rarest Unique items\nare available\nonly in Ace Dungeon.\n\nExplore the dungeon today.\nYou can be the lucky one.",
+  "tr": "[CONSEJO 62]\nLos objetos Únicos\nmas raros solo están\nen la Mazmorra As.\n\nExplorala hoy. Puedes\nser el afortunado.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 63]\nAce Dungeon opens free of charge\nbetween 7 a.m. and 8 a.m. daily.\nTo enter in any other time or \nenter more than once in the free \nhour, you must use an admission \nticket.",
+  "tr": "[CONSEJO 63]\nLa Mazmorra As es gratis\ncada día de 7 a.m. a 8\na.m. Para entrar a otra\nhora o mas de una vez en\nla hora gratis, debes usar\nun boleto de entrada.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 64]\nAce Dungeon Pass (1 Day)\nallows you to enter Ace Dungeon \nanytime and as many times as you \nwant for 24 hours after its use.",
+  "tr": "[CONSEJO 64]\nEl Pase As (1 día) permite\nentrar a la Mazmorra As cuando\nquieras y las veces que quieras\ndurante 24 horas tras usarlo.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 65]\nIn Abyss Dungeon, you will wager \nyour Equipment items on to your \nvictory.\nWhen you successfully clear the \ndungeon, you will be given\nrewards that can guarantee \nyour unlimited growth.",
+  "tr": "[CONSEJO 65]\nEn la Mazmorra Abismo\napuestas tu equipo a\ntu victoria. Si\nsuperas la mazmorra,\nrecibiras premios que\naseguran tu\ncrecimiento ilimitado.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 66]\nOnly Equipment items can be\nregistered to Abyss Dungeon,\nand they are destroyed when \nyou fail to clear the dungeon.\nDestroyed items can be restored\nimmediately.",
+  "tr": "[CONSEJO 66]\nSolo se puede registrar\nequipo en la Mazmorra\nAbismo, y se destruye si\nno la superas. Los objetos\ndestruidos se pueden\nrestaurar al instante.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 67]\nAbyss Dungeon opens free of \ncharge between 8 a.m. and 9 \na.m. daily. To enter in any \nother time or enter more than \nonce in the free hour, you must \nuse an admission ticket.",
+  "tr": "[CONSEJO 67]\nLa Mazmorra Abismo es\ngratis cada día de 8 a.m.\na 9 a.m. Para entrar a\notra hora o mas de una vez\nen la hora gratis, debes\nusar un boleto de entrada.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 68]\nWhen you use the same Equipment \nitem to clear Abyss Dungeon \nmultiple times, you will become \nrestricted from entering the \ndungeon for the day.",
+  "tr": "[CONSEJO 68]\nSi usas el mismo equipo\npara superar la Mazmorra\nAbismo varias veces, no\npodras entrar a la\nmazmorra el resto del día.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 69]\nAbyss Dungeon consists of \nmultiple rounds. Upon entering \nthe dungeon, you will be given \na number of points and \nassigned to a round depending \non the Equipment item that \nyou register.",
+  "tr": "[CONSEJO 69]\nLa Mazmorra Abismo\ntiene varias\nrondas. Al entrar\nrecibes puntos y se\nte asigna una ronda\nsegún el equipo que\nregistres.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 70]\nSome Abyss Dungeon admission \ntickets give additional \nStarting Points.\nThe additional Starting Points \nvary from 3 to 36 depending on\nthe grade of the tickets.",
+  "tr": "[CONSEJO 70]\nAlgunos boletos de\nla Mazmorra Abismo\ndan puntos iniciales\nextra. Van de 3 a 36\nsegún el grado del\nboleto.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 71]\nAbyss Dungeon consists of\nthe following 3 zones.\n1. Enchant Zone \n2. Value Zone\n3. Grow Zone\nEach zone gives a different \nreward.",
+  "tr": "[CONSEJO 71]\nLa Mazmorra Abismo tiene\nestas 3 zonas.\n1. Zona de Encanto \n2. Zona de Valor\n3. Zona de Crecer\nCada zona da un premio \ndistinto.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 72]\nEnchant Zone Reward\n\nExtends Max refines by 1. If \nthe equipment is at\n16 or higher refine Level, \nonly Superior refine \nis allowed.",
+  "tr": "[CONSEJO 72]\nPremio de la Zona de Encanto\n\nAmplia en 1 el refinado\nmaximo. Si el equipo\ntiene refinado 16 o\nmas, solo se permite el\nrefinado superior.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 73]\nGrowth items' capped level \nis 99, but their growth is \nlimited to level 10 in the \nbeginning.\nPlay in the Grow Zone of \nAbyss Dungeon to unlock \nthe level cap.",
+  "tr": "[CONSEJO 73]\nEl nivel maximo de los\nobjetos de Crecimiento es\n99, pero al principio solo\nllegan al nivel 10. Juega\nen la Zona de Crecer de la\nMazmorra Abismo para\ndesbloquear el limite.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 74]\nAce and Abyss Dungeons have \na chance of generating Cash \nitems that usually require K \nfor the purchase. Play in the \nNetwork Dungeons and have a \nchance to receive free Cash \nitems.",
+  "tr": "[CONSEJO 74]\nLas mazmorras As y\nAbismo pueden generar\nobjetos de pago que\nnormalmente cuestan K.\nJuega en las mazmorras\nde red y gana objetos\nde pago gratis.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 75]\n       <Ranking Type>\n1. Max Damage\n2. Accumulative Monster Kills\n3. Max Refines\n4. Ace Dungeon Clear Count\n5. Abyss Dungeon Clear Count\n6. Event Ranking",
+  "tr": "[CONSEJO 75]\n       <Tipo de ranking>\n1. Daño maximo\n2. Monstruos vencidos\n3. Refinado maximo\n4. Mazmorra As superada\n5. Mazmorra Abismo superada\n6. Ranking de evento",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 76]\nYou have to register to a \nranking system to check \nyour ranking.",
+  "tr": "[CONSEJO 76]\nDebes registrarte\nen el ranking para\nver tu posición.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 77]\nGift Box consists of 24 slots.\nWhen they are full, no more \ngift can be received.\n\nMake sure to keep at least \n1 slot empty in order to \nreceive a new gift.",
+  "tr": "[CONSEJO 77]\nLa caja de regalos tiene\n24 espacios. Si se llena,\nno recibiras mas regalos.\n\nDeja al menos 1 espacio\nlibre para recibir\nregalos nuevos.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 78]\nFatal Strike is your chance \nof finishing a monster with \na single blow. When it \nactivates, the cooldown time \nof your HP, SP, and skills \nresets instantly.",
+  "tr": "[CONSEJO 78]\nEl Golpe fatal es la\nprobabilidad de acabar con\nun monstruo de un golpe.\nAl activarse, la recarga\nde HP, SP y habilidades se\nreinicia al instante.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 79]\nThe Fatal Strike chance is \nfixed and can be increased \nonly with Cash Potion items.",
+  "tr": "[CONSEJO 79]\nLa probabilidad de Golpe\nfatal es fija y solo sube\ncon pociones de pago.",
+  "max": 990,
+  "w": 34
+ },
+ {
+  "en": "[TIP 80]\nAccumulative Damage increases \nyour damage by % each time\nyou achieve 5 combos.\n\nThe more combos you do,\nthe higher the damage percent.",
+  "tr": "[CONSEJO 80]\nEl Daño acumulativo\nsube tu daño en % cada\nvez que haces 5 combos.\n\nMientras mas combos hagas,\nmayor sera el porcentaje.",
+  "max": 990,
+  "w": 34
+ }
+]

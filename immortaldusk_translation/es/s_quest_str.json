@@ -1,0 +1,2846 @@
+[
+ {
+  "en": "Once every 20 years when the Sacrifice takes place, grains grow scarce and expensive",
+  "tr": "Una vez cada 20 inviernos, cuando se realiza el Sacrificio, los granos escasean y se encarecen",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "as most of them are offered to Creator Arune.",
+  "tr": "porque la mayoría se ofrece al Creador Arune.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Many people have to go days without food and some die before the Sacrifice ends.",
+  "tr": "Mucha gente pasa días sin comer y algunos mueren antes de que termine el Sacrificio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I haven't eaten for two days now.",
+  "tr": "Llevo dos días sin comer.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Some travelers told me the Mush2 sap is edible, even sweet.",
+  "tr": "Unos viajeros me dijeron que la savia de los Mush2 es comestible, incluso dulce.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Mor Mush2 live in the Saren Forest 2. Could you bring me 10 Sweet Juices from them?",
+  "tr": "Los Mush2 viven en el Bosque Saren 2. ¿Podrías traerme 10 Jugos dulces de ellos?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please hurry; I feel like I'm passing out. ",
+  "tr": "Por favor, apúrate; siento que me voy a desmayar. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I understand if you can't help me. I'll ask someone else.",
+  "tr": "Entiendo si no puedes ayudarme. Se lo pediré a otro.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Sweet Juice]\nYou have acquired the quest.",
+  "tr": "[Jugo dulce]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I hope the juice will keep me going at least for a few days.",
+  "tr": "Espero que el jugo me mantenga en pie al menos unos días.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now I can relieve my hunger pangs. Thank you. Please take this.",
+  "tr": "Ahora puedo calmar el hambre. Gracias. Toma esto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Sweet Juice]\nYou have finished the quest.\n- 5 HP Potions (S) obtained. -",
+  "tr": "[Jugo dulce]\nHas completado la misión.\n- Obtuviste 5 pociones de HP (S). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're an Academy student, judging by that uniform. Are you on your way to take the graduation test?",
+  "tr": "Eres estudiante de la Academia, por ese uniforme. ¿Vas camino a presentar la prueba de graduación?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This is great; I have a favor to ask of you. Recently my weapons have been in such high demand,",
+  "tr": "Qué bien; tengo un favor que pedirte. Últimamente mis armas han tenido tanta demanda",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I ran out of the materials more quickly than usual.",
+  "tr": "que me quedé sin materiales más rápido de lo normal.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've heard one of the graduation test objectives is to collect Garoys from Serpents",
+  "tr": "He oído que uno de los objetivos de la prueba de graduación es reunir Garoys de las Serpientes",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "that have infested the Saren Forest 3.",
+  "tr": "que han infestado el Bosque Saren 3.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Can you spare 10 Garoys for me? I'll pay you as best as I can.",
+  "tr": "¿Puedes darme 10 Garoys? Te pagaré lo mejor que pueda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. I really needed help to get them, as I can't leave my shop unattended.",
+  "tr": "Gracias. Realmente necesitaba ayuda para conseguirlos, porque no puedo dejar mi tienda sola.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're too busy taking the test. I understand.",
+  "tr": "Estás demasiado ocupado con la prueba. Lo entiendo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Demand and Supply]\nYou have acquired the quest.",
+  "tr": "[Oferta y demanda]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Garoys enhance the solidity of weapons.",
+  "tr": "Los Garoys aumentan la solidez de las armas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. This is more than I need to fulfill the orders I've received.",
+  "tr": "Gracias. Esto es más de lo que necesito para cumplir los pedidos que recibí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Demand and Supply]\nYou have finished the quest.\n- 5 SP Potions (S) obtained. -",
+  "tr": "[Oferta y demanda]\nHas completado la misión.\n- Obtuviste 5 pociones de SP (S). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My business booms during the Sacrifice, as people hoard things out of sheer panic;",
+  "tr": "Mi negocio florece durante el Sacrificio, porque la gente acumula cosas por puro pánico;",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "they're worried something may go wrong and they end up losing Solar forever.",
+  "tr": "les preocupa que algo salga mal y terminen perdiendo Solar para siempre.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've got so may things to store away that I have to build more storages than I already did.",
+  "tr": "Tengo tantas cosas que guardar que debo construir más depósitos de los que ya tengo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you mind helping me procure the building materials?",
+  "tr": "¿Te importaría ayudarme a conseguir los materiales de construcción?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can't leave my storage unattended.",
+  "tr": "No puedo dejar mi depósito sin vigilancia.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need Birrs from Serpents in the Saren Forest 4.",
+  "tr": "Necesito Birrs de las Serpientes del Bosque Saren 4.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I won't need them more than 15.",
+  "tr": "No necesitaré más de 15.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. Then I'll be counting on you.",
+  "tr": "Gracias. Entonces cuento contigo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If this is how it's going to be, fine. You're not welcome to use my storage from now on!",
+  "tr": "Si así van a ser las cosas, está bien. ¡Ya no eres bienvenido a usar mi depósito!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Storages]\nYou have acquired the quest.",
+  "tr": "[Depósitos]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't worry; Serpents aren't difficult to deal with.",
+  "tr": "Tranquilo; las Serpientes no son difíciles de enfrentar.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'd better start building storages right away. Please take this. Know that I'm giving you an extra because I want you to help me again sometimes.",
+  "tr": "Será mejor que empiece a construir depósitos de inmediato. Toma esto. Te doy uno extra porque quiero que me ayudes de nuevo alguna vez.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Storages]\nYou have finished the quest.\n- 5 Multi Potions (S) obtained. -",
+  "tr": "[Depósitos]\nHas completado la misión.\n- Obtuviste 5 pociones Multi (S). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "When is this hoarding craze going to end?",
+  "tr": "¿Cuándo terminará esta locura de acumular?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you for your help last time. I made some food with leftover Sweet Juice,",
+  "tr": "Gracias por tu ayuda la última vez. Preparé comida con el Jugo dulce que sobró",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "and it sold out quickly. So I want to try a new recipe: sweet and sour juice.",
+  "tr": "y se vendió enseguida. Así que quiero probar una receta nueva: jugo agridulce.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you help me procure the ingredients? It's impossible for me to hunt monsters, being dainty as I am.",
+  "tr": "¿Podrías ayudarme a conseguir los ingredientes? Me es imposible cazar monstruos, siendo tan delicado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'll appreciate if you bring me 10 Sour Juices from Mush2 in the Saren Forest 5.",
+  "tr": "Te agradecería que me trajeras 10 Jugos ácidos de los Mush2 del Bosque Saren 5.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. I'll let you taste my new juice before everyone else.",
+  "tr": "Gracias. Te dejaré probar mi nuevo jugo antes que a nadie.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm sorry if I imposed on your kindness.",
+  "tr": "Perdona si abusé de tu amabilidad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Sour Juice]\nYou have acquired the quest.",
+  "tr": "[Jugo ácido]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Sweet Juice was a big hit. Maybe I should try to sell sweet and sour juice this time.",
+  "tr": "El Jugo dulce fue un gran éxito. Quizás deba intentar vender jugo agridulce esta vez.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is this the Sour Juice? Eww, it smells pungent. I guess I shouldn't use too much of it.",
+  "tr": "¿Este es el Jugo ácido? Uf, huele fuerte. Supongo que no debo usar demasiado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Sour Juice]\nYou have finished the quest.\n- 2 Mediocre Forging Stones obtained. -",
+  "tr": "[Jugo ácido]\nHas completado la misión.\n- Obtuviste 2 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Give me a moment. I'm almost done blending the juices.",
+  "tr": "Dame un momento. Ya casi termino de mezclar los jugos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The recession is hitting the villagers hard.",
+  "tr": "La recesión golpea duro a los aldeanos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "More people want to repair their old gears rather than buy new ones.",
+  "tr": "Más gente quiere reparar su equipo viejo en lugar de comprar uno nuevo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I wish I knew this earlier because I wasted a fortune on constructing new weapons.",
+  "tr": "Ojalá lo hubiera sabido antes, porque gasté una fortuna en fabricar armas nuevas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you help me procure Barons? It's a repair material available to find in the Saren Forest 6.",
+  "tr": "¿Podrías ayudarme a conseguir Barons? Es un material de reparación que se encuentra en el Bosque Saren 6.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need only 10 Barons.",
+  "tr": "Solo necesito 10 Barons.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you for doing this for me. We all have to help each other when times are tough.",
+  "tr": "Gracias por hacer esto por mí. Todos debemos ayudarnos cuando los tiempos son duros.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Thrifty Customers]\nYou have acquired the quest.",
+  "tr": "[Clientes ahorrativos]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "As you know, Barons are available to find from Mush2 in the Saren Forest 6.",
+  "tr": "Como sabes, los Barons se encuentran en los Mush2 del Bosque Saren 6.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This is enough to repair at least a dozen gears, but I'd rather not have these Barons than the encroaching recession. ",
+  "tr": "Esto basta para reparar al menos una docena de equipos, pero preferiría no tener estos Barons y que no avanzara la recesión. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Thrifty Customers]\nYou have finished the quest.\n- 3 Mediocre Forging Stones obtained. -",
+  "tr": "[Clientes ahorrativos]\nHas completado la misión.\n- Obtuviste 3 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't hesitate to ask me if you have any question in regard to equipment.",
+  "tr": "No dudes en preguntarme si tienes alguna duda sobre equipamiento.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are you an Academy student? You can go outside freely, can you?",
+  "tr": "¿Eres estudiante de la Academia? Puedes salir libremente, ¿verdad?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need your help.",
+  "tr": "Necesito tu ayuda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My old parents are on their way to see me, but they're unable to get out of the Saren Forest 7 because of Trents.",
+  "tr": "Mis ancianos padres vienen a verme, pero no pueden salir del Bosque Saren 7 por culpa de los Trents.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you take care of the monsters for my parents?",
+  "tr": "¿Podrías encargarte de los monstruos por mis padres?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'll reward you handsomely. Please help.",
+  "tr": "Te recompensaré generosamente. Por favor, ayuda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. I can't wait to see my parents.",
+  "tr": "Gracias. No veo la hora de ver a mis padres.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I understand. I had a feeling that the monsters may be too strong for students like you.",
+  "tr": "Entiendo. Tenía la sensación de que los monstruos serían demasiado fuertes para estudiantes como tú.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[His Parents in Danger]\nYou have acquired the quest.",
+  "tr": "[Sus padres en peligro]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please hurry. Trents can hurt my parents anytime.",
+  "tr": "Por favor, apúrate. Los Trents pueden hacerles daño a mis padres en cualquier momento.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you so much. I hope my parents will be here soon. Please take this reward.",
+  "tr": "Muchas gracias. Espero que mis padres lleguen pronto. Toma esta recompensa.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[His Parents in Danger]\nYou have finished the quest.\n- 2 Life Orbs obtained. -",
+  "tr": "[Sus padres en peligro]\nHas completado la misión.\n- Obtuviste 2 orbes de vida. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My dear daughter is bed-ridden.",
+  "tr": "Mi querida hija está postrada en cama.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Her doctor doesn't think she can make it.",
+  "tr": "Su médico no cree que se recupere.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I was looking forward to visiting her today, but I'm held up by an emergency happened at work.",
+  "tr": "Esperaba visitarla hoy, pero me retiene una emergencia en el trabajo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you take on my work for me today? I can't miss any chance to see my daughter for whatever time she has left.",
+  "tr": "¿Podrías encargarte de mi trabajo hoy? No puedo perder ninguna oportunidad de ver a mi hija el tiempo que le quede.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What do you have to do, you asked?",
+  "tr": "¿Qué tienes que hacer, preguntas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Swims in the Eastern Aren Forest 6 are trying to sneak into our village while its shield has weakened during this season of the Sacrifice.",
+  "tr": "Los Swims del Bosque Aren Oriental 6 intentan colarse en nuestra aldea mientras su escudo se debilita en esta época del Sacrificio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "All you have to do is hunt 15 Swims.",
+  "tr": "Solo tienes que cazar 15 Swims.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can't wait to see my daughter. Thank you. I won't forget this.",
+  "tr": "No veo la hora de ver a mi hija. Gracias. No lo olvidaré.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you're not going to help me, why did you even bother to ask what you have to do?",
+  "tr": "Si no vas a ayudarme, ¿para qué te molestaste en preguntar qué tienes que hacer?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Father's Love]\nYou have acquired the quest.",
+  "tr": "[Amor de padre]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You should hurry; Swims can sneak in anytime.",
+  "tr": "Deberías apurarte; los Swims pueden colarse en cualquier momento.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're not hurt, are you? I'd feel bad if you were.",
+  "tr": "No estás herido, ¿verdad? Me sentiría mal si lo estuvieras.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Father's Love]\nYou have finished the quest.\n- 5 Multi Potions (M) obtained. -",
+  "tr": "[Amor de padre]\nHas completado la misión.\n- Obtuviste 5 pociones Multi (M). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Most people become lighter sleepers with age, but I've developed insomnia. You wouldn't know how miserable it is not to be able to sleep.",
+  "tr": "La mayoría se vuelve de sueño más ligero con la edad, pero a mí me dio insomnio. No sabes lo miserable que es no poder dormir.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Young man, could you be kind to help this poor old lady? Please bring me some Hibees.",
+  "tr": "Joven, ¿podrías ser amable y ayudar a esta pobre anciana? Tráeme unos Hibees.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My friend living next door said Hibee tea can help me sleep. Bring me 10 Hibees, will you?",
+  "tr": "Mi amiga de al lado dice que el té de Hibee puede ayudarme a dormir. Tráeme 10 Hibees, ¿sí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, will you? Thank you. You can find Hibees from Swims in the Eastern Aren Desert 6.",
+  "tr": "Ah, ¿lo harás? Gracias. Puedes encontrar Hibees en los Swims del Desierto Aren Oriental 6.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're heartless.",
+  "tr": "Qué desalmado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Insomnia]\nYou have acquired the quest.",
+  "tr": "[Insomnio]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I envy my friend for being able to sleep like a baby.",
+  "tr": "Envidio a mi amiga por poder dormir como un bebé.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is this the Hibee? Thank you, young man. ",
+  "tr": "¿Este es el Hibee? Gracias, joven. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Insomnia]\nYou have finished the quest.\n- 2 Mana Orb obtained. -",
+  "tr": "[Insomnio]\nHas completado la misión.\n- Obtuviste 2 orbes de maná. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I hope this will work.",
+  "tr": "Espero que esto funcione.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Your timing is impeccable! I was about to call you for help.",
+  "tr": "¡Llegas justo a tiempo! Estaba por llamarte para pedirte ayuda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What's with the long face? …I take that as you're not happy to see me. Well, I've got three missions to finish by the end of the day.",
+  "tr": "¿Por qué esa cara larga? …Supongo que no te alegra verme. Bueno, tengo tres misiones que terminar antes de que acabe el día.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Can you believe that? I can barely handle one mission a day. ",
+  "tr": "¿Puedes creerlo? Apenas puedo con una misión al día. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "First, I want you to go hunt Swims running rampant in the Eastern Aren Desert 7.",
+  "tr": "Primero, quiero que vayas a cazar los Swims que andan desbocados en el Desierto Aren Oriental 7.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hunt 10, then the rest will scatter naturally.",
+  "tr": "Caza 10 y el resto se dispersará solo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Can you really do this? You're good, unlike some other students I've met.",
+  "tr": "¿De verdad puedes hacerlo? Eres bueno, a diferencia de otros estudiantes que he conocido.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Come on, help me out here. I can't handle this by myself.",
+  "tr": "Vamos, ayúdame. No puedo con esto yo solo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Cleaning Monsters]\nYou have acquired the quest.",
+  "tr": "[Limpieza de monstruos]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you get the job done, I'll reward you handsomely.",
+  "tr": "Si terminas el trabajo, te recompensaré generosamente.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You never fail to impress me.",
+  "tr": "Nunca dejas de impresionarme.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Cleaning Monsters]\nYou have finished the quest.\n- 2 Bravery Orb obtained. -",
+  "tr": "[Limpieza de monstruos]\nHas completado la misión.\n- Obtuviste 2 orbes de valentía. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Since you're done with your job already, do you mind taking on one other mission?",
+  "tr": "Ya que terminaste tu trabajo, ¿te importaría aceptar otra misión?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm still not done with the one I'm doing.",
+  "tr": "Yo aún no termino la que estoy haciendo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You want to hear about it first, you said?",
+  "tr": "¿Dices que quieres oírla primero?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Well, it's not that different from your previous missions.",
+  "tr": "Bueno, no es muy distinta de tus misiones anteriores.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I want you to collect 10 Suses from Serpent2 in the Western Aren Desert 3. It sounds easy, doesn't it?",
+  "tr": "Quiero que reúnas 10 Suses de las Serpent2 del Desierto Aren Occidental 3. Suena fácil, ¿verdad?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Suses are necessary to build a shield during the Sacrifice.",
+  "tr": "Los Suses son necesarios para construir un escudo durante el Sacrificio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I knew you'd do this for me. Happy hunting!",
+  "tr": "Sabía que lo harías por mí. ¡Buena cacería!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're tired of hunting monsters. Isn't that right?",
+  "tr": "Estás cansado de cazar monstruos. ¿No es cierto?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Sacrifice]\nYou have acquired the quest.",
+  "tr": "[El Sacrificio]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Suses are necessary to perform the Sacrifice. Please bring them as soon as you can.",
+  "tr": "Los Suses son necesarios para realizar el Sacrificio. Por favor, tráelos lo antes posible.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've brought Suses. Thank you. They'll be used to perform the Sacrifice successfully.",
+  "tr": "Trajiste Suses. Gracias. Se usarán para realizar el Sacrificio con éxito.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Sacrifice]\nYou have finished the quest.\n- 3 Mediocre Forging Stones obtained. -",
+  "tr": "[El Sacrificio]\nHas completado la misión.\n- Obtuviste 3 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I realized I've been relying on you too much. Thank you for everything. You won't be needed anymore.",
+  "tr": "Me di cuenta de que he dependido demasiado de ti. Gracias por todo. Ya no te necesitaré.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The demand for weapons decreases significantly during the Sacrifice, forcing weapon makers like me to seek a different way to make money.",
+  "tr": "La demanda de armas baja mucho durante el Sacrificio, y armeros como yo debemos buscar otra forma de ganar dinero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I stayed up all night thinking what I should do about this business setback, and an idea came to me.",
+  "tr": "Pasé toda la noche pensando qué hacer con este revés del negocio, y se me ocurrió una idea.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Some monsters drop shiny beads in different colors.",
+  "tr": "Algunos monstruos sueltan cuentas brillantes de distintos colores.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can use them to make decorative weapons that can be used to decorate walls and shelves.",
+  "tr": "Puedo usarlas para hacer armas decorativas que sirven para adornar paredes y estantes.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How'd you like to be my partner for the business?",
+  "tr": "¿Te gustaría ser mi socio en el negocio?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you're interested, bring me 15 Red Beads from Shaper2 in the Western Aren Desert 5.",
+  "tr": "Si te interesa, tráeme 15 Cuentas rojas de los Shaper2 del Desierto Aren Occidental 5.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Welcome on board, partner.",
+  "tr": "Bienvenido a bordo, socio.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Only good businessmen can see a good opportunity to make money.",
+  "tr": "Solo los buenos empresarios ven una buena oportunidad de ganar dinero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[New Business Opportunity]\nYou have acquired the quest.",
+  "tr": "[Nueva oportunidad de negocio]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Look for shining beads while hunting Shaper2. You won't miss them.",
+  "tr": "Busca cuentas brillantes mientras cazas Shaper2. No se te pasarán.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good job. I'd better start carving them.",
+  "tr": "Buen trabajo. Será mejor que empiece a tallarlas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[New Business Opportunity]\nYou have finished the quest.\n- 2 Fatal Orb obtained. -",
+  "tr": "[Nueva oportunidad de negocio]\nHas completado la misión.\n- Obtuviste 2 orbes fatales. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This time I want Blue Beads. Red Beads alone are not good enough.",
+  "tr": "Esta vez quiero Cuentas azules. Las rojas solas no bastan.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Maybe I can sell Red Beads separately from the blue ones in the beginning, and then compound them",
+  "tr": "Quizás pueda vender las rojas separadas de las azules al principio, y luego combinarlas",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "into a new color if the business goes well. What do you think? ",
+  "tr": "en un color nuevo si el negocio va bien. ¿Qué opinas? ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've made a good choice. Please bring me 10 Blue Beads from Golem2 in the Western Aren Desert 5.",
+  "tr": "Elegiste bien. Tráeme 10 Cuentas azules de los Golem2 del Desierto Aren Occidental 5.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Why? What changed your mind? ",
+  "tr": "¿Por qué? ¿Qué te hizo cambiar de opinión? ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[New Business Opportunity 2]\nYou have acquired the quest.",
+  "tr": "[Nueva oportunidad de negocio 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I have a feeling that there are more colors of the bead than we think.",
+  "tr": "Tengo la sensación de que hay más colores de cuentas de lo que pensamos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good, you've brought Blue Beads. Please take this reward. ",
+  "tr": "Bien, trajiste Cuentas azules. Toma esta recompensa. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[New Business Opportunity 2]\nYou have finished the quest.\n- 2 Life Orbs obtained. -",
+  "tr": "[Nueva oportunidad de negocio 2]\nHas completado la misión.\n- Obtuviste 2 orbes de vida. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I wonder what color blue and red makes together… ",
+  "tr": "Me pregunto qué color resulta de mezclar azul y rojo… ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good news: the monster invasion was a blessing in disguise! You don't understand, do you? Okay, let me explain.",
+  "tr": "Buenas noticias: ¡la invasión de monstruos fue una bendición disfrazada! No entiendes, ¿verdad? Bien, déjame explicarte.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This rumor of monster invasion",
+  "tr": "Este rumor de invasión de monstruos",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "has caused a panic in the public. Now people are spending all their savings on buying weapons and armor",
+  "tr": "ha causado pánico entre la gente. Ahora gastan todos sus ahorros en comprar armas y armaduras",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "to protect themselves. In short, monsters are making me a fortune! …Here's my dilemma.",
+  "tr": "para protegerse. En resumen, ¡los monstruos me están haciendo una fortuna! …Este es mi dilema.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Since it happened so quickly, I didn't have time to procure enough materials.",
+  "tr": "Como todo pasó tan rápido, no tuve tiempo de conseguir suficientes materiales.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Can you please help? I need 10 Dented Scrap Irons from Shapers in the Western Aren Desert 4.",
+  "tr": "¿Puedes ayudarme? Necesito 10 Chatarras de hierro abolladas de los Shapers del Desierto Aren Occidental 4.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you do, I'll repay you handsomely.",
+  "tr": "Si lo haces, te pagaré generosamente.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. I'm going to milk this opportunity as best as I can!",
+  "tr": "Gracias. ¡Voy a sacarle el mayor provecho a esta oportunidad!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Well, then I'll have to procure them myself.",
+  "tr": "Bueno, entonces tendré que conseguirlas yo mismo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[A Blessing in Disguise]\nYou have acquired the quest.",
+  "tr": "[Una bendición disfrazada]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Shapers are strong. Be careful.",
+  "tr": "Los Shapers son fuertes. Ten cuidado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you for taking a load off my chest.",
+  "tr": "Gracias por quitarme un peso de encima.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[A Blessing in Disguise]\nYou have finished the quest.\n- 4 Mediocre Forging Stones obtained. -",
+  "tr": "[Una bendición disfrazada]\nHas completado la misión.\n- Obtuviste 4 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I believe I paid you more than generously last time. How'd you like to take on another job?",
+  "tr": "Creo que te pagué más que generosamente la última vez. ¿Te gustaría aceptar otro trabajo?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can't smelt the Scrap Iron pieces you brought. I tried, but I can't make them flat enough.",
+  "tr": "No puedo fundir los pedazos de Chatarra de hierro que trajiste. Lo intenté, pero no logro dejarlos lo bastante planos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I want to hire the Blacksmith for the job,",
+  "tr": "Quiero contratar al Herrero para el trabajo,",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "but I'm too busy receiving orders.",
+  "tr": "pero estoy demasiado ocupado atendiendo pedidos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please bring these Dented Scrap Irons and ask the Blacksmith to smelt them for me.",
+  "tr": "Por favor, lleva estas Chatarras de hierro abolladas y pídele al Herrero que las funda por mí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I already messaged him that you're coming.",
+  "tr": "Ya le avisé que vas para allá.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This is a simple delivery job. Why don't you want to do this? Are you not happy with the last payment I gave you?",
+  "tr": "Es un simple trabajo de entrega. ¿Por qué no quieres hacerlo? ¿No estás conforme con el último pago que te di?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Smelting Specialist]\nYou have acquired the quest.",
+  "tr": "[Especialista en fundición]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm running out of materials. Please bring my iron back as soon as possible.",
+  "tr": "Me estoy quedando sin materiales. Por favor, devuélveme mi hierro lo antes posible.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is this the iron the Equipment Merchant was talking about? Tell him I'll take good care of them.",
+  "tr": "¿Este es el hierro del que hablaba el Vendedor de equipo? Dile que lo cuidaré bien.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Smelting Specialist]\nYou have finished the quest.\n- 5 HP Potions (M) obtained. -",
+  "tr": "[Especialista en fundición]\nHas completado la misión.\n- Obtuviste 5 pociones de HP (M). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're always welcome to my shop.",
+  "tr": "Siempre eres bienvenido en mi tienda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Excuse me, are you also a mercenary? That makes you my senior. Please help me. I'm new to this job,",
+  "tr": "Disculpa, ¿también eres mercenario? Eso te hace mi superior. Por favor, ayúdame. Soy nuevo en este trabajo,",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "so it's taking me longer than I thought to finish my mission.",
+  "tr": "así que me está tomando más tiempo del que pensaba terminar mi misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "In fact, this is the very first mission I've got. If I fail it, I might not be hired ever again. Could you help me to finish it?",
+  "tr": "De hecho, esta es la primerísima misión que consigo. Si fallo, quizás nunca me vuelvan a contratar. ¿Podrías ayudarme a terminarla?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What's my mission, you asked?",
+  "tr": "¿Cuál es mi misión, preguntas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "It's to hunt 10 Snails in the Eastern Aren Desert 7.",
+  "tr": "Es cazar 10 Snails en el Desierto Aren Oriental 7.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you do that for me?",
+  "tr": "¿Podrías hacerlo por mí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "It was true that mercenaries band together. I'm happy to be one.",
+  "tr": "Era cierto que los mercenarios se unen. Estoy feliz de ser uno.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I was told mercenaries band together. I guess that's not true.",
+  "tr": "Me dijeron que los mercenarios se unen. Supongo que no es cierto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Rookie Helper]\nYou have acquired the quest.",
+  "tr": "[Ayuda al novato]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please remember to come back in time. I'll fail my mission if you're late.",
+  "tr": "Por favor, recuerda volver a tiempo. Fallaré mi misión si llegas tarde.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Wow, you came back so quickly! Thank you so much. I owe you one.",
+  "tr": "¡Vaya, volviste muy rápido! Muchas gracias. Te debo una.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Rookie Helper]\nYou have finished the quest.\n- 2 Protection Orbs obtained. -",
+  "tr": "[Ayuda al novato]\nHas completado la misión.\n- Obtuviste 2 orbes de protección. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you're not busy, could you help me out?",
+  "tr": "Si no estás ocupado, ¿podrías ayudarme?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You don't have to, but I'll be disappointed as your comrade mercenary.",
+  "tr": "No tienes que hacerlo, pero me decepcionaré como tu compañero mercenario.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, I'm sorry, I was side tracked.",
+  "tr": "Ah, perdón, me distraje.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My name is Conner and I'm an A Rank of the Seventh Sword Mercenary Guild.",
+  "tr": "Me llamo Conner y soy Rango A del Gremio mercenario de la Séptima Espada.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm waiting for my second party to come, but its advancement is interrupted by",
+  "tr": "Estoy esperando a mi segundo grupo, pero su avance está interrumpido por",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "a horde of monsters on the way.",
+  "tr": "una horda de monstruos en el camino.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I wish I could help them, but I'm too busy taking care of my own mission at this moment.",
+  "tr": "Me gustaría ayudarlos, pero estoy demasiado ocupado con mi propia misión en este momento.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'll appreciate if you take care of 15 Serpent4 in the Boren Cave 3. Will you?",
+  "tr": "Agradecería que te encargaras de 15 Serpent4 en la Cueva Boren 3. ¿Lo harás?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you, my friend. This is why I'm proud to be a mercenary.",
+  "tr": "Gracias, amigo. Por esto estoy orgulloso de ser mercenario.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "New mercenaries are no better than those selfish knights. Hmpf! ",
+  "tr": "Los mercenarios nuevos no son mejores que esos caballeros egoístas. ¡Hmpf! ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Comradeship]\nYou have acquired the quest.",
+  "tr": "[Compañerismo]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Without the second party, I can't move on to my next mission. I really need them to be here soon.",
+  "tr": "Sin el segundo grupo, no puedo pasar a mi próxima misión. Realmente necesito que lleguen pronto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now nothing can get in the way of the second party. ",
+  "tr": "Ahora nada puede estorbar al segundo grupo. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Comradeship]\nYou have finished the quest.\n- 4 Mediocre Forging Stones obtained. -",
+  "tr": "[Compañerismo]\nHas completado la misión.\n- Obtuviste 4 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My guild is quite famous.",
+  "tr": "Mi gremio es bastante famoso.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm in love with someone, but she won't give me a chance.",
+  "tr": "Estoy enamorado de alguien, pero ella no me da una oportunidad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I want to ask why, but I can't bring myself to confront her.",
+  "tr": "Quiero preguntarle por qué, pero no me atrevo a enfrentarla.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How can I change her mind?",
+  "tr": "¿Cómo puedo hacerla cambiar de opinión?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Kind adventurer, could you talk to her for me?",
+  "tr": "Amable aventurero, ¿podrías hablar con ella por mí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please ask her why she doesn't want to give me a chance.",
+  "tr": "Por favor, pregúntale por qué no quiere darme una oportunidad.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. I'll keep my fingers crossed.",
+  "tr": "Gracias. Cruzaré los dedos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I understand. I have no one but myself to blame. Sigh…",
+  "tr": "Entiendo. No tengo a nadie a quien culpar más que a mí mismo. Suspiro…",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Love Confession]\nYou have acquired the quest.",
+  "tr": "[Confesión de amor]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If I know why, I can try to change myself.",
+  "tr": "Si sé por qué, puedo intentar cambiar yo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Why won't I give him a chance, you asked? He's too timid for my taste.",
+  "tr": "¿Que por qué no le doy una oportunidad, preguntas? Es demasiado tímido para mi gusto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If he really wants me, I want him to do this. Though I doubt he can.",
+  "tr": "Si de verdad me quiere, quiero que haga esto. Aunque dudo que pueda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Love Confession]\nYou have finished the quest.\n- 5 SP Potions (M) obtained. -",
+  "tr": "[Confesión de amor]\nHas completado la misión.\n- Obtuviste 5 pociones de SP (M). -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "She thinks I'm too timid… She's right. ",
+  "tr": "Ella cree que soy demasiado tímido… Tiene razón. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "There's no way I can do this. I can't! Gosh, I'm a pathetic coward!",
+  "tr": "¡No hay forma de que pueda hacerlo! ¡No puedo! Caray, ¡soy un cobarde patético!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "…But I don't want to lose her.",
+  "tr": "…Pero no quiero perderla.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you find the Clear Gem for me?",
+  "tr": "¿Podrías encontrar la Gema Clara para mí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You can find it in the Eastern Aren Desert.",
+  "tr": "La puedes encontrar en el Desierto Aren Oriental.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm sorry if I asked you too much. I hate myself for being such a coward...",
+  "tr": "Perdona si te pedí demasiado. Me odio por ser tan cobarde...",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Love Confession 2]\nYou have acquired the quest.",
+  "tr": "[Confesión de amor 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You can find Clear Gem from Shapers in the east part of the desert.",
+  "tr": "Puedes encontrar la Gema Clara en los Shapers de la parte este del desierto.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This is the Clear Gem she wants. I can't thank you enough.",
+  "tr": "Esta es la Gema Clara que ella quiere. No sé cómo agradecerte.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Love Confession 2]\nYou have finished the quest.\n- 5 Mediocre Forging Stones obtained. -",
+  "tr": "[Confesión de amor 2]\nHas completado la misión.\n- Obtuviste 5 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm determined to change myself. I've learned nothing can change unless I change myself first.",
+  "tr": "Estoy decidido a cambiar. He aprendido que nada cambia si yo no cambio primero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You must be the S Rank mercenary everyone is talking about.",
+  "tr": "Debes de ser el mercenario de Rango S del que todos hablan.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "S Rank or not, you look too inexperienced to be part of our monster subjugation party.",
+  "tr": "Rango S o no, pareces demasiado inexperto para formar parte de nuestro grupo de exterminio de monstruos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you want to be a hero?",
+  "tr": "¿Quieres ser un héroe?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Show me you can clear some monsters before we step in and wipe them out.",
+  "tr": "Demuéstrame que puedes eliminar algunos monstruos antes de que intervengamos y los aniquilemos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you do this, I'll put in a good word with my superiors for you. Are you interested? ",
+  "tr": "Si lo haces, hablaré bien de ti con mis superiores. ¿Te interesa? ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "That's the spirit! Go to the Western Aren Desert 4 and hunt 10 Swings.",
+  "tr": "¡Ese es el espíritu! Ve al Desierto Aren Occidental 4 y caza 10 Swings.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're not as brave as I've heard. I'm disappointed. ",
+  "tr": "No eres tan valiente como dicen. Me decepcionas. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Be Ambitious]\nYou have acquired the quest.",
+  "tr": "[Sé ambicioso]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'll be getting ready to report while you're gone.",
+  "tr": "Me prepararé para informar mientras no estás.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Nice work. Swings must have been too easy for you.",
+  "tr": "Buen trabajo. Los Swings deben de haberte resultado muy fáciles.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Be Ambitious]\nYou have finished the quest.\n- 2 Raging Orbs obtained. -",
+  "tr": "[Sé ambicioso]\nHas completado la misión.\n- Obtuviste 2 orbes de furia. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'll report your accomplishment to my superiors.",
+  "tr": "Informaré de tu logro a mis superiores.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "They'll thank you for your contribution to keep Runo safe.",
+  "tr": "Te agradecerán tu contribución para mantener a salvo a Runo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But I don't think this alone can't impress them much. Why don't you try one more mission just to be on the safe side?",
+  "tr": "Pero creo que esto solo no los impresionará mucho. ¿Por qué no intentas una misión más, por si acaso?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Let's get some stronger monsters this time. The stronger monsters, the more impressive you'll look.",
+  "tr": "Busquemos monstruos más fuertes esta vez. Cuanto más fuertes, más impresionante te verás.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How about Golem3? Recently their number has been increasing rapidly in the Western Aren Desert 2.",
+  "tr": "¿Qué tal los Golem3? Últimamente su número ha aumentado rápidamente en el Desierto Aren Occidental 2.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Golem3 are stronger than the normal Golems, and therefore they're more difficult.",
+  "tr": "Los Golem3 son más fuertes que los Golems normales y, por eso, más difíciles.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you take care of them, it'll also boost up the morale of our soldiers.",
+  "tr": "Si te encargas de ellos, también subirás la moral de nuestros soldados.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Can you hunt 10 Golem3?",
+  "tr": "¿Puedes cazar 10 Golem3?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Why do you want to give up now? You're so close to become the national hero.",
+  "tr": "¿Por qué quieres rendirte ahora? Estás tan cerca de ser el héroe nacional.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Be Ambitious 2]\nYou have acquired the quest.",
+  "tr": "[Sé ambicioso 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We need to understand how Golem3 are multiplying so quickly.",
+  "tr": "Necesitamos entender cómo se multiplican tan rápido los Golem3.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "There's a reason why you're ranked S. Thank you for boosting up our soldiers' morale.",
+  "tr": "Hay una razón por la que eres Rango S. Gracias por subir la moral de nuestros soldados.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Be Ambitious 2]\nYou have finished the quest.\n- 2 Fatal Orbs obtained. -",
+  "tr": "[Sé ambicioso 2]\nHas completado la misión.\n- Obtuviste 2 orbes fatales. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'd better go report your accomplishments to my superiors.",
+  "tr": "Será mejor que vaya a informar tus logros a mis superiores.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The last mission cost us dearly. Only a few of us were able to get to Eden before we're killed.",
+  "tr": "La última misión nos costó caro. Solo unos pocos logramos llegar a Eden antes de que nos mataran.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We shouldn't have underestimated the enemy.",
+  "tr": "No debimos subestimar al enemigo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If we didn't, most Leoma Mercenaries would be still alive… Who was our enemy, you asked?",
+  "tr": "Si no lo hubiéramos hecho, la mayoría de los Mercenarios Leoma seguirían vivos… ¿Quién era nuestro enemigo, preguntas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Shapers. It pains me to even speak of their name. ",
+  "tr": "Shapers. Me duele hasta decir su nombre. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "They're stronger than any monsters we've dealt with.",
+  "tr": "Son más fuertes que cualquier monstruo con el que hemos tratado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We're commissioned to kill 20, but most of us were eliminated by the time we killed 5.",
+  "tr": "Nos encargaron matar 20, pero la mayoría fue eliminada cuando habíamos matado 5.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you take care of the rest 15 for us? They're in the Northern Aren Desert 2.",
+  "tr": "¿Podrías encargarte de los 15 restantes por nosotros? Están en el Desierto Aren Septentrional 2.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please, save us Leoma Mercenaries.",
+  "tr": "Por favor, salva a los Mercenarios Leoma.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. Don't strain yourself.",
+  "tr": "Gracias. No te esfuerces demasiado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "They're too handful for you too, huh?",
+  "tr": "Son demasiado para ti también, ¿eh?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Leoma Mercenaries]\nYou have acquired the quest.",
+  "tr": "[Mercenarios Leoma]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Arm to the teeth before you take off.",
+  "tr": "Ármate hasta los dientes antes de partir.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are you serious? Wow, you're amazing! Our Rank As couldn't kill a Shaper in a party of 3.",
+  "tr": "¿En serio? ¡Vaya, eres increíble! Nuestros Rango A no pudieron matar a un Shaper en un grupo de 3.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Leoma Mercenaries]\nYou have finished the quest.\n- 5 Mediocre Forging Stones obtained. -",
+  "tr": "[Mercenarios Leoma]\nHas completado la misión.\n- Obtuviste 5 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've saved Leoma Mercenaries.",
+  "tr": "Has salvado a los Mercenarios Leoma.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are you a mercenary? Please help me. I'm hungry.",
+  "tr": "¿Eres mercenario? Por favor, ayúdame. Tengo hambre.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Around this time I was able to get some fruits and nuts outside the village, but Mom said there are too many monsters this year.",
+  "tr": "Por esta época solía conseguir frutas y nueces fuera de la aldea, pero mamá dice que hay demasiados monstruos últimamente.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I haven't eaten anything for days.",
+  "tr": "No he comido nada en días.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you bring me food? I don't care how it tastes, as long as it fills me.",
+  "tr": "¿Podrías traerme comida? No me importa a qué sepa, mientras me llene.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Really? What do I want to eat? Umm… I can't think…",
+  "tr": "¿En serio? ¿Qué quiero comer? Mmm… No se me ocurre…",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Wait, do you know Evil Serpents in the Boren Cave 17? They drop Fruits ",
+  "tr": "Espera, ¿conoces a las Serpientes malignas de la Cueva Boren 17? Sueltan Frutas",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "and people say they taste delicious. Could you bring me 10 Fruits?",
+  "tr": "y dicen que saben deliciosas. ¿Podrías traerme 10 Frutas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You're mean. Piff!",
+  "tr": "Qué malo. ¡Piff!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Hungry Child]\nYou have acquired the quest.",
+  "tr": "[Niño hambriento]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I wonder how the Fruit tastes like…",
+  "tr": "Me pregunto a qué sabrá la Fruta…",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is this the Fruit? Whoa, it's so pretty I don't want to eat… Oh well, I have ten; eating one won't hurt.",
+  "tr": "¿Esta es la Fruta? Uy, es tan bonita que no quiero comerla… Bueno, tengo diez; comer una no hará daño.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Hungry Child]\nYou have finished the quest.\n- 6 Mediocre Forging Stones obtained. -",
+  "tr": "[Niño hambriento]\nHas completado la misión.\n- Obtuviste 6 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This Fruit is really delicious. Do you want one?",
+  "tr": "Esta Fruta es realmente deliciosa. ¿Quieres una?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "It's been 40 years since my son was killed.",
+  "tr": "Han pasado 40 inviernos desde que mataron a mi hijo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I caught an illness. My son left the house saying that he'd bring me a cure.",
+  "tr": "Caí enferma. Mi hijo salió de casa diciendo que me traería una cura.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "That was the last time I ever saw him. He was killed by Golems. ",
+  "tr": "Esa fue la última vez que lo vi. Lo mataron los Golems. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I tried everything in my power to revenge his death, but I failed every time.",
+  "tr": "Hice todo lo que pude para vengar su muerte, pero fracasé cada vez.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now I'm weak and old. Young warrior, could you revenge my son's death for me?",
+  "tr": "Ahora estoy débil y vieja. Joven guerrero, ¿podrías vengar la muerte de mi hijo por mí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. Please hunt 10 Golems.",
+  "tr": "Gracias. Por favor, caza 10 Golems.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you're not going to help me, why did you make me talk?",
+  "tr": "Si no vas a ayudarme, ¿para qué me hiciste hablar?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[40-year-old Score]\nYou have acquired the quest.",
+  "tr": "[Venganza de 40 inviernos]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Golems are in the Northern Aren Desert 1.",
+  "tr": "Los Golems están en el Desierto Aren Septentrional 1.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now I can die peacefully.",
+  "tr": "Ahora puedo morir en paz.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[40-year-old Score]\nYou have finished the quest.\n- 7 Mediocre Forging Stones obtained. -",
+  "tr": "[Venganza de 40 inviernos]\nHas completado la misión.\n- Obtuviste 7 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My son will thank you in Heaven.",
+  "tr": "Mi hijo te lo agradecerá en el Cielo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hey, I have remunerative information. Are you interested?",
+  "tr": "Oye, tengo información lucrativa. ¿Te interesa?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good! Now listen. ",
+  "tr": "¡Bien! Ahora escucha. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you know the cave in between Runo and Eden? Rumor has it that it's filled with piles of mysterious gemstones.",
+  "tr": "¿Conoces la cueva entre Runo y Eden? Se rumora que está llena de montones de gemas misteriosas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you can bring them to me, I can sell them to the highest bidder.",
+  "tr": "Si me las traes, puedo venderlas al mejor postor.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What do you say? Do you want to deal? If you do, I'll tell you what exactly you should bring.",
+  "tr": "¿Qué dices? ¿Quieres hacer el trato? Si es así, te diré exactamente qué debes traer.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Excellent choice! Now, bring me 10 Red Stones.",
+  "tr": "¡Excelente elección! Ahora, tráeme 10 Piedras rojas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Red Stones are dropped from Caper3 in the Boren Cave 10.",
+  "tr": "Las Piedras rojas las sueltan los Caper3 de la Cueva Boren 10.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You'll regret this.",
+  "tr": "Te arrepentirás.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Gold Mine]\nYou have acquired the quest.",
+  "tr": "[La mina de oro]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The cave is in the middle of the road to Runo. I assume you took that road to come here, so I won't explain further.",
+  "tr": "La cueva está a mitad del camino a Runo. Supongo que tomaste ese camino para venir, así que no explicaré más.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Wow, I can't believe they really exist! Hey partner, we're rich!",
+  "tr": "¡Vaya, no puedo creer que de verdad existan! ¡Oye socio, somos ricos!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Gold Mine]\nYou have finished the quest.\n- Level 33 Helmet Rooney obtained. -",
+  "tr": "[La mina de oro]\nHas completado la misión.\n- Obtuviste Casco Rooney de nivel 33. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've brought Red Stones, right?",
+  "tr": "Trajiste las Piedras rojas, ¿verdad?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "We have two more to get: Silver and Gold Stones.",
+  "tr": "Nos faltan dos más: las Piedras de plata y las de oro.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Let's get the Silver Stones first. They're dropped from Caper2 in the Boren Cave 12.",
+  "tr": "Consigamos primero las Piedras de plata. Las sueltan los Caper2 de la Cueva Boren 12.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need 10 like the last time.",
+  "tr": "Necesito 10, como la vez pasada.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What changed your mind? Together we can be rich! You have to think this through.",
+  "tr": "¿Qué te hizo cambiar de opinión? ¡Juntos podemos ser ricos! Piénsalo bien.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Gold Mine 2]\nYou have acquired the quest.",
+  "tr": "[La mina de oro 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How much I should charge for a Silver Stone?",
+  "tr": "¿Cuánto debería cobrar por una Piedra de plata?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good job. These are definitely more expensive than the red ones.",
+  "tr": "Buen trabajo. Estas definitivamente valen más que las rojas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Gold Mine 2]\nYou have finished the quest.\n- Level 33 Jacket Celenie obtained. -",
+  "tr": "[La mina de oro 2]\nHas completado la misión.\n- Obtuviste Chaqueta Celenie de nivel 33. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now, we have only Gold Stones left to get. Gold Stones. They even sound expensive, don't they?",
+  "tr": "Ahora solo nos faltan las Piedras de oro. Piedras de oro. Hasta suenan caras, ¿no?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Man, I can't wait to see how much money I can make with them!",
+  "tr": "¡Hombre, no veo la hora de ver cuánto dinero puedo hacer con ellas!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Gold Stones are dropped from Caper4 in the Boren Cave 14.",
+  "tr": "Las Piedras de oro las sueltan los Caper4 de la Cueva Boren 14.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I want Gold Stones more than the rest. Bring 15. Got it? ",
+  "tr": "Quiero las Piedras de oro más que las demás. Trae 15. ¿Entendido? ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Why do you want to quit now? Why?! ",
+  "tr": "¿Por qué quieres dejarlo ahora? ¡¿Por qué?! ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Gold Mine 3]\nYou have acquired the quest.",
+  "tr": "[La mina de oro 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hurry up. I think someone else has found out about the stones.",
+  "tr": "Apúrate. Creo que alguien más se enteró de las piedras.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Man, look at this glow! I can charge whatever I want for this stone.",
+  "tr": "¡Hombre, mira cómo brilla! Puedo cobrar lo que quiera por esta piedra.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please take this. I know it's more useful to you than to me. Thank you so much.",
+  "tr": "Por favor, toma esto. Sé que te sirve más a ti que a mí. Muchas gracias.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[The Gold Mine 3]\nYou have finished the quest.\n- Level 33 Gloves Tida obtained. -",
+  "tr": "[La mina de oro 3]\nHas completado la misión.\n- Obtuviste Guantes Tida de nivel 33. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If I get a hold of good information again, I'll let you know.",
+  "tr": "Si consigo buena información otra vez, te avisaré.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please help me! My son is stricken with a serious illness. ",
+  "tr": "¡Por favor, ayúdame! Mi hijo sufre una enfermedad grave. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "His doctor needs 10 Skeleton Bones and 10 Bat Eyeballs to cure my son, but there's no way ",
+  "tr": "Su médico necesita 10 Huesos de esqueleto y 10 Globos oculares de murciélago para curarlo, pero no hay forma de que",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can hunt those dreadful monsters. ",
+  "tr": "yo pueda cazar esos horribles monstruos. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'll give you these if you bring me the ingredients. ",
+  "tr": "Te daré esto si me traes los ingredientes. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, you can get me the Skeleton Bones first. Thank you so much! I can't be more grateful.",
+  "tr": "Ah, puedes traerme primero los Huesos de esqueleto. ¡Muchas gracias! No puedo estar más agradecida.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Skeleton Bones are dropped from Kelbers in the Boren Cave 17.",
+  "tr": "Los Huesos de esqueleto los sueltan los Kelbers de la Cueva Boren 17.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you don't like what I have, I'll give you everything else I have. Please help me.",
+  "tr": "Si no te gusta lo que tengo, te daré todo lo demás que tengo. Por favor, ayúdame.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Motherly Love]\nYou have acquired the quest.",
+  "tr": "[Amor de madre]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Please be careful. You're the only hope I have for my son.",
+  "tr": "Por favor, ten cuidado. Eres la única esperanza que tengo para mi hijo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you so much. I should go start boiling these bones. Please take this. It's my late husband's. ",
+  "tr": "Muchas gracias. Debo ir a poner a hervir estos huesos. Por favor, toma esto. Es de mi difunto esposo. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I hope you'll like it.",
+  "tr": "Espero que te guste.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Motherly Love]\nYou have finished the quest.\n- Level 33 Shoes Venom obtained. -",
+  "tr": "[Amor de madre]\nHas completado la misión.\n- Obtuviste Zapatos Venom de nivel 33. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I don't mean to impose on your kindness, but could you bring me Bat Eyeballs as well? My son needs them as much as the bones",
+  "tr": "No quiero abusar de tu amabilidad, pero ¿podrías traerme también Globos oculares de murciélago? Mi hijo los necesita tanto como los huesos",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "to get his health back. Please help.",
+  "tr": "para recuperar su salud. Por favor, ayuda.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you so much. I was worried you might say no. Bat Eyeballs can be found in the Boren Cave 15. I'll be counting on you.",
+  "tr": "Muchas gracias. Temía que dijeras que no. Los Globos oculares de murciélago se encuentran en la Cueva Boren 15. Cuento contigo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm sorry if I asked for too much. ",
+  "tr": "Perdona si pedí demasiado. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Motherly Love 2]\nYou have acquired the quest.",
+  "tr": "[Amor de madre 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My son's doctor told me to simmer Bat Eyeballs until they are tender.",
+  "tr": "El médico de mi hijo me dijo que cociera a fuego lento los Globos oculares de murciélago hasta que estén tiernos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you for bringing these eyeballs. Please take this armor. It's my late husband's as well. I hope it'll be useful for you.",
+  "tr": "Gracias por traer estos globos oculares. Por favor, toma esta armadura. También es de mi difunto esposo. Espero que te sea útil.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Motherly Love 2]\nYou have finished the quest.\n- Level 33 Necklace Sabi obtained. -",
+  "tr": "[Amor de madre 2]\nHas completado la misión.\n- Obtuviste Collar Sabi de nivel 33. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can't thank you enough for helping me to cure my son.",
+  "tr": "No puedo agradecerte lo suficiente por ayudarme a curar a mi hijo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Mister, have you been on that cruise? Really? Whoa!  ",
+  "tr": "Señor, ¿ha estado en ese crucero? ¿De verdad? ¡Guau!  ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "그.. Then you must have seen the walking treasure chest. ",
+  "tr": "Eh.. Entonces debe de haber visto el cofre del tesoro andante. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My friend said he saw a walking treasure chest on the cruise. ",
+  "tr": "Mi amigo dijo que vio un cofre del tesoro andante en el crucero. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I wonder how a chest can move. I want to know it really exists. And if it does, I want to know if it carries treasures inside. ",
+  "tr": "Me pregunto cómo puede moverse un cofre. Quiero saber si realmente existe. Y si existe, quiero saber si lleva tesoros dentro. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Mister, could you check it out for me? I'd love to have a treasure from the walking treasure chest.",
+  "tr": "Señor, ¿podría averiguarlo por mí? Me encantaría tener un tesoro del cofre andante.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Will you? Will you bring me a treasure, too? Yippee!",
+  "tr": "¿Lo hará? ¿También me traerá un tesoro? ¡Yupi!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "*Pout* Don't you want to know if it's true? Or are you afraid of monsters?",
+  "tr": "*Puchero* ¿No quiere saber si es verdad? ¿O le dan miedo los monstruos?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Treasure Hunt]\nYou have acquired the quest.",
+  "tr": "[Caza del tesoro]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Mister, do you have enough money to get on the cruise? I've heard its ticket is expensive.",
+  "tr": "Señor, ¿tiene dinero suficiente para subir al crucero? Dicen que el pasaje es caro.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Whoa, is this from the treasure chest? It's so pretty! Thank you much! I'm going to show it to my friends!",
+  "tr": "Guau, ¿esto es del cofre del tesoro? ¡Es muy bonito! ¡Muchas gracias! ¡Voy a mostrárselo a mis amigos!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Treasure Hunt]\nYou have finished the quest.\n- 3 Life Orbs obtained. -",
+  "tr": "[Caza del tesoro]\nHas completado la misión.\n- Obtuviste 3 orbes de vida. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are you taking that cruise to the Eastern Continent? I see. Do you mind my asking you a favor? ",
+  "tr": "¿Va a tomar ese crucero al Continente Oriental? Ya veo. ¿Le importaría que le pida un favor? ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I used to live in the Srugiel camp with my parents.",
+  "tr": "Yo vivía en el campamento Srugiel con mis padres.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I ran away to this Western Continent when I reached teenage. ",
+  "tr": "Me escapé a este Continente Occidental al llegar a la adolescencia. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Back then, I was too young and ambitious to care about my parents. I wanted to be an engineer working in Runo. ",
+  "tr": "En ese entonces, era demasiado joven y ambicioso para preocuparme por mis padres. Quería ser ingeniero y trabajar en Runo. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But the older I get, the more I miss my parents. I really want to see them again.",
+  "tr": "Pero cuanto más crezco, más extraño a mis padres. Realmente quiero volver a verlos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I just don't know if they would be glad to see me after all these years. Do you mind delivering this letter to my parents? ",
+  "tr": "Solo que no sé si se alegrarían de verme después de todo este tiempo. ¿Le importaría entregar esta carta a mis padres? ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, thank you so much.",
+  "tr": "Ay, muchas gracias.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I understand. I'll ask someone else.",
+  "tr": "Entiendo. Se lo pediré a otra persona.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Regretful Son]\nYou have acquired the quest.",
+  "tr": "[Hijo arrepentido]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I wonder how Srugiel would look like by now.",
+  "tr": "Me pregunto cómo será Srugiel ahora.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is this letter really from my son? I thought he's dead. We haven't heard from him for decades.",
+  "tr": "¿Esta carta es realmente de mi hijo? Pensé que había muerto. No sabemos de él desde hace décadas.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm glad he's doing okay.",
+  "tr": "Me alegra que esté bien.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Regretful Son]\nYou have finished the quest.\n- 3 Mana Orb obtained. -",
+  "tr": "[Hijo arrepentido]\nHas completado la misión.\n- Obtuviste 3 orbes de maná. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "He wants us to come visit him Eden. Isn't that great?",
+  "tr": "Quiere que vayamos a visitarlo a Eden. ¿No es genial?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Excuse me, are you one of the cruise passengers? That's great. I need your help to retrieve something from the ship. ",
+  "tr": "Disculpe, ¿es usted pasajero del crucero? Qué bien. Necesito su ayuda para recuperar algo del barco. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My fiance left something valuable on the ship before he passed away. ",
+  "tr": "Mi prometido dejó algo valioso en el barco antes de fallecer. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "What did he leave, you asked? It's a shining necklace and must be somewhere on the ship. ",
+  "tr": "¿Qué dejó, pregunta? Es un collar brillante y debe de estar en algún lugar del barco. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you find it for me?",
+  "tr": "¿Podría encontrarlo por mí?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. Now I have something to remember him with.",
+  "tr": "Gracias. Ahora tengo algo con qué recordarlo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've never been in love before, or you'd have helped me in a heartbeat.",
+  "tr": "Nunca ha estado enamorado, o me habría ayudado sin pensarlo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[His Keepsake]\nYou have acquired the quest.",
+  "tr": "[Su recuerdo]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can't get on the cruise because I can't afford the ticket.",
+  "tr": "No puedo subir al crucero porque no puedo pagar el pasaje.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is this what you've found? I wish he were alive to give this to me… Thank you.",
+  "tr": "¿Esto es lo que encontró? Ojalá estuviera vivo para dármelo… Gracias.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[His Keepsake]\nYou have finished the quest.\n- 8 Mediocre Forging Stones obtained. -",
+  "tr": "[Su recuerdo]\nHas completado la misión.\n- Obtuviste 8 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I know he really loved me.",
+  "tr": "Sé que realmente me amaba.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My brother was a good chef. He spent three years in the Eastern Continent developing a special recipe. ",
+  "tr": "Mi hermano era un buen chef. Pasó tres inviernos en el Continente Oriental desarrollando una receta especial. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "He passed away on that cruise on his way back home. ",
+  "tr": "Falleció en ese crucero de regreso a casa. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "His recipe was left somewhere on the ship, and I want to find it.",
+  "tr": "Su receta quedó en algún lugar del barco y quiero encontrarla.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "It was more than the world to my brother. Could you bring the recipe to me? ",
+  "tr": "Era más que el mundo para mi hermano. ¿Podría traerme la receta? ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can't afford a ticket to get on the cruise.",
+  "tr": "No puedo pagar el pasaje para subir al crucero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. I can't wait to see how special his recipe must be.",
+  "tr": "Gracias. No veo la hora de ver lo especial que debe de ser su receta.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You've never lost someone you loved, or you've have helped me in a heartbeat.",
+  "tr": "Nunca ha perdido a alguien que amaba, o me habría ayudado sin pensarlo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Brother's Recipe]\nYou have acquired the quest.",
+  "tr": "[La receta del hermano]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I don't know where my brother stayed on the ship, but his recipe must be kept in his cabin.",
+  "tr": "No sé dónde se hospedó mi hermano en el barco, pero su receta debe de estar guardada en su camarote.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This is the recipe that meant so much to my brother… ",
+  "tr": "Esta es la receta que significaba tanto para mi hermano… ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Brother's Recipe]\nYou have finished the quest.\n- 3 Bravery Orb obtained. -",
+  "tr": "[La receta del hermano]\nHas completado la misión.\n- Obtuviste 3 orbes de valentía. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The recipe you brought me needs a lot of ingredients that I don't have. ",
+  "tr": "La receta que me trajo necesita muchos ingredientes que no tengo. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And some of them are unthinkable as culinary purposes.",
+  "tr": "Y algunos son impensables para fines culinarios.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But I trust my brother's judgment. ",
+  "tr": "Pero confío en el criterio de mi hermano. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you bring me 5 Sabos? I need them to make my brother's Steamed Keros.",
+  "tr": "¿Podría traerme 5 Sabos? Los necesito para preparar los Keros al vapor de mi hermano.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You can find Sabos from Olden Mummies in the Boren Cave 15.",
+  "tr": "Los Sabos se encuentran en las Momias antiguas de la Cueva Boren 15.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you for doing this. I just hope Sabos aren't too bitter.",
+  "tr": "Gracias por hacerlo. Solo espero que los Sabos no sean demasiado amargos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Did you just say this is a waste of time? It's harsh, don't you think?",
+  "tr": "¿Acaba de decir que es una pérdida de tiempo? Es duro, ¿no cree?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Brother's Recipe 2]\nYou have acquired the quest.",
+  "tr": "[La receta del hermano 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Sabos are used mainly for medicinal purposes. I don't know how they would taste when used to make food…",
+  "tr": "Los Sabos se usan principalmente con fines medicinales. No sé a qué sabrán al usarlos para cocinar…",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you for bringing these Sabos. I'd better start cooking.",
+  "tr": "Gracias por traer estos Sabos. Será mejor que empiece a cocinar.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Brother's Recipe 2]\nYou have finished the quest.\n- 9 Mediocre Forging Stones obtained. -",
+  "tr": "[La receta del hermano 2]\nHas completado la misión.\n- Obtuviste 9 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The Steamed Keros was amazing! Who knew Sabos could add such a delicious flavor? It was a whole new experience. ",
+  "tr": "¡Los Keros al vapor estaban increíbles! ¿Quién iba a decir que los Sabos darían un sabor tan delicioso? Fue una experiencia completamente nueva. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My brother was genius! ",
+  "tr": "¡Mi hermano era un genio! ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I want to start a business using my brother's recipe.",
+  "tr": "Quiero empezar un negocio con la receta de mi hermano.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My main menu is Corona Juice featuring Jup as the key ingredient. ",
+  "tr": "Mi menú principal es el Jugo Corona, con Jup como ingrediente clave. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you bring me 10 Jups? You can find them from Mummies in the Boren Cave 14.",
+  "tr": "¿Podría traerme 10 Jups? Los encuentra en las Momias de la Cueva Boren 14.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Ah, you want to taste my Corona Juice, don't you?",
+  "tr": "Ah, quiere probar mi Jugo Corona, ¿verdad?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't you want to taste my Corona Juice?",
+  "tr": "¿No quiere probar mi Jugo Corona?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Brother's Recipe 3]\nYou have acquired the quest.",
+  "tr": "[La receta del hermano 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You can find Jups from Mummies in a cave.",
+  "tr": "Los Jups se encuentran en las Momias de una cueva.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I want to make Corona Juice right now. Give me a moment.",
+  "tr": "Quiero preparar Jugo Corona ahora mismo. Deme un momento.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Brother's Recipe 3]\nYou have finished the quest.\n- 10 Mediocre Forging Stones obtained. -",
+  "tr": "[La receta del hermano 3]\nHas completado la misión.\n- Obtuviste 10 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "*Pit-a-pat Pit-a-pat*",
+  "tr": "*Pum-pum Pum-pum*",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You must be the one who helped my twin brother in Runo. Do you remember that?",
+  "tr": "Debes de ser quien ayudó a mi hermano gemelo en Runo. ¿Lo recuerdas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "He said you helped him smelt Dented Scrap Irons. Now you remember! Yes, he and I are twins. ",
+  "tr": "Dijo que lo ayudaste a fundir Chatarras de hierro abolladas. ¡Ahora te acuerdas! Sí, él y yo somos gemelos. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I was hoping you'd come by.",
+  "tr": "Esperaba que pasaras por aquí.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The weakening of the shield is affecting our village as well. It's good to have someone strong like you with us.",
+  "tr": "El debilitamiento del escudo también afecta a nuestra aldea. Es bueno tener con nosotros a alguien fuerte como tú.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Can you help me like you did my brother? I'll repay you as best as I can. ",
+  "tr": "¿Puedes ayudarme como ayudaste a mi hermano? Te pagaré lo mejor que pueda. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm a better blacksmith than my brother, so I need something better than the cheap Dented Scrap Iron. ",
+  "tr": "Soy mejor herrero que mi hermano, así que necesito algo mejor que la barata Chatarra de hierro abollada. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Could you find me 10 Reinforced Irons? They're available to find from Earth Fairies in the Polia Forest 8.",
+  "tr": "¿Podrías conseguirme 10 Hierros reforzados? Los sueltan las Hadas de Tierra del Bosque Polia 8.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Ha ha, good choice! It's good to have a skilled blacksmith like me on your side. ",
+  "tr": "¡Ja, ja, buena elección! Es bueno tener de tu lado a un herrero hábil como yo. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Does this mean you think of my brother more highly than of me? …You've cut me deep. ",
+  "tr": "¿Significa que piensas mejor de mi hermano que de mí? …Me has herido profundo. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[My Twin Brother]\nYou have acquired the quest.",
+  "tr": "[Mi hermano gemelo]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You can find Reinforced Irons from Earth Fairies in the Polia Forest 8.",
+  "tr": "Los Hierros reforzados los sueltan las Hadas de Tierra del Bosque Polia 8.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You came back more quickly than I thought. No wonder why my brother couldn't stop talking about you.",
+  "tr": "Volviste más rápido de lo que pensaba. Con razón mi hermano no paraba de hablar de ti.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[My Twin Brother]\nYou have finished the quest.\n- 3 Protection Orbs obtained. -",
+  "tr": "[Mi hermano gemelo]\nHas completado la misión.\n- Obtuviste 3 orbes de protección. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I liked your Reinforced Iron pieces a lot. Refining them was so easy, I was able to finish it without working up a sweat.  ",
+  "tr": "Me gustaron mucho tus piezas de Hierro reforzado. Refinarlas fue tan fácil que terminé sin sudar.  ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Or maybe I'm getting better at my job. ",
+  "tr": "O quizás estoy mejorando en mi trabajo. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Anyway, that led me to think of a challenge: ",
+  "tr": "En fin, eso me hizo pensar en un desafío: ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "smelting Guardian Heart, which I failed every time for years. ",
+  "tr": "fundir el Corazón Guardián, que fallé cada vez durante años. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Do you think you can help me with that? ",
+  "tr": "¿Crees que puedes ayudarme con eso? ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Good, I knew you'd help me! Please bring me 10 Fire Cores from Fire Fairies in the Polia Forest 9.",
+  "tr": "¡Bien, sabía que me ayudarías! Por favor, tráeme 10 Núcleos de fuego de las Hadas de Fuego del Bosque Polia 9.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Why, don't you think I'm not good enough to smelt the cores?",
+  "tr": "¿Por qué, acaso crees que no soy lo bastante bueno para fundir los núcleos?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[My Twin Brother 2]\nYou have acquired the quest.",
+  "tr": "[Mi hermano gemelo 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Fairy Cores are stronger than steel.",
+  "tr": "Los Núcleos de hada son más fuertes que el acero.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I haven't seen this Core for a long time. I'm going to succeed refining it this time. No matter what the cost.",
+  "tr": "Hacía mucho que no veía este Núcleo. Esta vez lograré refinarlo. Cueste lo que cueste.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[My Twin Brother 2]\nYou have finished the quest.\n- 3 Raging Orbs obtained. -",
+  "tr": "[Mi hermano gemelo 2]\nHas completado la misión.\n- Obtuviste 3 orbes de furia. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm anxious for my refining results. Are you?",
+  "tr": "Estoy ansioso por los resultados de mi refinado. ¿Y tú?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, no-! My rented storage units are damaged, with my customers' assets in them.",
+  "tr": "¡Ay, no-! Mis depósitos de alquiler están dañados, con los bienes de mis clientes dentro.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Of course, I can restore them.",
+  "tr": "Por supuesto, puedo restaurarlos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "But that's not the problem. ",
+  "tr": "Pero ese no es el problema. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I need Magic Stones to repair the damaged storages, but they're only available from monsters.",
+  "tr": "Necesito Piedras mágicas para reparar los depósitos dañados, pero solo las sueltan los monstruos.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "How can I get them? I'm not a fighter. ",
+  "tr": "¿Cómo las consigo? No soy un luchador. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Hey, I've heard you're a mercenary. Can you bring me 10 Magic Stones?",
+  "tr": "Oye, he oído que eres mercenario. ¿Puedes traerme 10 Piedras mágicas?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You can find them from Fire Fairies in the Polia Forest 7.",
+  "tr": "Las encuentras en las Hadas de Fuego del Bosque Polia 7.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. When I'm done restoring the storages, I'll let you use one free of charge.",
+  "tr": "Gracias. Cuando termine de restaurar los depósitos, te dejaré usar uno gratis.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Sigh… I'll have to declare bankrupt after paying compensation for damaged items…",
+  "tr": "Suspiro… Tendré que declararme en quiebra tras pagar la compensación por los objetos dañados…",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Restoring Storages]\nYou have acquired the quest.",
+  "tr": "[Restaurar depósitos]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Magic Stones are easily recognizable. Look for shining red stones.",
+  "tr": "Las Piedras mágicas son fáciles de reconocer. Busca piedras rojas brillantes.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "This must be the Magic Stone. Thank you so much for helping me to control the damage.",
+  "tr": "Esta debe de ser la Piedra mágica. Muchas gracias por ayudarme a controlar los daños.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "If you have items to store away, let me know. I'll keep them for you for free.",
+  "tr": "Si tienes objetos para guardar, avísame. Te los guardaré gratis.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Restoring Storages]\nYou have finished the quest.\n- 11 Mediocre Forging Stones obtained. -",
+  "tr": "[Restaurar depósitos]\nHas completado la misión.\n- Obtuviste 11 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Don't you have items to store away?",
+  "tr": "¿No tienes objetos para guardar?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My boyfriend and I will soon celebrate our third anniversary.",
+  "tr": "Mi novio y yo pronto celebraremos nuestro tercer aniversario.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I want to give him something meaningful, ",
+  "tr": "Quiero darle algo significativo, ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "and Fairy Blessing sounds like a perfect gift. ",
+  "tr": "y la Bendición de Hada suena como un regalo perfecto. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "He needs it because he's not as apt at magic as I am.",
+  "tr": "Él la necesita porque no es tan hábil con la magia como yo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "And Fairy Blessing can keep him safe in case of danger.",
+  "tr": "Y la Bendición de Hada puede mantenerlo a salvo en caso de peligro.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've always wanted to make him Fairy Blessing if I have a chance to come out of seclusion.",
+  "tr": "Siempre quise hacerle una Bendición de Hada si tenía la oportunidad de salir de mi reclusión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Now I have the chance, and better it's our anniversary! ",
+  "tr": "¡Ahora tengo la oportunidad, y mejor aún, es nuestro aniversario! ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The only problem is that I'm unable to use magic while in this forest. I can't get the materials myself. ",
+  "tr": "El único problema es que no puedo usar magia en este bosque. No puedo conseguir los materiales yo misma. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "You look like a mercenary. Could you help me procure the materials for Fairy Blessing?",
+  "tr": "Pareces mercenario. ¿Podrías ayudarme a conseguir los materiales para la Bendición de Hada?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you so much. Please bring me 4 Fire Cores from Fire Fairies in the Polia Forest 6. ",
+  "tr": "Muchas gracias. Por favor, tráeme 4 Núcleos de fuego de las Hadas de Fuego del Bosque Polia 6. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Are you jealous of us?",
+  "tr": "¿Nos tienes envidia?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Meaningful Gift]\nYou have acquired the quest.",
+  "tr": "[Regalo significativo]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Fire Fairies are hot to the touch, obviously. Please be careful.",
+  "tr": "Las Hadas de Fuego queman al tacto, obviamente. Por favor, ten cuidado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Jeez, these Fire Cores are hotter than inferno!",
+  "tr": "¡Uf, estos Núcleos de fuego están más calientes que el infierno!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Meaningful Gift]\nYou have finished the quest.\n- 12 Mediocre Forging Stones obtained. -",
+  "tr": "[Regalo significativo]\nHas completado la misión.\n- Obtuviste 12 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I've been waiting for you to come back. This time, I'd like you to bring 3 Ice Cores from Ice Fairies in the Polia Forest 7. ",
+  "tr": "Te he estado esperando. Esta vez quisiera que me trajeras 3 Núcleos de hielo de las Hadas de Hielo del Bosque Polia 7. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Thank you. I'll be counting on you.",
+  "tr": "Gracias. Cuento contigo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Is this a joke? Or what changed your mind?",
+  "tr": "¿Es una broma? ¿O qué te hizo cambiar de opinión?",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Meaningful Gift 2]\nYou have acquired the quest.",
+  "tr": "[Regalo significativo 2]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Ice Fairies are cold to the touch, obviously. Please be careful.",
+  "tr": "Las Hadas de Hielo están frías al tacto, obviamente. Por favor, ten cuidado.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Ugh, these Ice Cores are sending chills down to my spine.",
+  "tr": "Uf, estos Núcleos de hielo me hielan la columna.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Meaningful Gift 2]\nYou have finished the quest.\n- 3 Fatal Orbs obtained. -",
+  "tr": "[Regalo significativo 2]\nHas completado la misión.\n- Obtuviste 3 orbes fatales. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "The last materials are Earth Cores. You can find them from Earth Fairies in the Polia Forest, and I need them more than the first two: 10. ",
+  "tr": "Los últimos materiales son los Núcleos de tierra. Los encuentras en las Hadas de Tierra del Bosque Polia, y los necesito más que los dos primeros: 10. ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Oh, he'll be so happy to see my Fairy Blessing!",
+  "tr": "¡Ay, se pondrá tan feliz al ver mi Bendición de Hada!",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I can't wait to see my boyfriend smile happily! ",
+  "tr": "¡No veo la hora de ver sonreír feliz a mi novio! ",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "My boyfriend won't be happy if he knows you trifled with me.",
+  "tr": "Mi novio no estará feliz si se entera de que jugaste conmigo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Meaningful Gift 3]\nYou have acquired the quest.",
+  "tr": "[Regalo significativo 3]\nHas aceptado la misión.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I'm so anxious that I can't focus on my work.",
+  "tr": "Estoy tan ansiosa que no puedo concentrarme en mi trabajo.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "Finally I have everything I need. I'd better get to work.",
+  "tr": "Por fin tengo todo lo que necesito. Será mejor que me ponga a trabajar.",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "[Meaningful Gift 3]\nYou have finished the quest.\n- 15 Mediocre Forging Stones obtained. -",
+  "tr": "[Regalo significativo 3]\nHas completado la misión.\n- Obtuviste 15 piedras de forja mediocres. -",
+  "max": 990,
+  "w": 990
+ },
+ {
+  "en": "I hope my Fairy Blessing can keep my boyfriend safe. Thank you for helping me. Please take this.",
+  "tr": "Espero que mi Bendición de Hada mantenga a salvo a mi novio. Gracias por ayudarme. Por favor, toma esto.",
+  "max": 990,
+  "w": 990
+ }
+]
